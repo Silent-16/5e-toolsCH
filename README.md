@@ -54,3 +54,5 @@ python3 build_site.py --upstream upstream --out _site
 如有侵權疑慮或下架要求，請至
 [GitHub Issues](https://github.com/Silent-16/5e-toolsCH/issues) 聯絡站長。
 收到通知後將配合移除。
+
+部署：GitHub Actions 建置後發布至 GitHub Pages（Source 需設為 GitHub Actions）。
