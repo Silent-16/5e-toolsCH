@@ -18,6 +18,7 @@ import json
 import re
 import shutil
 import sys
+import urllib.request
 from pathlib import Path
 
 from convert import Converter
@@ -243,12 +244,71 @@ def patch_site():
     return dict(notes)
 
 
+# 譯者署名（使用者裁決 2026-12-27：原譯者名放上去以示尊重）：
+# cn2.0 repo 的 adventures/books translator 全是「机翻」，真譯者名只在
+# kiwee 線上站資料（線上比公開 repo 新）。建置時抓 kiwee 公開 JSON，
+# 只取 translator 欄位依 id 合併；譯者名是署名，原樣保留不轉換
+# （比照「不全书」原則，validate.py 閘門跳過 translator 欄位）。
+# 「机翻」「AI翻译」是狀態標籤非署名，轉繁體。抓取失敗不擋部署
+# （維持 repo 原值），但摘要標記錯誤供事後檢查。
+TRANSLATOR_LABELS = {"机翻": "機翻", "AI翻译": "AI翻譯"}
+KIWEE_TRANSLATOR_FILES = (("adventures.json", "adventure"),
+                          ("books.json", "book"))
+
+
+def fetch_kiwee_translators(base_url):
+    """回傳 {檔名: {id: translator}}；base_url 可為 https 或 file://。"""
+    out = {}
+    for fname, prop in KIWEE_TRANSLATOR_FILES:
+        url = base_url.rstrip("/") + "/" + fname
+        req = urllib.request.Request(
+            url, headers={"User-Agent": "5e-toolsCH build (translator "
+                                        "attribution merge)"})
+        with urllib.request.urlopen(req, timeout=30) as resp:
+            doc = json.loads(resp.read().decode("utf-8"))
+        out[fname] = {x["id"]: x["translator"] for x in doc[prop]
+                      if x.get("id") and x.get("translator")}
+    return out
+
+
+def merge_translators(base_url):
+    stats = collections.Counter()
+    try:
+        kiwee = fetch_kiwee_translators(base_url)
+    except Exception as e:  # 抓不到就維持原值，不擋部署
+        print(f"WARNING translator merge skipped: {e}", file=sys.stderr)
+        return {"error": str(e)}
+    for fname, prop in KIWEE_TRANSLATOR_FILES:
+        path = SITE / "data" / fname
+        doc = json.loads(path.read_text(encoding="utf-8"))
+        seen = set()
+        for entry in doc[prop]:
+            stats[f"{fname}_total"] += 1
+            name = kiwee[fname].get(entry.get("id"))
+            if name is None:
+                stats[f"{fname}_unmatched"] += 1
+                continue
+            seen.add(entry["id"])
+            if name in TRANSLATOR_LABELS:
+                entry["translator"] = TRANSLATOR_LABELS[name]
+                stats[f"{fname}_label"] += 1
+            else:
+                entry["translator"] = name  # 署名原樣保留
+                stats[f"{fname}_restored"] += 1
+        stats[f"{fname}_kiwee_only"] = len(kiwee[fname]) - len(seen)
+        path.write_text(json.dumps(doc, ensure_ascii=False, indent="\t")
+                        + "\n", encoding="utf-8")
+    return dict(stats)
+
+
 def main():
     global UP, SITE
     ap = argparse.ArgumentParser()
     ap.add_argument("--upstream", default=str(BASE / "upstream"))
     ap.add_argument("--out", default=str(BASE / "_site"))
     ap.add_argument("--summary", default=None)
+    ap.add_argument("--kiwee-data-url", default="https://5e.kiwee.top/data",
+                    help="譯者署名來源（kiwee 線上 data 目錄）")
     args = ap.parse_args()
     UP = Path(args.upstream)
     SITE = Path(args.out)
@@ -285,6 +345,9 @@ def main():
           flush=True)
     notes = patch_site()
     print("patch", notes, flush=True)
+    translators = merge_translators(args.kiwee_data_url)
+    print("translators", json.dumps(translators, ensure_ascii=False),
+          flush=True)
     # 閘門：data + search（零殘留，不過即失敗）
     validation = {}
     for name in ("data", "search"):
@@ -293,7 +356,8 @@ def main():
         print(f"validate[{name}]", json.dumps(val, ensure_ascii=False),
               flush=True)
     summary = {"copied": copied, "convert_stats": conv.stats,
-               "overrides": ov, "patch": notes, "validation": validation}
+               "overrides": ov, "patch": notes,
+               "translators": translators, "validation": validation}
     if args.summary:
         Path(args.summary).write_text(
             json.dumps(summary, ensure_ascii=False, indent=2) + "\n",

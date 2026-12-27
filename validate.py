@@ -82,6 +82,11 @@ def walk_strings(obj):
     if isinstance(obj, dict):
         for k, v in obj.items():
             yield k
+            # translator 是譯者署名，原樣保留（不全书、东风等簡體名
+            # 皆為署名，2026-12-27 使用者裁決），不列入殘留掃描；
+            # 狀態標籤机翻/AI翻译由 build_site 合併時轉繁。
+            if k == "translator":
+                continue
             yield from walk_strings(v)
     elif isinstance(obj, list):
         for v in obj:
