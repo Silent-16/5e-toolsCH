@@ -1,0 +1,67 @@
+name: Build and deploy 5e-toolsCH
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout build scripts and override tables
+        uses: actions/checkout@v4
+
+      - name: Clone upstream (tjliqy/5etools-cn, cn2.0)
+        run: >
+          git clone --depth 1 --branch cn2.0
+          https://github.com/tjliqy/5etools-cn.git upstream
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Build Traditional Chinese site (zero-residual gate inside)
+        run: >
+          python3 build_site.py --upstream upstream --out _site
+          --summary build-summary.json
+
+      - name: Upload build summary
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: build-summary
+          path: build-summary.json
+          if-no-files-found: ignore
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
