@@ -24,6 +24,7 @@
 import collections
 import json
 import re
+import urllib.parse
 from pathlib import Path
 
 from opencc import OpenCC
@@ -102,6 +103,10 @@ def validate_dir(out_dir: Path):
     for f in files:
         data = json.loads(f.read_text(encoding="utf-8"))  # parse 失敗即拋錯
         for s in walk_strings(data):
+            # percent-encoded 名稱 hash（搜尋索引 u/uh）解碼後一併掃，
+            # 否則編碼內的簡體殘留閘門看不見（2026-12-27 DM 帷幕 bug）
+            if "%" in s:
+                s = urllib.parse.unquote(s)
             tags += s.count("{@")
             for pat in BAD_PATTERNS:
                 if pat in s:

@@ -91,6 +91,23 @@ FILE_CATEGORY = [
     (re.compile(r"^(?:fluff|foundry)-class"), "class"),
 ]
 
+# 搜尋索引 c 分類代碼（Parser.CAT_ID_*）-> 覆寫分類
+SEARCH_CAT = {
+    1: "bestiary", 2: "spells", 3: "backgrounds", 4: "items",
+    5: "class", 6: "conditionsdiseases", 7: "feats",
+    8: "optionalfeatures", 9: "psionics", 10: "races", 11: "rewards",
+    12: "variantrules", 14: "deities", 15: "objects",
+    16: "trapshazards", 17: "trapshazards", 19: "cultsboons",
+    20: "cultsboons", 21: "conditionsdiseases", 22: "optionalfeatures",
+    23: "optionalfeatures", 27: "optionalfeatures",
+    28: "optionalfeatures", 29: "optionalfeatures", 30: "class",
+    31: "vehicles", 32: "optionalfeatures", 33: "optionalfeatures",
+    34: "optionalfeatures", 37: "optionalfeatures",
+    38: "optionalfeatures", 39: "optionalfeatures", 40: "class",
+    41: "class", 42: "actions", 43: "languages",
+    47: "charcreationoptions", 54: "items",
+}
+
 TAG_RE = re.compile(r"\{@(\w+)\s+([^{}]*)\}")
 TAG_SPAN = re.compile(r"(\{@[^{}]*\})")
 
@@ -224,21 +241,60 @@ class Overrides:
                 return nv
         return self.global_variant.get(s)
 
-    def _search_name(self, name):
-        """搜尋索引名稱：精確舊名優先；否則內文替換後再查一次
-        （如 cn 以太化之油 經法術舊名內文替換變跨入乙太界之油，
-        須再對照物品覆寫表得乙太化之油，hash 才與 data name 一致）。"""
+    def _search_name(self, name, cat=None, eng=None, is_hash_name=False):
+        """搜尋索引名稱：與 data name 欄位的覆寫邏輯鏡像一致。
+
+        is_hash_name（u/uu 的名稱段）且分類+英文名可查時，以
+        by_cat_eng[cat][eng] 為準：查到 ping 名就用它，查不到就
+        保留轉換後原名、不做舊名映射——舊名映射會誤傷同名異實體
+        （如怪物 Sage 智者被背景 Sage 的覆寫改成學者、2024 改名
+        Cultist Fanatic 被 Cult Fanatic 的舊名映射改成邪教狂信徒，
+        但資料本體 name 並未覆寫，hash 就對不上）。
+
+        其餘（cn/n 顯示名、多段 hash 的各段）：分類內精確舊名優先；
+        否則內文替換後再查一次（如 cn 以太化之油 經法術舊名內文
+        替換變跨入乙太界之油，須再對照物品覆寫表得乙太化之油）。
+        只接受「內文替換後恰好是某條覆寫舊名」的結果；直接回傳
+        body 會把複合名改成資料本體不存在的名字（如鳥羽人風舞術師
+        -> 阿蘭寇拉鷹人風舞術師，本體仍為鳥羽人風舞術師）。"""
+        if is_hash_name and cat and eng:
+            # 物品搜尋條目含基礎物品（data 在 items-base.json，
+            # 覆寫表分屬 items-base 分類），一併查
+            for c in (cat, "items-base") if cat == "items" else (cat,):
+                ping = self.by_cat_eng.get(c, {}).get(eng)
+                if ping is None:
+                    ping = self.by_cat_eng_lower.get(c, {}).get(
+                        eng.lower())
+                if ping is not None:
+                    return ping
+            return None
+        if cat:
+            vmap = self.variant_by_cat.get(cat, {})
+            if name in vmap:
+                return vmap[name]
+            body = self._fix_body(name)
+            if body != name:
+                return vmap.get(body) or self._exact_variant(body,
+                                                              min_len=1)
+            return None
         nv = self._exact_variant(name, min_len=1)
         if nv:
             return nv
         body = self._fix_body(name)
         if body != name:
-            return self._exact_variant(body, min_len=1) or body
+            return self._exact_variant(body, min_len=1)
         return None
 
     def walk(self, obj, category=None, key=None, in_search=False):
         if isinstance(obj, dict):
             eng = obj.get("ENG_name")
+            # 搜尋索引條目：c 分類代碼 + n 英文名（物品索引 n 為中文名，
+            # 視為無英文名），供 _search_name 鏡像 data name 覆寫邏輯
+            search_cat = SEARCH_CAT.get(obj.get("c")) if in_search else None
+            search_eng = None
+            if in_search and isinstance(obj.get("n"), str) \
+                    and not re.search(r"[一-鿿;]", obj["n"]):
+                search_eng = obj["n"]
             new = {}
             for k, v in obj.items():
                 nk = k
@@ -283,28 +339,60 @@ class Overrides:
                     new[nk] = v
                     continue
                 if in_search and k in ("cn", "n") and isinstance(v, str):
-                    nv = self._search_name(v)
+                    nv = self._search_name(v, cat=search_cat)
                     if nv:
                         self.stats[f"search_{k}"] += 1
                         new[nk] = nv
                         continue
                 if in_search and k == "uu" and isinstance(v, str):
                     name, sep, rest = v.partition("|")
-                    nv = self._search_name(name)
+                    nv = self._search_name(name, cat=search_cat,
+                                           eng=search_eng,
+                                           is_hash_name=True)
                     if nv:
                         self.stats["search_uu"] += 1
                         new[nk] = nv + sep + rest
                         continue
-                if in_search and k == "u" and isinstance(v, str):
+                if in_search and k in ("u", "uh") and isinstance(v, str):
+                    # u/uh 是 percent-encoded hash，可能多段：
+                    # u = 名稱_來源 / 特性_職業_來源_等級_來源；
+                    # uh = 職業_來源,state:feature=s0-0。
+                    # 逐段（以 _ , 切）精確舊名對照後，以 JS
+                    # encodeURIComponent 格式重新編碼（小寫 hex）。
+                    # 轉換階段已先把編碼內的簡體名轉繁（convert.py
+                    # convert_pct_encoded），此處再套 pingstudio 譯名，
+                    # hash 才與資料本體 name 一致。
                     dec = urllib.parse.unquote(v)
-                    if "_" in dec:
-                        name, _, src = dec.rpartition("_")
-                        nv = self._search_name(name)
-                        if nv:
-                            self.stats["search_u"] += 1
-                            new[nk] = urllib.parse.quote(
-                                nv + "_" + src, safe="")
+                    parts = re.split(r"([_,])", dec)
+                    segs = [p for p in parts if p not in ("_", ",")]
+                    # 名稱_來源（神祇為名稱_神系_來源）時第一段是實體名，
+                    # 以分類+英文名查覆寫表，與 data name 鏡像一致；
+                    # 多段（職業特性等）各段走分類內舊名對照
+                    hash_name_seg = bool(search_cat and search_eng) and (
+                        len(segs) == 2
+                        or (search_cat == "deities" and len(segs) == 3))
+                    changed = False
+                    seg_ix = 0
+                    for i, seg in enumerate(parts):
+                        if seg in ("_", ",") or not seg:
                             continue
+                        nv = self._search_name(
+                            seg, cat=search_cat, eng=search_eng,
+                            is_hash_name=hash_name_seg and seg_ix == 0)
+                        seg_ix += 1
+                        if nv and nv != seg:
+                            parts[i] = nv
+                            changed = True
+                    encoded = "".join(
+                        # state:feature=s0-0 等狀態段保持字面格式，
+                        # 編碼冒號/等號會讓 JS hash 解析失效
+                        seg if seg in ("_", ",") or "=" in seg else
+                        urllib.parse.quote(seg, safe="-_.!~*'()").lower()
+                        for seg in parts)
+                    if changed:
+                        self.stats[f"search_{k}"] += 1
+                    new[nk] = encoded
+                    continue
                 if k == "names" and isinstance(v, (str, list)):
                     # _mod removeArr 參照名：精確對照，不走內文替換
                     def _fix_name_ref(x):

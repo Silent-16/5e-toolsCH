@@ -26,6 +26,7 @@ import argparse
 import json
 import re
 import sys
+import urllib.parse
 from pathlib import Path
 
 from opencc import OpenCC
@@ -43,6 +44,14 @@ PLACEHOLDER = "\uE000{}\uE001"
 
 
 TAG_SPAN = re.compile(r"\{@[^{}]*\}")
+# 搜尋索引 u/uh 欄位是 percent-encoded 的名稱 hash（如
+# %e8%a1%8c%e5%9b%8a%e6%9e%9c%e5%86%bb_bgg = 行囊果冻_bgg），
+# 編碼後沒有漢字，convert_text 會直接跳過，導致 hash 停在簡體名、
+# 與轉換後的資料本體 name 對不上（DM 帷幕/全站搜尋導入失敗）。
+PCT_RUN = re.compile(r"(?:%[0-9a-fA-F]{2})+")
+# 與 JS encodeURIComponent 相同的 unreserved 集合（hash 由
+# String.prototype.toUrlified = encodeURIComponent(...).toLowerCase() 生成）
+QUOTE_SAFE = "-_.!~*'()"
 
 
 class Converter:
@@ -139,6 +148,20 @@ class Converter:
                 out = out.replace(src, dst)
         return out
 
+    def convert_pct_encoded(self, text):
+        """percent-encoded 字串：逐段解碼、轉換、再編碼回 hash 格式。
+        只處理解碼後含漢字的段落；分隔符（_ , 等字面字元）原樣保留。"""
+        def repl(m):
+            decoded = urllib.parse.unquote(m.group(0))
+            if not HANZI.search(decoded):
+                return m.group(0)
+            converted = self.convert_text(decoded)
+            self.stats["pct_strings_converted"] = (
+                self.stats.get("pct_strings_converted", 0) + 1)
+            return urllib.parse.quote(
+                converted, safe=QUOTE_SAFE).lower()
+        return PCT_RUN.sub(repl, text)
+
     def walk(self, obj, key=None):
         if isinstance(obj, dict):
             new = {}
@@ -156,6 +179,8 @@ class Converter:
             self.stats["hanzi_before"] += len(HANZI.findall(obj))
             self.stats["tags_before"] += obj.count("{@")
             out = self.convert_text(obj)
+            if "%" in out:
+                out = self.convert_pct_encoded(out)
             if out != obj:
                 self.stats["strings_converted"] += 1
             self.stats["tags_after"] += out.count("{@")
