@@ -19,6 +19,14 @@
    名稱段解碼後替換再編碼（hash 連結須與覆寫後 name 一致）。
    另：名稱參照欄位（className/subclassShortName/altNames 等）精確舊名替換。
 
+6. _copy 參照欄位（_mod 的 names / replaceArr 的 replace / _copy.name）：
+   只做精確舊名對照，不走內文替換——內文替換會把參照名改成與
+   本體條目不一致的名字（如 races 的治癒之觸->醫療之觸誤改怪物
+   action 參照），而短名（連線/爪擊/巨棒，<3 字）與通用詞
+   （無定形）又被內文規則跳過，兩者都會讓 _copy 解析 throw、
+   整頁列表空白。套用後另有 repair_copy_refs 修復道：以實際資料
+   本體條目為準校正參照名（歧義舊名以本體實際存在的子條目名為準）。
+
 保護：ENG_name/source/definedInSource/translator/href 的值不處理。
 """
 import collections
@@ -115,6 +123,14 @@ class Overrides:
                 if len(ps) == 1}
             for tag in doc.get("tags", []):
                 self.tag_category[tag] = cat
+        self.all_old_candidates = {v: set(ps) for v, ps in global_old.items()}
+        self.reverse_candidates = collections.defaultdict(set)
+        for v, ps in global_old.items():
+            for ping in ps:
+                self.reverse_candidates[ping].add(v)
+        self.by_cat_eng_lower = {
+            cat: {e.lower(): ping for e, ping in m.items()}
+            for cat, m in self.by_cat_eng.items()}
         # ENG 全域唯一映射（無分類檔案用）
         eng_global = collections.defaultdict(set)
         for cat, m in self.by_cat_eng.items():
@@ -197,6 +213,17 @@ class Overrides:
             return self.global_variant[s]
         return None
 
+    def _exact_ref(self, s, category=None):
+        """_copy 參照名精確對照：分類內舊名（含鏈式）優先，其次全域唯一。
+        歧義舊名（如爪擊）回 None，留給 repair_copy_refs 以本體為準。"""
+        if not isinstance(s, str) or len(s) < 2:
+            return None
+        if category:
+            nv = self.variant_by_cat.get(category, {}).get(s)
+            if nv:
+                return nv
+        return self.global_variant.get(s)
+
     def _search_name(self, name):
         """搜尋索引名稱：精確舊名優先；否則內文替換後再查一次
         （如 cn 以太化之油 經法術舊名內文替換變跨入乙太界之油，
@@ -225,6 +252,15 @@ class Overrides:
                         # 有分類的檔案只用該分類覆寫表，不跨分類套用
                         # （如 languages 的地精語不可套 bestiary 的地精）
                         ping = self.by_cat_eng.get(category, {}).get(eng)
+                        if ping is None:
+                            # _copy.ENG_name 大小寫可能與本體不一致
+                            # （Kuo-Toa vs Kuo-toa），精確查不到時不分大小寫
+                            ping = self.by_cat_eng_lower.get(
+                                category, {}).get(eng.lower())
+                        if ping is None and key == "_copy":
+                            # _copy.name 參照名：精確舊名對照兜底
+                            # （只限 _copy 物件，一般 name 不跨分類套用）
+                            ping = self._exact_ref(v, category)
                     elif eng in self.eng_unique:
                         ping = self.eng_unique[eng]
                     elif eng in self.eng_collision:
@@ -269,6 +305,33 @@ class Overrides:
                             new[nk] = urllib.parse.quote(
                                 nv + "_" + src, safe="")
                             continue
+                if k == "names" and isinstance(v, (str, list)):
+                    # _mod removeArr 參照名：精確對照，不走內文替換
+                    def _fix_name_ref(x):
+                        if isinstance(x, str):
+                            nv = self._exact_ref(x, category)
+                            if nv and nv != x:
+                                self.stats["copy_ref_names"] += 1
+                                return nv
+                        return x
+                    new[nk] = _fix_name_ref(v) if isinstance(v, str) \
+                        else [_fix_name_ref(x) for x in v]
+                    continue
+                if k == "replace" and isinstance(v, str) \
+                        and obj.get("mode") == "replaceArr":
+                    # _mod replaceArr 參照名：精確對照，不走內文替換
+                    nv = self._exact_ref(v, category)
+                    if nv and nv != v:
+                        self.stats["copy_ref_replace"] += 1
+                        new[nk] = nv
+                    else:
+                        new[nk] = v
+                    continue
+                if k == "replace" and isinstance(v, str) \
+                        and obj.get("mode") == "replaceTxt":
+                    nv = self._exact_ref(v, category)
+                    new[nk] = nv if nv else self.fix_string(v)
+                    continue
                 if k in NAME_REF_KEYS and isinstance(v, str):
                     nv = self._exact_variant(v)
                     if nv:
@@ -288,6 +351,175 @@ class Overrides:
             return self.fix_string(obj)
         return obj
 
+    def _ref_candidates(self, name, category=None):
+        """參照名的可能正確寫法：舊->新、歧義全候選、新->舊（反向）、
+        含後綴時（治癒之觸 (4/日)）對主名做同樣展開。"""
+        out = set()
+        def expand(n):
+            out.add(n)
+            if category:
+                nv = self.variant_by_cat.get(category, {}).get(n)
+                if nv:
+                    out.add(nv)
+            out.update(self.all_old_candidates.get(n, set()))
+            out.update(self.reverse_candidates.get(n, set()))
+            if n in self.global_variant:
+                out.add(self.global_variant[n])
+        expand(name)
+        m = re.match(r"^(.+?)(\s*\(.*\)|\s*\{@.*\})$", name)
+        if m:
+            head, suffix = m.group(1), m.group(2)
+            before = set(out)
+            expand(head)
+            for c in list(out):
+                if c != head:
+                    out.add(c + suffix)
+            out |= before
+        return out
+
+    def repair_copy_refs(self, site: Path):
+        """以實際資料為準校正 _copy 參照（_copy.name、_mod names、
+        replaceArr replace）。參照名與本體子條目名不一致時 JS 解析
+        會 throw，整頁列表空白；歧義舊名（爪擊->爪抓/爪抓攻擊）
+        只有對照本體實際存在的子條目名才能定案。"""
+        data_root = Path(site) / "data"
+        docs = {}
+        for f in sorted(data_root.rglob("*.json")):
+            try:
+                docs[f] = json.loads(f.read_text(encoding="utf-8"))
+            except Exception:
+                continue
+        tops = []  # (entry, file, collection)
+        for f, d in docs.items():
+            if isinstance(d, dict):
+                for coll, v in d.items():
+                    if isinstance(v, list):
+                        for e in v:
+                            if isinstance(e, dict) \
+                                    and isinstance(e.get("name"), str) \
+                                    and isinstance(e.get("source"), str):
+                                tops.append((e, f, coll))
+        index = {}
+        def score(e):
+            return (0 if "_copy" in e else 2) + sum(
+                1 for prop in ("trait", "action", "reaction",
+                               "legendary", "entries") if prop in e)
+        for e, f, coll in tops:
+            keys = [(coll, e["name"], e["source"])]
+            if e.get("ENG_name"):
+                keys.append((coll, e["ENG_name"].lower(), e["source"]))
+            for key in keys:
+                if key not in index or score(e) > score(index[key]):
+                    index[key] = e
+        def find_base(cp, coll):
+            if cp.get("ENG_name"):
+                b = index.get((coll, cp["ENG_name"].lower(),
+                               cp.get("source")))
+                if b is not None:
+                    return b
+            if cp.get("name"):
+                return index.get((coll, cp["name"], cp.get("source")))
+            return None
+        def eff_names(entry, coll, prop, depth=0):
+            v = entry.get(prop)
+            names = [x.get("name") for x in v if isinstance(x, dict)] \
+                if isinstance(v, list) else []
+            cp = entry.get("_copy")
+            if isinstance(cp, dict) and depth < 10:
+                base = find_base(cp, coll)
+                if base is not None and base is not entry:
+                    names = eff_names(base, coll, prop, depth + 1) + names
+                    mod = (cp.get("_mod") or {}).get(prop) \
+                        if isinstance(cp.get("_mod"), dict) else None
+                    if isinstance(mod, dict):
+                        mod = [mod]
+                    for op in mod or []:
+                        if isinstance(op, dict) and op.get("mode") in \
+                                ("removeArr", "replaceArr"):
+                            ns = op.get("names") or op.get("replace")
+                            ns = [ns] if isinstance(ns, str) else ns or []
+                            names = [n for n in names if n not in ns]
+            return names
+        changed_files = set()
+        unresolved = []
+        base_not_found = []
+        for e, f, coll in tops:
+            cp = e.get("_copy")
+            if not isinstance(cp, dict):
+                continue
+            if not cp.get("name") and not cp.get("ENG_name"):
+                continue  # itemType abbreviation 型 _copy，非名稱參照
+            rel = f.relative_to(data_root).as_posix()
+            category = self.file_category(rel)
+            base = find_base(cp, coll)
+            if base is None:
+                # 以候選名找本體（_copy.name 是舊名時）
+                if cp.get("name"):
+                    for cand in self._ref_candidates(cp["name"], category):
+                        base = index.get((coll, cand, cp.get("source")))
+                        if base is not None:
+                            break
+                if base is None:
+                    base_not_found.append(
+                        [rel, coll, e["name"], cp.get("ENG_name"),
+                         cp.get("name"), cp.get("source")])
+                    continue
+            if cp.get("name") and cp["name"] != base["name"]:
+                cp["name"] = base["name"]
+                self.stats["copy_ref_base_name"] += 1
+                changed_files.add(f)
+            mod = cp.get("_mod")
+            if not isinstance(mod, dict):
+                continue
+            for prop, ops in mod.items():
+                if isinstance(ops, dict):
+                    ops = [ops]
+                if not isinstance(ops, list):
+                    continue
+                for op in ops:
+                    if not isinstance(op, dict):
+                        continue
+                    if op.get("mode") == "removeArr" and "names" in op:
+                        field, is_list = "names", True
+                    elif op.get("mode") == "replaceArr" \
+                            and isinstance(op.get("replace"), str):
+                        field, is_list = "replace", False
+                    else:
+                        continue
+                    have = eff_names(base, coll, prop)
+                    raw = op[field]
+                    names = [raw] if isinstance(raw, str) else list(raw)
+                    fixed = []
+                    for n in names:
+                        if n in have:
+                            fixed.append(n)
+                            continue
+                        cands = [c for c in
+                                 self._ref_candidates(n, category)
+                                 if c in have]
+                        if len(cands) == 1:
+                            fixed.append(cands[0])
+                            self.stats["copy_ref_repaired"] += 1
+                            changed_files.add(f)
+                        else:
+                            fixed.append(n)
+                            unresolved.append(
+                                [rel, coll, e["name"], prop,
+                                 op.get("mode"), n, base["name"], have])
+                    op[field] = fixed[0] if isinstance(raw, str) \
+                        and not is_list else \
+                        (fixed[0] if isinstance(raw, str) else fixed)
+        for f in changed_files:
+            f.write_text(json.dumps(docs[f], ensure_ascii=False,
+                                    indent="\t") + "\n",
+                         encoding="utf-8")
+        self.stats["copy_ref_unresolved"] = len(unresolved)
+        return {"unresolved": unresolved,
+                "base_not_found": base_not_found,
+                "changed_files": sorted(
+                    str(f.relative_to(data_root)) for f in changed_files)}
+
+
     def apply_to_site(self, site: Path):
         site = Path(site)
         for root_name in ("data", "search"):
@@ -305,7 +537,9 @@ class Overrides:
                                         indent="\t") + "\n",
                              encoding="utf-8")
                 self.stats["files"] += 1
+        repair = self.repair_copy_refs(site)
         return {
+            "copy_ref_repair": repair,
             "stats": dict(self.stats),
             "name_fields_by_category": dict(self.name_counts),
             "body_top": self.body_counts.most_common(30),

@@ -36,6 +36,9 @@ EXCLUDE_FILES = {
     "eslint.config.mjs", "cspell.json", "prepros-6.config", "SVGs.zip",
     "favicon_source_files.zip", "test_data.out", "llms.txt", "llms-full.txt",
     "baidu_verify_codeva-6S5E9a9Ngg.html", "sw-template.js",
+    # 使用者裁決 2026-12-27：刪除壞掉的「D&D 5e 新人科普指南」
+    # homebrew（likoko 漫畫），首頁入口與索引引用一併移除（patch_site）
+    "likoko; DND5e新人科普漫画.json",
     "sw-injector-template.js", "ab7ccd1857688ba6cb7b8538e33c3307.txt",
 }
 EXCLUDE_SUFFIXES = {".md", ".py", ".zip"}
@@ -196,6 +199,41 @@ def patch_site():
                                "{@link https://silent-16.github.io/5e-toolsCH}"),
                      encoding="utf-8")
     notes["kiwee_url_fixed"] += 1
+    # 刪除 likoko 新人科普 homebrew：首頁 promo 入口、homebrew 索引、
+    # 搜尋索引引用（檔案本身已在 copy_slim 排除）
+    idx = SITE / "index.html"
+    t = idx.read_text(encoding="utf-8")
+    t2 = re.sub(r'\s*<a class="home__promo-banner"[^>]*likoko[^>]*>.*?</a>',
+                "", t, flags=re.S)
+    notes["likoko_promo_removed"] += (t2 != t)
+    idx.write_text(t2, encoding="utf-8")
+    hb = SITE / "homebrew/index.json"
+    if hb.exists():
+        doc = json.loads(hb.read_text(encoding="utf-8"))
+        before = len(doc.get("toImport", []))
+        doc["toImport"] = [x for x in doc.get("toImport", [])
+                           if "likoko" not in x]
+        notes["likoko_homebrew_index_removed"] += \
+            before - len(doc["toImport"])
+        hb.write_text(json.dumps(doc, ensure_ascii=False, indent="\t")
+                      + "\n", encoding="utf-8")
+    for f in sorted((SITE / "search").glob("*.json")):
+        doc = json.loads(f.read_text(encoding="utf-8"))
+        changed = False
+        for k, v in list(doc.items()):
+            if isinstance(v, list):
+                kept = [x for x in v if "likoko" not in json.dumps(
+                    x, ensure_ascii=False).lower()
+                    and "popularscience" not in json.dumps(
+                        x, ensure_ascii=False).lower()]
+                if len(kept) != len(v):
+                    doc[k] = kept
+                    changed = True
+                    notes["likoko_search_refs_removed"] += len(v) - len(kept)
+        if changed:
+            f.write_text(json.dumps(doc, ensure_ascii=False,
+                                    indent="\t") + "\n",
+                         encoding="utf-8")
     # navigation：移除支持本站入口
     f = SITE / "js/navigation.js"
     t = f.read_text(encoding="utf-8")
