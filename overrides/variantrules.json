@@ -1,0 +1,89 @@
+{
+ "說明": "變體規則譯名覆寫表（使用者裁決 2026-12-27：全分類一律使用 pingstudio 譯名，查不到保留 kiwee 譯名簡轉繁）。以 ENG_name 對照；異體字已正規化；ping 多譯名取多數決；尾隨括號註記與內嵌英文已清理（見 tools/make_overrides.py）。",
+ "category": "variantrules",
+ "label": "變體規則",
+ "tags": [
+  "variantrule"
+ ],
+ "stats": {
+  "ours": 698,
+  "notfound": 661,
+  "matched": 37,
+  "same": 28,
+  "override": 9
+ },
+ "overrides": [
+  {
+   "ENG_name": "Advantage",
+   "pingstudio_name": "檢定優勢",
+   "old_variants": [
+    "優勢"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Components",
+   "pingstudio_name": "組件",
+   "old_variants": [
+    "成分"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Land and Water Vehicles",
+   "pingstudio_name": "陸地/水上載具",
+   "old_variants": [
+    "水陸載具"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Mason's Tools",
+   "pingstudio_name": "泥瓦匠工具",
+   "old_variants": [
+    "石匠工具"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Poisoner's Kit",
+   "pingstudio_name": "製毒工具",
+   "old_variants": [
+    "毒藥工具"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Sample DCs",
+   "pingstudio_name": "難度示例",
+   "old_variants": [
+    "難度等級示例"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Tinker's Tools",
+   "pingstudio_name": "修理工具",
+   "old_variants": [
+    "修補工具"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Tool Descriptions",
+   "pingstudio_name": "工具說明",
+   "old_variants": [
+    "工具詳述"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Tools and Skills Together",
+   "pingstudio_name": "工欲善其事，必先利其器",
+   "old_variants": [
+    "工具與技能一起使用"
+   ],
+   "kind": "override"
+  }
+ ]
+}

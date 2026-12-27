@@ -1,0 +1,3086 @@
+{
+ "說明": "職業譯名覆寫表（使用者裁決 2026-12-27：全分類一律使用 pingstudio 譯名，查不到保留 kiwee 譯名簡轉繁）。以 ENG_name 對照；異體字已正規化；ping 多譯名取多數決；尾隨括號註記與內嵌英文已清理（見 tools/make_overrides.py）。",
+ "category": "class",
+ "label": "職業",
+ "tags": [
+  "class",
+  "classFeature",
+  "subclassFeature"
+ ],
+ "stats": {
+  "ours": 2159,
+  "notfound": 1204,
+  "matched": 955,
+  "same": 572,
+  "override": 383,
+  "ambiguous_ping": 6,
+  "cleaned": 1
+ },
+ "overrides": [
+  {
+   "ENG_name": "Acolyte of Nature",
+   "pingstudio_name": "自然侍祭",
+   "old_variants": [
+    "自然侍僧"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Additional Arcane Shot Option",
+   "pingstudio_name": "額外秘法射擊選項",
+   "old_variants": [
+    "額外奧術射擊選項"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Additional Magical Secrets",
+   "pingstudio_name": "額外魔法秘密",
+   "old_variants": [
+    "額外魔法奧秘"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Additional Rune Known",
+   "pingstudio_name": "額外符文已知",
+   "old_variants": [
+    "額外已知符文"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Agile Parry",
+   "pingstudio_name": "靈巧格檔",
+   "old_variants": [
+    "靈巧格擋"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Alter Memories",
+   "pingstudio_name": "改動記憶",
+   "old_variants": [
+    "編演記憶"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Among the Dead",
+   "pingstudio_name": "常伴死亡",
+   "old_variants": [
+    "歷經死亡"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Ancestral Protectors",
+   "pingstudio_name": "先祖守護",
+   "old_variants": [
+    "先祖護衛"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Arcane Archer Lore",
+   "pingstudio_name": "魔射手學識",
+   "old_variants": [
+    "魔箭學識"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Arcane Charge",
+   "pingstudio_name": "秘法衝鋒",
+   "old_variants": [
+    "奧能衝鋒"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Arcane Deflection",
+   "pingstudio_name": "秘法偏斜",
+   "old_variants": [
+    "奧術偏斜"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Arcane Firearm",
+   "pingstudio_name": "奧法火器",
+   "old_variants": [
+    "奧術槍械"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Arcane Initiate",
+   "pingstudio_name": "奧法學徒",
+   "old_variants": [
+    "奧術傳承"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Arcane Mastery",
+   "pingstudio_name": "奧術宗師",
+   "old_variants": [
+    "奧術精通"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Arcane Recovery",
+   "pingstudio_name": "奧術恢復",
+   "old_variants": [
+    "奧術回想"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Arcane Shot",
+   "pingstudio_name": "秘法射擊",
+   "old_variants": [
+    "奧術射擊"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Arcane Shot Options",
+   "pingstudio_name": "秘法射擊選項",
+   "old_variants": [
+    "奧術射擊選項"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Arcane Tradition",
+   "pingstudio_name": "奧法學派",
+   "old_variants": [
+    "奧術傳承"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Arcane Tradition feature",
+   "pingstudio_name": "奧法學派能力",
+   "old_variants": [
+    "奧術傳承特性"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Arcane Ward",
+   "pingstudio_name": "奧法防護",
+   "old_variants": [
+    "奧術守禦"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Armor of Hexes",
+   "pingstudio_name": "巫咒護甲",
+   "old_variants": [
+    "巫咒盔甲"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Artificer Specialist Feature",
+   "pingstudio_name": "奇械師專業能力",
+   "old_variants": [
+    "奇械師專業特性"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Assassinate",
+   "pingstudio_name": "刺殺",
+   "old_variants": [
+    "暗殺"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Aura improvements",
+   "pingstudio_name": "靈光強化",
+   "old_variants": [
+    "靈光增效"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Aura of Warding",
+   "pingstudio_name": "防護靈光",
+   "old_variants": [
+    "守禦靈光"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Avatar of Battle",
+   "pingstudio_name": "戰鬥化身",
+   "old_variants": [
+    "戰爭化身"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Balm of the Summer Court",
+   "pingstudio_name": "仲夏庭院的芬馥",
+   "old_variants": [
+    "夏之王庭的芬馥"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Bard College",
+   "pingstudio_name": "吟遊學院",
+   "old_variants": [
+    "吟遊詩人學院"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Bard College feature",
+   "pingstudio_name": "吟遊學院能力",
+   "old_variants": [
+    "吟遊學院特性"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Bardic Inspiration",
+   "pingstudio_name": "吟遊激勵",
+   "old_variants": [
+    "吟遊詩人激勵"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Bardic Inspiration (d10)",
+   "pingstudio_name": "吟遊激勵(d10)",
+   "old_variants": [
+    "詩人激勵(d10)"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Bardic Inspiration (d12)",
+   "pingstudio_name": "吟遊激勵(d12)",
+   "old_variants": [
+    "詩人激勵(d12)"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Bardic Versatility",
+   "pingstudio_name": "多才詩人",
+   "old_variants": [
+    "替換詩歌"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Battlerager Armor",
+   "pingstudio_name": "戰狂護甲",
+   "old_variants": [
+    "戰狂裝甲"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Be the Light",
+   "pingstudio_name": "成為真光",
+   "old_variants": [
+    "成為光明"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Bear Spirit",
+   "pingstudio_name": "熊之精魂",
+   "old_variants": [
+    "熊精魂"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Beast Master",
+   "pingstudio_name": "獸王",
+   "old_variants": [
+    "馴獸師"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Beast Spells",
+   "pingstudio_name": "野獸施法",
+   "old_variants": [
+    "獸形施法"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Beguiling Defenses",
+   "pingstudio_name": "迷惑防護",
+   "old_variants": [
+    "斗轉星移"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Bend Luck",
+   "pingstudio_name": "竄改運氣",
+   "old_variants": [
+    "扭曲幸運"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Benign Transposition",
+   "pingstudio_name": "移形換位",
+   "old_variants": [
+    "王車易位"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Bestial Fury",
+   "pingstudio_name": "野性狂怒",
+   "old_variants": [
+    "獸性狂怒"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Blade Flourish",
+   "pingstudio_name": "鋒刃劍舞",
+   "old_variants": [
+    "劍舞"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Bladesinging",
+   "pingstudio_name": "劍詠傳承",
+   "old_variants": [
+    "劍詠者"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Blessed Healer",
+   "pingstudio_name": "祝聖醫者",
+   "old_variants": [
+    "神佑醫者"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Blindsense",
+   "pingstudio_name": "盲感",
+   "old_variants": [
+    "聽聲辨位"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Bonus Cantrip",
+   "pingstudio_name": "額外戲法",
+   "old_variants": [
+    "附贈戲法"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Bonus Proficiencies",
+   "pingstudio_name": "額外熟練",
+   "old_variants": [
+    "附贈熟練"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Bonus Proficiency",
+   "pingstudio_name": "額外熟練",
+   "old_variants": [
+    "附贈熟練項"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Brutal Critical (1 die)",
+   "pingstudio_name": "兇蠻重擊(1顆骰)",
+   "old_variants": [
+    "兇蠻重擊(1骰)"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Brutal Critical (2 dice)",
+   "pingstudio_name": "兇蠻重擊(2顆骰)",
+   "old_variants": [
+    "兇蠻重擊(2骰)"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Brutal Critical (3 dice)",
+   "pingstudio_name": "兇蠻重擊(3顆骰)",
+   "old_variants": [
+    "兇蠻重擊(3骰)"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Bulwark of Force",
+   "pingstudio_name": "壁壘之力",
+   "old_variants": [
+    "力場壁壘"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "By Any Means Necessary",
+   "pingstudio_name": "為目的不擇手段",
+   "old_variants": [
+    "為勝利，不擇手段"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Call the Hunt",
+   "pingstudio_name": "狩獵呼喚",
+   "old_variants": [
+    "狩獵之喚"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Cantrips (0-Level Spells)",
+   "pingstudio_name": "戲法",
+   "old_variants": [
+    "戲法（0環法術）"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Cavalier",
+   "pingstudio_name": "騎兵",
+   "old_variants": [
+    "驍騎士"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Celestial Resilience",
+   "pingstudio_name": "天族韌性",
+   "old_variants": [
+    "天界韌性"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Channel Divinity: Artisan's Blessing",
+   "pingstudio_name": "引導神力：工匠祝福",
+   "old_variants": [
+    "引導神力：鐵匠祝福"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Channel Divinity: Cloak of Shadows",
+   "pingstudio_name": "引導神力：陰影斗篷",
+   "old_variants": [
+    "引導神力：幽影斗篷"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Channel Divinity: Guided Strike",
+   "pingstudio_name": "引導神力：神導打擊",
+   "old_variants": [
+    "引導神力：導引打擊"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Channel Divinity: Invoke Duplicity",
+   "pingstudio_name": "引導神力：召喚假體",
+   "old_variants": [
+    "引導神力：召喚分身"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Channel Divinity: Path to the Grave",
+   "pingstudio_name": "引導神力：歸墓之途",
+   "old_variants": [
+    "引導神力：往墓之途"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Channel Divinity: Preserve Life",
+   "pingstudio_name": "引導神力：維繫生命",
+   "old_variants": [
+    "引導神力：維持生命"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Channel Divinity: Read Thoughts",
+   "pingstudio_name": "引導神力：閱讀思想",
+   "old_variants": [
+    "引導神力：讀心"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Channel Divinity: Touch of Death",
+   "pingstudio_name": "引導神力:死亡之觸",
+   "old_variants": [
+    "引導神力：死亡之觸"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Circle Forms",
+   "pingstudio_name": "結社型態",
+   "old_variants": [
+    "結社形態"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Circle of Mortality",
+   "pingstudio_name": "凡命循環",
+   "old_variants": [
+    "生死輪迴"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Cloak of Shadows",
+   "pingstudio_name": "暗影斗篷",
+   "old_variants": [
+    "幽影斗篷"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Clockwork Magic",
+   "pingstudio_name": "時械法術",
+   "old_variants": [
+    "時械魔法"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "College of Glamour",
+   "pingstudio_name": "迷惑學院",
+   "old_variants": [
+    "魅心學院"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "College of Lore",
+   "pingstudio_name": "軼聞學院",
+   "old_variants": [
+    "逸聞學院"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "College of Spirits",
+   "pingstudio_name": "靈魂學院",
+   "old_variants": [
+    "精魂學院"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Colossus Slayer",
+   "pingstudio_name": "巨怪獵者",
+   "old_variants": [
+    "巨像屠夫"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Combat Superiority",
+   "pingstudio_name": "戰鬥卓越",
+   "old_variants": [
+    "卓越戰技"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Controlled Chaos",
+   "pingstudio_name": "控制混沌",
+   "old_variants": [
+    "掌控混沌"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Corona of Light",
+   "pingstudio_name": "日冕光輝",
+   "old_variants": [
+    "光冕"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Countercharm",
+   "pingstudio_name": "反制迷惑",
+   "old_variants": [
+    "反迷惑"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Courage",
+   "pingstudio_name": "勇氣",
+   "old_variants": [
+    "勇敢"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Creative Crescendo",
+   "pingstudio_name": "高潮樂章",
+   "old_variants": [
+    "漸強創音"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Curving Shot",
+   "pingstudio_name": "曲射",
+   "old_variants": [
+    "曲線射擊"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Danger Sense",
+   "pingstudio_name": "險境感知",
+   "old_variants": [
+    "危機感應"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Dark Delirium",
+   "pingstudio_name": "黑暗妄霧",
+   "old_variants": [
+    "幻影黑幕"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Dark One's Blessing",
+   "pingstudio_name": "黑暗者賜福",
+   "old_variants": [
+    "黑暗賜福"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Dark One's Own Luck",
+   "pingstudio_name": "黑暗者強運",
+   "old_variants": [
+    "黑暗強運"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Death Strike",
+   "pingstudio_name": "死亡一擊",
+   "old_variants": [
+    "致命一擊"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Defensive Flourish",
+   "pingstudio_name": "防禦劍舞",
+   "old_variants": [
+    "守禦劍舞"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Defensive Tactics",
+   "pingstudio_name": "防禦性戰術",
+   "old_variants": [
+    "防守戰術"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Deft Explorer Improvement",
+   "pingstudio_name": "熟練探險家強化",
+   "old_variants": [
+    "熟練探險家增效"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Deft Strike",
+   "pingstudio_name": "機敏打擊",
+   "old_variants": [
+    "巧勁"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Defy Death",
+   "pingstudio_name": "反抗死亡",
+   "old_variants": [
+    "悍不畏死",
+    "蔑視死亡"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Desert",
+   "pingstudio_name": "沙漠",
+   "old_variants": [
+    "荒漠"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Destroy Undead (CR 2)",
+   "pingstudio_name": "摧毀不死 (CR 2)",
+   "old_variants": [
+    "摧毀不死生物 (CR 2)"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Destroy Undead (CR 3)",
+   "pingstudio_name": "摧毀不死 (CR 3)",
+   "old_variants": [
+    "摧毀不死生物 (CR 3)"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Destroy Undead (CR 4)",
+   "pingstudio_name": "摧毀不死 (CR 4)",
+   "old_variants": [
+    "摧毀不死生物 (CR 4)"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Disciple of the Elements",
+   "pingstudio_name": "元素門徒",
+   "old_variants": [
+    "四象門徒"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Divine Allegiance",
+   "pingstudio_name": "神聖忠誠",
+   "old_variants": [
+    "神聖誓忠"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Divine Domain feature",
+   "pingstudio_name": "神聖領域能力",
+   "old_variants": [
+    "領域特性"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Divine Fury",
+   "pingstudio_name": "神性狂怒",
+   "old_variants": [
+    "神性之怒"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Divine Health",
+   "pingstudio_name": "神性體魄",
+   "old_variants": [
+    "神佑"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Divine Intervention",
+   "pingstudio_name": "神力干預",
+   "old_variants": [
+    "神聖干預"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Divine Intervention Improvement",
+   "pingstudio_name": "神力干預強化",
+   "old_variants": [
+    "神聖干預增效"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Douse the Flame of Hope",
+   "pingstudio_name": "熄滅希望之火",
+   "old_variants": [
+    "掐滅希望"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Draconic Presence",
+   "pingstudio_name": "真龍威儀",
+   "old_variants": [
+    "龍之威儀"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Draconic Resilience",
+   "pingstudio_name": "龍族韌性",
+   "old_variants": [
+    "龍族體魄"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Dragon Ancestor",
+   "pingstudio_name": "龍族血統",
+   "old_variants": [
+    "巨龍先祖"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Dragon Wings",
+   "pingstudio_name": "龍之翼",
+   "old_variants": [
+    "龍翼"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Dread Ambusher",
+   "pingstudio_name": "懼怖伏兵",
+   "old_variants": [
+    "恐懼伏擊"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Druid Circle feature",
+   "pingstudio_name": "德魯伊結社能力",
+   "old_variants": [
+    "德魯伊結社特性"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Duty",
+   "pingstudio_name": "盡責",
+   "old_variants": [
+    "責任"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Echo Avatar",
+   "pingstudio_name": "迴音化身",
+   "old_variants": [
+    "迴音現身"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Elder Champion",
+   "pingstudio_name": "遠古鬥士",
+   "old_variants": [
+    "上古鬥士"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Eldritch Knight",
+   "pingstudio_name": "魔能騎士",
+   "old_variants": [
+    "奧法騎士"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Eldritch Master",
+   "pingstudio_name": "魔能大師",
+   "old_variants": [
+    "魔能掌控"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Eldritch Strike",
+   "pingstudio_name": "魔能打擊",
+   "old_variants": [
+    "奧法打擊"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Eldritch Versatility",
+   "pingstudio_name": "魔能選項",
+   "old_variants": [
+    "替換魔能"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Elegant Courtier",
+   "pingstudio_name": "典雅侍臣",
+   "old_variants": [
+    "雅臣"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Elemental Disciplines",
+   "pingstudio_name": "四象法門",
+   "old_variants": [
+    "法門"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Elk",
+   "pingstudio_name": "鹿",
+   "old_variants": [
+    "赤鹿"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Elusive",
+   "pingstudio_name": "捉摸不定",
+   "old_variants": [
+    "飄忽不定"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Emissary of Redemption",
+   "pingstudio_name": "救贖使者",
+   "old_variants": [
+    "救贖使節"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Enhanced Bond",
+   "pingstudio_name": "強化鏈接",
+   "old_variants": [
+    "強化連結"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Entropic Ward",
+   "pingstudio_name": "熵光防護",
+   "old_variants": [
+    "熵光結界"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Escape the Horde",
+   "pingstudio_name": "逃離眾敵",
+   "old_variants": [
+    "衝出重圍"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Ethereal Step",
+   "pingstudio_name": "靈界漫步",
+   "old_variants": [
+    "以太漫步"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Ever-Ready Shot",
+   "pingstudio_name": "常備射擊",
+   "old_variants": [
+    "有箭無患"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Exceptional Training",
+   "pingstudio_name": "超絕訓練",
+   "old_variants": [
+    "特殊訓練"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Expanded Spell List",
+   "pingstudio_name": "擴展法術列表",
+   "old_variants": [
+    "擴充套件法術列表"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Extra Attack Improvement",
+   "pingstudio_name": "額外攻擊強化",
+   "old_variants": [
+    "額外攻擊增效"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Extra Elemental Discipline",
+   "pingstudio_name": "額外四象法門",
+   "old_variants": [
+    "額外法門"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Eye for Detail",
+   "pingstudio_name": "明察之眼",
+   "old_variants": [
+    "鑑識之眼"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Eye for Weakness",
+   "pingstudio_name": "識破弱點",
+   "old_variants": [
+    "伺隙銳瞳"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Faithful Summons",
+   "pingstudio_name": "忠誠召喚",
+   "old_variants": [
+    "忠誠牧畜"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Fanatical Focus",
+   "pingstudio_name": "狂熱專注",
+   "old_variants": [
+    "專心熾志"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Fancy Footwork",
+   "pingstudio_name": "華麗步法",
+   "old_variants": [
+    "夢幻舞步"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Favored Enemy and Natural Explorer improvements",
+   "pingstudio_name": "宿敵和自然探索者強化",
+   "old_variants": [
+    "增加宿敵及偏好環境"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Favored Enemy improvement",
+   "pingstudio_name": "宿敵強化",
+   "old_variants": [
+    "增加宿敵"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Favored by the Gods",
+   "pingstudio_name": "諸神眷顧",
+   "old_variants": [
+    "眾神眷恩"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Ferocious Charger",
+   "pingstudio_name": "勇猛衝鋒",
+   "old_variants": [
+    "衝鋒陷陣"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Fey Presence",
+   "pingstudio_name": "妖精威儀",
+   "old_variants": [
+    "妖精儀態"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Fey Wanderer Magic",
+   "pingstudio_name": "妖精漫遊者法術",
+   "old_variants": [
+    "妖精漫遊者魔法"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Fiendish Resilience",
+   "pingstudio_name": "邪魔韌性",
+   "old_variants": [
+    "邪魔體魄"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Fight the Greater Evil",
+   "pingstudio_name": "追尋以迎戰大惡",
+   "old_variants": [
+    "尋強敵，心無旁騖"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Fighting Spirit",
+   "pingstudio_name": "戰鬥之魂",
+   "old_variants": [
+    "鬥戰之魂"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Flexible Casting",
+   "pingstudio_name": "易變施法",
+   "old_variants": [
+    "靈活施法"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Flurry of Healing and Harm",
+   "pingstudio_name": "活殺自在",
+   "old_variants": [
+    "生殺予奪"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Foe Slayer",
+   "pingstudio_name": "眾敵屠戮",
+   "old_variants": [
+    "屠滅眾敵"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Font of Inspiration",
+   "pingstudio_name": "激勵湧泉",
+   "old_variants": [
+    "激勵之源"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Fungal Body",
+   "pingstudio_name": "真菌身軀",
+   "old_variants": [
+    "真菌之軀"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Gathered Swarm",
+   "pingstudio_name": "蜂聚集群",
+   "old_variants": [
+    "蜂聚叢集"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Grim Harvest",
+   "pingstudio_name": "殘怖收割",
+   "old_variants": [
+    "懼怖收割"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Guardian Spirit",
+   "pingstudio_name": "守護精魂",
+   "old_variants": [
+    "精魂守衛"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Guiding Whispers",
+   "pingstudio_name": "指引低語",
+   "old_variants": [
+    "呢喃指引"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Halo of Spores",
+   "pingstudio_name": "孢子光環",
+   "old_variants": [
+    "孢子環繞"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Hawk Spirit",
+   "pingstudio_name": "鷹之精魂",
+   "old_variants": [
+    "鷹精魂"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Heart of the Storm",
+   "pingstudio_name": "暴風之心",
+   "old_variants": [
+    "風暴之心"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Hearth of Moonlight and Shadow",
+   "pingstudio_name": "月光與陰影之家",
+   "old_variants": [
+    "月光陰影的爐心"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Helpful",
+   "pingstudio_name": "好幫手",
+   "old_variants": [
+    "樂於助人"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Hide in Plain Sight",
+   "pingstudio_name": "避人耳目",
+   "old_variants": [
+    "蔽於平野"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Holy Nimbus",
+   "pingstudio_name": "神聖光輪",
+   "old_variants": [
+    "至聖光輪"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Horizon Walker",
+   "pingstudio_name": "境界行者",
+   "old_variants": [
+    "邊界行者"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Horizon Walker Magic",
+   "pingstudio_name": "境界行者魔法",
+   "old_variants": [
+    "邊界行者魔法"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Hour of Reaping",
+   "pingstudio_name": "索命之時",
+   "old_variants": [
+    "索命鐮"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Hunter's Prey",
+   "pingstudio_name": "狩者獵物",
+   "old_variants": [
+    "獵殺技藝"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Hunter's Sense",
+   "pingstudio_name": "獵人感知",
+   "old_variants": [
+    "獵手感知"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Hurl Through Hell",
+   "pingstudio_name": "直墮地獄",
+   "old_variants": [
+    "直墜噩夢"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Implements of Mercy",
+   "pingstudio_name": "命流之器",
+   "old_variants": [
+    "操命本事"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Improved Combat Superiority (d10)",
+   "pingstudio_name": "精通戰鬥卓越(d10)",
+   "old_variants": [
+    "精通卓越戰技(d10)"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Improved Combat Superiority (d12)",
+   "pingstudio_name": "精通戰鬥卓越(d12)",
+   "old_variants": [
+    "精通卓越戰技(d12)"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Improved Critical",
+   "pingstudio_name": "強化重擊",
+   "old_variants": [
+    "精通重擊"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Improved Divine Smite",
+   "pingstudio_name": "強化至聖斬",
+   "old_variants": [
+    "精通至聖斬"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Improved Duplicity",
+   "pingstudio_name": "強化假體",
+   "old_variants": [
+    "精通分身"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Improved Flare",
+   "pingstudio_name": "強化閃耀",
+   "old_variants": [
+    "精通閃光"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Improved Minor Illusion",
+   "pingstudio_name": "精通次級幻象",
+   "old_variants": [
+    "精通次級幻術"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Indestructible Life",
+   "pingstudio_name": "不滅生命",
+   "old_variants": [
+    "永恆生命"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Indomitable Improvement",
+   "pingstudio_name": "不屈強化",
+   "old_variants": [
+    "不屈增效"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Infectious Fury",
+   "pingstudio_name": "怒火侵蝕",
+   "old_variants": [
+    "感染之怒"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Infectious Inspiration",
+   "pingstudio_name": "啟悟傳播",
+   "old_variants": [
+    "傳播鼓舞"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Inquisitive",
+   "pingstudio_name": "審訊者",
+   "old_variants": [
+    "調查員"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Insightful Fighting",
+   "pingstudio_name": "戰鬥洞察",
+   "old_variants": [
+    "戰術洞悉"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Insightful Manipulator",
+   "pingstudio_name": "洞察能手",
+   "old_variants": [
+    "帷幄之士"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Inspiring Smite",
+   "pingstudio_name": "鼓舞一擊",
+   "old_variants": [
+    "鼓舞斬"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Instinctive Charm",
+   "pingstudio_name": "本能魅惑",
+   "old_variants": [
+    "直覺魅惑"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Instinctive Pounce",
+   "pingstudio_name": "直覺猛撲",
+   "old_variants": [
+    "莽馳"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Intoxicated Frenzy",
+   "pingstudio_name": "酒瘋狂醉",
+   "old_variants": [
+    "酣醉若狂"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Invincible Conqueror",
+   "pingstudio_name": "無敵征服者",
+   "old_variants": [
+    "不移勝者"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Iron Mind",
+   "pingstudio_name": "鋼鐵心智",
+   "old_variants": [
+    "鋼鐵意志"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Jack of All Trades",
+   "pingstudio_name": "全能高手",
+   "old_variants": [
+    "萬事通"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Keeper of Souls",
+   "pingstudio_name": "守魂者",
+   "old_variants": [
+    "引魂明燈"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Kensei's Shot",
+   "pingstudio_name": "劍聖神射",
+   "old_variants": [
+    "持弓審固"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Ki",
+   "pingstudio_name": "氣",
+   "old_variants": [
+    "Ki"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Kindle the Light",
+   "pingstudio_name": "點燃光明",
+   "old_variants": [
+    "點亮光明"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Know Your Enemy",
+   "pingstudio_name": "知己知彼",
+   "old_variants": [
+    "料敵機先"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Law",
+   "pingstudio_name": "律法",
+   "old_variants": [
+    "守序"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Limited Wish",
+   "pingstudio_name": "有限許願術",
+   "old_variants": [
+    "有限祈願術"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Magic Arrow",
+   "pingstudio_name": "魔法箭矢",
+   "old_variants": [
+    "注魔箭矢"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Magic Awareness",
+   "pingstudio_name": "察覺魔法",
+   "old_variants": [
+    "魔法察覺"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Magic Kensei Weapons",
+   "pingstudio_name": "魔法劍聖武器",
+   "old_variants": [
+    "劍氣"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Magic-User's Nemesis",
+   "pingstudio_name": "魔法剋星",
+   "old_variants": [
+    "魔法使的剋星"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Magical Ambush",
+   "pingstudio_name": "魔法伏擊",
+   "old_variants": [
+    "詭術伏擊"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Magical Secrets",
+   "pingstudio_name": "魔法秘密",
+   "old_variants": [
+    "魔法奧秘"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Major Transformation",
+   "pingstudio_name": "強效變化",
+   "old_variants": [
+    "高等轉化"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Malleable Illusions",
+   "pingstudio_name": "可塑幻象",
+   "old_variants": [
+    "易變幻象"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Manifest Echo",
+   "pingstudio_name": "顯現迴音",
+   "old_variants": [
+    "迴音顯現"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Manifest Mind",
+   "pingstudio_name": "神識顯現",
+   "old_variants": [
+    "思維具現"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Mantle of Inspiration",
+   "pingstudio_name": "激勵光環",
+   "old_variants": [
+    "靈感織衣"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Mantle of Majesty",
+   "pingstudio_name": "威嚴光環",
+   "old_variants": [
+    "威儀作錦"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Mantle of Whispers",
+   "pingstudio_name": "低語斗篷",
+   "old_variants": [
+    "低語光環"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Martial Archetype feature",
+   "pingstudio_name": "武術範型能力",
+   "old_variants": [
+    "範型特性"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Master Scrivener",
+   "pingstudio_name": "書士宗師",
+   "old_variants": [
+    "大書士"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Master of Intrigue",
+   "pingstudio_name": "陰謀大師",
+   "old_variants": [
+    "謀陷大師"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Master of Nature",
+   "pingstudio_name": "自然之主",
+   "old_variants": [
+    "自然大師"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Mastery of Death",
+   "pingstudio_name": "掌握生死",
+   "old_variants": [
+    "握生死"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Mighty Summoner",
+   "pingstudio_name": "強力召喚者",
+   "old_variants": [
+    "全能牧者"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Mighty Swarm",
+   "pingstudio_name": "壯大集群",
+   "old_variants": [
+    "壯大叢集"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Minor Conjuration",
+   "pingstudio_name": "次級咒喚",
+   "old_variants": [
+    "次級咒術"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Misdirection",
+   "pingstudio_name": "誤導攻擊",
+   "old_variants": [
+    "誤導"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Misty Escape",
+   "pingstudio_name": "霧遁",
+   "old_variants": [
+    "霧隱遁行"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Mobile Flourish",
+   "pingstudio_name": "靈活劍舞",
+   "old_variants": [
+    "推擊劍舞"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Monastic Tradition",
+   "pingstudio_name": "宗派傳承",
+   "old_variants": [
+    "修行宗派"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Monastic Tradition feature",
+   "pingstudio_name": "宗派傳承能力",
+   "old_variants": [
+    "宗派特性"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Multiattack Defense",
+   "pingstudio_name": "防禦多重攻擊",
+   "old_variants": [
+    "多重防禦"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Natural Explorer improvement",
+   "pingstudio_name": "自然探索者強化",
+   "old_variants": [
+    "增加偏好環境"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "No Mercy for the Wicked",
+   "pingstudio_name": "對惡徒不留慈悲",
+   "old_variants": [
+    "對惡徒，絕無憐憫"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Oath of the Ancients",
+   "pingstudio_name": "遠古之誓",
+   "old_variants": [
+    "古賢之誓"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "One with the Word",
+   "pingstudio_name": "書人合一",
+   "old_variants": [
+    "一字同心"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Opportunist",
+   "pingstudio_name": "趁人之危",
+   "old_variants": [
+    "靈機一斬"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Optional Rule: Firearm Proficiency",
+   "pingstudio_name": "可選規則：火器熟練",
+   "old_variants": [
+    "可選規則:槍械熟練"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Otherworldly Patron feature",
+   "pingstudio_name": "異界宗主能力",
+   "old_variants": [
+    "異界宗主特性"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Otherworldly Wings",
+   "pingstudio_name": "超凡之翼",
+   "old_variants": [
+    "異界光翼"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Overchannel",
+   "pingstudio_name": "重載導魔",
+   "old_variants": [
+    "超限導能"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Pact Boon",
+   "pingstudio_name": "契約恩賜",
+   "old_variants": [
+    "魔契恩澤"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Panacea",
+   "pingstudio_name": "萬靈密藥",
+   "old_variants": [
+    "萬靈秘藥"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Path Feature",
+   "pingstudio_name": "道途能力",
+   "old_variants": [
+    "道途特性"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Path of the Totem Warrior",
+   "pingstudio_name": "圖騰勇士道途",
+   "old_variants": [
+    "圖騰武者道途"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Peerless Skill",
+   "pingstudio_name": "絕代技能",
+   "old_variants": [
+    "超凡技藝"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Power Surge",
+   "pingstudio_name": "力量湧動",
+   "old_variants": [
+    "魔力潮湧浪"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Preparing and Casting Spells",
+   "pingstudio_name": "法術的準備和施展",
+   "old_variants": [
+    "法術的準備與施展"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Preserve Your Own Light",
+   "pingstudio_name": "維持己身光輝",
+   "old_variants": [
+    "維持光明"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Primal Champion",
+   "pingstudio_name": "原初勇士",
+   "old_variants": [
+    "原初鬥士"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Primal Companion",
+   "pingstudio_name": "原初動物夥伴",
+   "old_variants": [
+    "原初伴侶"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Primal Knowledge",
+   "pingstudio_name": "原初見聞",
+   "old_variants": [
+    "原初學識"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Primal Strike",
+   "pingstudio_name": "原初打擊",
+   "old_variants": [
+    "原力蠻擊"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Projected Ward",
+   "pingstudio_name": "投射防護",
+   "old_variants": [
+    "投射守禦"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Psi-Bolstered Knack",
+   "pingstudio_name": "靈能訣竅",
+   "old_variants": [
+    "靈振訣竅"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Psionic Strike",
+   "pingstudio_name": "靈能擊打",
+   "old_variants": [
+    "靈能打擊"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Psychic Blades",
+   "pingstudio_name": "精神之刃",
+   "old_variants": [
+    "心靈之刃"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Purple Dragon Knight (Banneret)",
+   "pingstudio_name": "紫龍騎士（旗將）",
+   "old_variants": [
+    "紫龍騎士(旗將)"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Quivering Palm",
+   "pingstudio_name": "震顫掌",
+   "old_variants": [
+    "滲透勁"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Radiant Soul",
+   "pingstudio_name": "光輝之魂",
+   "old_variants": [
+    "光耀之魂"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Radiant Sun Bolt",
+   "pingstudio_name": "日光箭",
+   "old_variants": [
+    "耀陽箭"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Rakish Audacity",
+   "pingstudio_name": "放蕩無畏",
+   "old_variants": [
+    "瀟灑無畏"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Rallying Cry",
+   "pingstudio_name": "鼓舞戰吼",
+   "old_variants": [
+    "重整姿態"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Ranger Archetype feature",
+   "pingstudio_name": "遊俠範型能力",
+   "old_variants": [
+    "範型特性"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Ranger's Companion",
+   "pingstudio_name": "遊俠動物夥伴",
+   "old_variants": [
+    "遊俠伴侶"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Rapid Strike",
+   "pingstudio_name": "迅捷打擊",
+   "old_variants": [
+    "燕返"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Reckless Abandon",
+   "pingstudio_name": "魯莽放蕩",
+   "old_variants": [
+    "兇蠻無羈"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Relentless",
+   "pingstudio_name": "頑強",
+   "old_variants": [
+    "堅韌"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Relentless Avenger",
+   "pingstudio_name": "無盡復仇",
+   "old_variants": [
+    "堅韌復仇"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Relentless Rage",
+   "pingstudio_name": "頑強狂暴",
+   "old_variants": [
+    "堅韌狂暴"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Restitution",
+   "pingstudio_name": "為惡行盡力補償",
+   "old_variants": [
+    "遇惡果，盡力補償"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Restriction: Knighthood",
+   "pingstudio_name": "限制：騎士爵位",
+   "old_variants": [
+    "限制：限定騎士"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Retaliation",
+   "pingstudio_name": "復仇",
+   "old_variants": [
+    "報償"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Roguish Archetype feature",
+   "pingstudio_name": "遊蕩者範型能力",
+   "old_variants": [
+    "遊蕩者範型特性"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Rule with an Iron Fist",
+   "pingstudio_name": "以鐵腕統治",
+   "old_variants": [
+    "鐵腕統治"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Sacred Oath feature",
+   "pingstudio_name": "神聖誓言能力",
+   "old_variants": [
+    "聖誓特性"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Saint of Forge and Fire",
+   "pingstudio_name": "火與鋼的聖徒",
+   "old_variants": [
+    "鍛爐與烈焰的聖徒"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Scornful Rebuke",
+   "pingstudio_name": "輕蔑斥喝",
+   "old_variants": [
+    "輕蔑呵斥"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Scout",
+   "pingstudio_name": "斥侯",
+   "old_variants": [
+    "斥候"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Sculpt Spells",
+   "pingstudio_name": "形塑法術",
+   "old_variants": [
+    "法術塑形"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Searing Arc Strike",
+   "pingstudio_name": "熱弧襲",
+   "old_variants": [
+    "熱能襲"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Searing Sunburst",
+   "pingstudio_name": "熾熱爆陽",
+   "old_variants": [
+    "焰陽爆"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Second Wind Improvement",
+   "pingstudio_name": "回氣強化",
+   "old_variants": [
+    "回氣增效"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Shadow Arts",
+   "pingstudio_name": "影之技藝",
+   "old_variants": [
+    "暗影技藝"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Shadow Lore",
+   "pingstudio_name": "陰影學識",
+   "old_variants": [
+    "陰暗學識"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Shadow Magic",
+   "pingstudio_name": "幽影魔法",
+   "old_variants": [
+    "暗影魔法"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Shadow Martyr",
+   "pingstudio_name": "陰影殉道者",
+   "old_variants": [
+    "影之殉難"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Shadowy Dodge",
+   "pingstudio_name": "暗影閃避",
+   "old_variants": [
+    "如影隨形"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Shapechanger",
+   "pingstudio_name": "變形者",
+   "old_variants": [
+    "變形生物"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Sharpen the Blade",
+   "pingstudio_name": "鋒銳劍刃",
+   "old_variants": [
+    "鋒銳劍影"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Shelter the Light",
+   "pingstudio_name": "守護明光",
+   "old_variants": [
+    "守護光明"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Shielding Storm",
+   "pingstudio_name": "護盾風暴",
+   "old_variants": [
+    "風暴之盾"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Slashing Flourish",
+   "pingstudio_name": "順劈劍舞",
+   "old_variants": [
+    "亂擊劍舞"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Slayer's Prey",
+   "pingstudio_name": "殺手獵物",
+   "old_variants": [
+    "狩獵開始"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Slippery Mind",
+   "pingstudio_name": "靈活心智",
+   "old_variants": [
+    "圓滑心智"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Song of Rest (d10)",
+   "pingstudio_name": "紓壓曲(d10)",
+   "old_variants": [
+    "休憩曲(d10)"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Song of Rest (d12)",
+   "pingstudio_name": "紓壓曲(d12)",
+   "old_variants": [
+    "休憩曲(d12)"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Song of Rest (d8)",
+   "pingstudio_name": "紓壓曲(d8)",
+   "old_variants": [
+    "休憩曲(d8)"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Sorcerous Origin feature",
+   "pingstudio_name": "術法起源能力",
+   "old_variants": [
+    "術法起源特性"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Sorcerous Restoration",
+   "pingstudio_name": "術法復原",
+   "old_variants": [
+    "術法復甦"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Sorcerous Versatility",
+   "pingstudio_name": "術法變換",
+   "old_variants": [
+    "替換術法"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Soul of Deceit",
+   "pingstudio_name": "欺瞞之魂",
+   "old_variants": [
+    "瞞天之魂"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Soul of Vengeance",
+   "pingstudio_name": "報復之魂",
+   "old_variants": [
+    "復仇之魂"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Spectral Defense",
+   "pingstudio_name": "虛體防禦",
+   "old_variants": [
+    "靈體防禦"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Spell Breaker",
+   "pingstudio_name": "法術破壞者",
+   "old_variants": [
+    "破法者"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Spellcaster Sidekick",
+   "pingstudio_name": "施法協力者",
+   "old_variants": [
+    "施法者協力者"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Spellcasting Ability",
+   "pingstudio_name": "施法關鍵屬性",
+   "old_variants": [
+    "施法屬性"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Spellcasting Focus",
+   "pingstudio_name": "施法法器",
+   "old_variants": [
+    "法器"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Spiked Retribution",
+   "pingstudio_name": "尖刺反擊",
+   "old_variants": [
+    "釘刺反衝"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Spirit Seeker",
+   "pingstudio_name": "精魂尋訪者",
+   "old_variants": [
+    "精魄尋者"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Spirit Tales",
+   "pingstudio_name": "靈魂傳說",
+   "old_variants": [
+    "邊欄"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Spiritual Focus",
+   "pingstudio_name": "靈魂法器",
+   "old_variants": [
+    "精魂法器"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Split Enchantment",
+   "pingstudio_name": "分散惑控",
+   "old_variants": [
+    "分裂惑控"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Spreading Spores",
+   "pingstudio_name": "散佈孢子",
+   "old_variants": [
+    "擴散孢子"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Steady Aim",
+   "pingstudio_name": "手穩就準",
+   "old_variants": [
+    "穩定瞄準"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Steady Eye",
+   "pingstudio_name": "穩定之眼",
+   "old_variants": [
+    "目不轉睛"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Step of the Wind",
+   "pingstudio_name": "飛簷走壁",
+   "old_variants": [
+    "疾步如風"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Stillness of Mind",
+   "pingstudio_name": "心頭滅卻",
+   "old_variants": [
+    "心如止水"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Storm Guide",
+   "pingstudio_name": "暴風導向",
+   "old_variants": [
+    "風暴導向"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Storm Sorcery",
+   "pingstudio_name": "暴風術法",
+   "old_variants": [
+    "風暴術法"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Stormborn",
+   "pingstudio_name": "風暴之子",
+   "old_variants": [
+    "風暴降生"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Strength Above All",
+   "pingstudio_name": "力量高於一切",
+   "old_variants": [
+    "力量至上"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Strength before Death",
+   "pingstudio_name": "迴光返照",
+   "old_variants": [
+    "生死流轉"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Subclass Feature",
+   "pingstudio_name": "子職業能力",
+   "old_variants": [
+    "子職特性"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Sudden Strike",
+   "pingstudio_name": "突發猛擊",
+   "old_variants": [
+    "瞬息打擊"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Summon Wildfire Spirit",
+   "pingstudio_name": "召喚野火精魄",
+   "old_variants": [
+    "召喚野火精魂"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Sun Shield",
+   "pingstudio_name": "輝日護盾",
+   "old_variants": [
+    "太陽盾"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Superior Critical",
+   "pingstudio_name": "卓越重擊",
+   "old_variants": [
+    "高效重擊"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Superior Hunter's Defense",
+   "pingstudio_name": "卓越獵人防禦",
+   "old_variants": [
+    "高效防守戰術"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Superior Inspiration",
+   "pingstudio_name": "卓越激勵",
+   "old_variants": [
+    "先發激勵"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Superior Mobility",
+   "pingstudio_name": "優越機動",
+   "old_variants": [
+    "優異靈活"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Supernatural Defense",
+   "pingstudio_name": "超常防禦",
+   "old_variants": [
+    "異能防護"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Supreme Sneak",
+   "pingstudio_name": "卓越潛行",
+   "old_variants": [
+    "極效潛行"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Survivalist",
+   "pingstudio_name": "求生專家",
+   "old_variants": [
+    "生存專家"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Swarmkeeper",
+   "pingstudio_name": "集群守衛",
+   "old_variants": [
+    "叢集守衛"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Swarmkeeper Magic",
+   "pingstudio_name": "集群守衛魔法",
+   "old_variants": [
+    "叢集守衛魔法"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Swashbuckler",
+   "pingstudio_name": "風流劍客",
+   "old_variants": [
+    "劍客"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Symbiotic Entity",
+   "pingstudio_name": "共生實體",
+   "old_variants": [
+    "一體共生"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Tactical Wit",
+   "pingstudio_name": "戰術思維",
+   "old_variants": [
+    "戰術之智"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Tales from Beyond",
+   "pingstudio_name": "先世傳說",
+   "old_variants": [
+    "彼岸故事"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Telekinetic Adept",
+   "pingstudio_name": "念力擅長",
+   "old_variants": [
+    "念力精通"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Tempest Domain",
+   "pingstudio_name": "暴風領域",
+   "old_variants": [
+    "風暴領域"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Tempestuous Magic",
+   "pingstudio_name": "風暴魔法",
+   "old_variants": [
+    "暴風魔法"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Tenets of the Ancients",
+   "pingstudio_name": "遠古之信條",
+   "old_variants": [
+    "古賢之信條"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "The Fathomless",
+   "pingstudio_name": "深海意志",
+   "old_variants": [
+    "深海意志宗主"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "The Great Old One",
+   "pingstudio_name": "舊日支配者",
+   "old_variants": [
+    "舊日支配者宗主"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "The Hexblade",
+   "pingstudio_name": "咒劍士",
+   "old_variants": [
+    "咒劍宗主"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "The Magic of Artifice",
+   "pingstudio_name": "技藝的魔法",
+   "old_variants": [
+    "奇械的魔法"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "The Undying",
+   "pingstudio_name": "不朽者",
+   "old_variants": [
+    "不朽者宗主"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Thief",
+   "pingstudio_name": "竊賊",
+   "old_variants": [
+    "盜賊"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Thief's Reflexes",
+   "pingstudio_name": "竊賊反射",
+   "old_variants": [
+    "竊盜本能"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Thought Shield",
+   "pingstudio_name": "思想護盾",
+   "old_variants": [
+    "思維之盾"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Thunderbolt Strike",
+   "pingstudio_name": "雷電猛擊",
+   "old_variants": [
+    "雷鳴打擊"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Tides of Chaos",
+   "pingstudio_name": "混亂之潮",
+   "old_variants": [
+    "混沌之潮"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Tiger",
+   "pingstudio_name": "虎",
+   "old_variants": [
+    "老虎"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Timeless Body",
+   "pingstudio_name": "不老身軀",
+   "old_variants": [
+    "不朽身"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Tipsy Sway",
+   "pingstudio_name": "微醺搖擺",
+   "old_variants": [
+    "酣醉若狂"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Tireless Spirit",
+   "pingstudio_name": "不懈戰魂",
+   "old_variants": [
+    "不懈"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Tool Proficiency",
+   "pingstudio_name": "本職工具",
+   "old_variants": [
+    "工具熟練"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Tools of the Trade",
+   "pingstudio_name": "本職工具",
+   "old_variants": [
+    "行業工具"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Totem Spirit",
+   "pingstudio_name": "圖騰精魂",
+   "old_variants": [
+    "圖騰精魄"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Totemic Attunement",
+   "pingstudio_name": "圖騰調律",
+   "old_variants": [
+    "圖騰同調"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Touch of Death",
+   "pingstudio_name": "死之觸",
+   "old_variants": [
+    "往生咒"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Touch of the Long Death",
+   "pingstudio_name": "長眠觸",
+   "old_variants": [
+    "永亡觸"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Tranquility",
+   "pingstudio_name": "凝神境",
+   "old_variants": [
+    "寧神境"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Turn Undead",
+   "pingstudio_name": "驅散不死",
+   "old_variants": [
+    "驅散不死生物"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Umbral Form",
+   "pingstudio_name": "暗影型態",
+   "old_variants": [
+    "影靈形態"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Umbral Sight",
+   "pingstudio_name": "幽影視覺",
+   "old_variants": [
+    "陰影視野"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Unarmored Movement improvement",
+   "pingstudio_name": "無甲移動強化",
+   "old_variants": [
+    "無甲移動增效"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Unbreakable Majesty",
+   "pingstudio_name": "無敵威嚴",
+   "old_variants": [
+    "不破威儀"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Undead Thralls",
+   "pingstudio_name": "不死奴僕",
+   "old_variants": [
+    "不死生物僕役"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Undying Nature",
+   "pingstudio_name": "不朽天性",
+   "old_variants": [
+    "不朽之理"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Undying Sentinel",
+   "pingstudio_name": "不朽衛士",
+   "old_variants": [
+    "不滅哨衛"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Unearthly Recovery",
+   "pingstudio_name": "神秘痊癒",
+   "old_variants": [
+    "神賜痊癒"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Unerring Accuracy",
+   "pingstudio_name": "神準精確",
+   "old_variants": [
+    "精妙劍法"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Unerring Eye",
+   "pingstudio_name": "精準之眼",
+   "old_variants": [
+    "火眼金睛"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Unwavering Mark",
+   "pingstudio_name": "堅定印記",
+   "old_variants": [
+    "堅定之印"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Unyielding Spirit",
+   "pingstudio_name": "不屈之魂",
+   "old_variants": [
+    "頑強精神"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Use Magic Device",
+   "pingstudio_name": "使用魔法設備",
+   "old_variants": [
+    "使用魔法裝置"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Vengeful Ancestors",
+   "pingstudio_name": "復仇先祖",
+   "old_variants": [
+    "仇魂先祖"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Vigilant Defender",
+   "pingstudio_name": "警戒防衛者",
+   "old_variants": [
+    "警戒守衛"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Visions of the Past",
+   "pingstudio_name": "過去之景",
+   "old_variants": [
+    "透視過去"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Warding Flare",
+   "pingstudio_name": "閃耀防護",
+   "old_variants": [
+    "守禦閃光"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Warding Maneuver",
+   "pingstudio_name": "防護戰術",
+   "old_variants": [
+    "守護戰技"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Warrior of the Gods",
+   "pingstudio_name": "諸神勇士",
+   "old_variants": [
+    "神之勇者"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Watcher's Will",
+   "pingstudio_name": "守望意志",
+   "old_variants": [
+    "守望之志"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Wild Shape Improvement",
+   "pingstudio_name": "荒野形態強化",
+   "old_variants": [
+    "荒野形態增效"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Wind Soul",
+   "pingstudio_name": "清風之魂",
+   "old_variants": [
+    "清風之靈"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Wisdom of the Spirit",
+   "pingstudio_name": "靈魂感知",
+   "old_variants": [
+    "精魂感知"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Wizardly Quill",
+   "pingstudio_name": "法師之筆",
+   "old_variants": [
+    "法師筆"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Word of the Spirit",
+   "pingstudio_name": "靈魂之語",
+   "old_variants": [
+    "精魂之語"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Words of Terror",
+   "pingstudio_name": "駭人言詞",
+   "old_variants": [
+    "驚駭之語"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Zealous Presence",
+   "pingstudio_name": "狂熱之姿",
+   "old_variants": [
+    "狂熱威儀"
+   ],
+   "kind": "override"
+  }
+ ]
+}

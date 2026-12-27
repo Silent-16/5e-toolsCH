@@ -1,0 +1,2692 @@
+{
+ "說明": "物品譯名覆寫表（使用者裁決 2026-12-27：全分類一律使用 pingstudio 譯名，查不到保留 kiwee 譯名簡轉繁）。以 ENG_name 對照；異體字已正規化；ping 多譯名取多數決；尾隨括號註記與內嵌英文已清理（見 tools/make_overrides.py）。",
+ "category": "items",
+ "label": "物品",
+ "tags": [
+  "item"
+ ],
+ "stats": {
+  "ours": 2859,
+  "matched": 944,
+  "same": 610,
+  "override": 334,
+  "notfound": 1915,
+  "cleaned": 1,
+  "ambiguous_ping": 4
+ },
+ "overrides": [
+  {
+   "ENG_name": "+1 Arcane Grimoire",
+   "pingstudio_name": "+1 奧法秘書",
+   "old_variants": [
+    "+1 奧法秘典"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "+1 Rod of the Pact Keeper",
+   "pingstudio_name": "+1 掌契者權杖",
+   "old_variants": [
+    "+1 契約掌控者權杖"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "+2 Arcane Grimoire",
+   "pingstudio_name": "+2 奧法秘書",
+   "old_variants": [
+    "+2 奧法秘典"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "+2 Rod of the Pact Keeper",
+   "pingstudio_name": "+2 掌契者權杖",
+   "old_variants": [
+    "+2 契約掌控者權杖"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "+3 Arcane Grimoire",
+   "pingstudio_name": "+3 奧法秘書",
+   "old_variants": [
+    "+3 奧法秘典"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "+3 Rod of the Pact Keeper",
+   "pingstudio_name": "+3 掌契者權杖",
+   "old_variants": [
+    "+3 契約掌控者權杖"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "A Question of Enmity",
+   "pingstudio_name": "關於敵意的問題",
+   "old_variants": [
+    "關於樹敵"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Acid (vial)",
+   "pingstudio_name": "強酸(小瓶裝)",
+   "old_variants": [
+    "強酸 (小瓶)"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Alertness",
+   "pingstudio_name": "警示",
+   "old_variants": [
+    "警覺"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Alexandrite",
+   "pingstudio_name": "亞歷山大變石",
+   "old_variants": [
+    "亞歷山大綠石"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Amethyst",
+   "pingstudio_name": "紫晶",
+   "old_variants": [
+    "紫水晶"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Amulet of Health",
+   "pingstudio_name": "強健護符",
+   "old_variants": [
+    "健康護符"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Amulet of Proof against Detection and Location",
+   "pingstudio_name": "反偵測定位護符",
+   "old_variants": [
+    "反偵護符"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Antitoxin (vial)",
+   "pingstudio_name": "解毒劑 (瓶)",
+   "old_variants": [
+    "抗毒劑 (小瓶)"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Apparatus of Kwalish",
+   "pingstudio_name": "誇力許設備",
+   "old_variants": [
+    "誇力許裝置"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Arrow-Catching Shield",
+   "pingstudio_name": "捕箭盾",
+   "old_variants": [
+    "吸矢盾"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Assisted Escape",
+   "pingstudio_name": "援助逃脫",
+   "old_variants": [
+    "援助脫離"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Azurite",
+   "pingstudio_name": "藍銅礦",
+   "old_variants": [
+    "藍銅礦石"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Ball Bearings (bag of 1,000)",
+   "pingstudio_name": "滾珠(一袋1,000粒)",
+   "old_variants": [
+    "滾珠 (一袋1,000粒)"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Banded Agate",
+   "pingstudio_name": "條紋瑪瑙",
+   "old_variants": [
+    "帶狀瑪瑙"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Banner of the Krig Rune",
+   "pingstudio_name": "戰爭符文旗幟",
+   "old_variants": [
+    "戰爭符文之旗"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Bead of Refreshment",
+   "pingstudio_name": "鮮水珠",
+   "old_variants": [
+    "淨水珠"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Bedroll",
+   "pingstudio_name": "睡袋",
+   "old_variants": [
+    "鋪蓋"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Bejeweled ivory drinking horn with gold filigree",
+   "pingstudio_name": "鑲有珠寶的金絲象牙角杯",
+   "old_variants": [
+    "鑲嵌有金絲與寶石的象牙飲水角"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Belt of Cloud Giant Strength",
+   "pingstudio_name": "雲巨人力量腰帶",
+   "old_variants": [
+    "雲巨人之力腰帶"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Belt of Giant Strength",
+   "pingstudio_name": "巨人力量腰帶",
+   "old_variants": [
+    "巨人之力腰帶"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Bit and bridle",
+   "pingstudio_name": "馬嚼和韁繩",
+   "old_variants": [
+    "轡具"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Black Sapphire",
+   "pingstudio_name": "黑藍寶石",
+   "old_variants": [
+    "黑色藍寶石"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Black velvet mask stitched with silver thread",
+   "pingstudio_name": "由銀絲縫製的漆黑天鵝絨面具",
+   "old_variants": [
+    "由銀絲縫製的黑天鵝絨面具"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Blanket",
+   "pingstudio_name": "毛毯",
+   "old_variants": [
+    "毯子"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Bloodstone",
+   "pingstudio_name": "血石",
+   "old_variants": [
+    "血玉髓"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Blue Quartz",
+   "pingstudio_name": "青石英",
+   "old_variants": [
+    "藍石英"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Blue Sapphire",
+   "pingstudio_name": "青藍寶石",
+   "old_variants": [
+    "藍色藍寶石"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Blue Spinel",
+   "pingstudio_name": "藍尖晶石",
+   "old_variants": [
+    "藍色尖晶石"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Book",
+   "pingstudio_name": "書",
+   "old_variants": [
+    "書籍"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Bottle stopper cork embossed with gold leaf and set with amethysts",
+   "pingstudio_name": "壓印著金箔葉並鑲有紫晶的軟木瓶塞",
+   "old_variants": [
+    "鑲嵌有金箔和紫水晶的軟木瓶塞浮雕"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Box of turquoise animal figurines",
+   "pingstudio_name": "一盒綠松石制的動物雕像",
+   "old_variants": [
+    "一盒綠松石制的動物小雕像"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Brass mug with jade inlay",
+   "pingstudio_name": "鑲有翡翠的黃銅馬克杯",
+   "old_variants": [
+    "鑲玉黃銅杯"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Bucket",
+   "pingstudio_name": "水桶",
+   "old_variants": [
+    "吊桶"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Burglar's Pack",
+   "pingstudio_name": "竊賊套裝",
+   "old_variants": [
+    "竊賊套組"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Caltrops (bag of 20)",
+   "pingstudio_name": "鐵蒺藜(20)",
+   "old_variants": [
+    "鐵蒺藜(一包20個)"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Candle of the Deep",
+   "pingstudio_name": "深淵蠟燭",
+   "old_variants": [
+    "淵海蠟燭"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Canvas (1 sq. yd.)",
+   "pingstudio_name": "帆布(1平方碼)",
+   "old_variants": [
+    "帆布（1 平方碼）"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Cape of the Mountebank",
+   "pingstudio_name": "郎中披肩",
+   "old_variants": [
+    "江湖騙子披風"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Carpet of Flying",
+   "pingstudio_name": "飛天魔毯",
+   "old_variants": [
+    "飛毯"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Carpet of Flying, 3 ft. × 5 ft.",
+   "pingstudio_name": "飛天魔毯，3尺x5尺",
+   "old_variants": [
+    "飛毯（3尺×5尺）"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Carriage",
+   "pingstudio_name": "四輪馬車",
+   "old_variants": [
+    "四輪客車"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Carrion Crawler Mucus",
+   "pingstudio_name": "食腐蟲黏液",
+   "old_variants": [
+    "食腐蟲粘液"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Cart",
+   "pingstudio_name": "運貨車",
+   "old_variants": [
+    "二輪貨車"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Carved bone statuette",
+   "pingstudio_name": "骨制雕像",
+   "old_variants": [
+    "骨制小雕像"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Carved harp of exotic wood with ivory inlay and zircon gems",
+   "pingstudio_name": "異國木材雕制且鑲有象牙和鋯石的豎琴",
+   "old_variants": [
+    "由異國木材精雕而成，以鋯石和象牙裝飾的豎琴"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Censer of Controlling Air Elementals",
+   "pingstudio_name": "控制氣元素香爐",
+   "old_variants": [
+    "命令氣元素香爐"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Ceremonial electrum dagger with a black pearl in the pommel",
+   "pingstudio_name": "柄端鑲有黑珍珠的珀金儀式匕首",
+   "old_variants": [
+    "柄端鑲著黑珍珠的銀金質儀式匕首"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Chain (10 feet)",
+   "pingstudio_name": "鎖鏈(10尺)",
+   "old_variants": [
+    "鏈條(10尺)"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Chariot",
+   "pingstudio_name": "雙輪戰車",
+   "old_variants": [
+    "戰車"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Charlatan's Die",
+   "pingstudio_name": "詐欺師之骰",
+   "old_variants": [
+    "騙子骰"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Chrysoberyl",
+   "pingstudio_name": "金綠寶石",
+   "old_variants": [
+    "金綠玉"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Chrysoprase",
+   "pingstudio_name": "綠玉髓",
+   "old_variants": [
+    "綠銅礦石"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Claw of the Wyrm Rune",
+   "pingstudio_name": "龍爪符文",
+   "old_variants": [
+    "巨龍符文之爪"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Claws of the Umber Hulk",
+   "pingstudio_name": "土巨怪的爪子",
+   "old_variants": [
+    "掘土巨怪之爪"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Climber's Kit",
+   "pingstudio_name": "攀爬工具組",
+   "old_variants": [
+    "攀爬工具"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Cloak of Billowing",
+   "pingstudio_name": "翻騰斗篷",
+   "old_variants": [
+    "飄揚斗篷"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Cloak of Displacement",
+   "pingstudio_name": "位移斗篷",
+   "old_variants": [
+    "移位斗篷"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Cloak of the Manta Ray",
+   "pingstudio_name": "魟魚斗篷",
+   "old_variants": [
+    "蝠鱝斗篷"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Cloth-of-gold vestments",
+   "pingstudio_name": "金絲編織的法衣",
+   "old_variants": [
+    "金絲祭袍"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Command",
+   "pingstudio_name": "命令",
+   "old_variants": [
+    "命令術"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Common Clothes",
+   "pingstudio_name": "尋常服裝",
+   "old_variants": [
+    "普通服裝"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Components",
+   "pingstudio_name": "組件",
+   "old_variants": [
+    "成分"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Cone of Fear",
+   "pingstudio_name": "恐懼錐形力場",
+   "old_variants": [
+    "恐懼錐域"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Copper",
+   "pingstudio_name": "銅",
+   "old_variants": [
+    "赤銅"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Copper chalice with silver filigree",
+   "pingstudio_name": "銀絲裝飾的銅製酒杯",
+   "old_variants": [
+    "銀絲鑲邊銅杯"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Costume Clothes",
+   "pingstudio_name": "戲服",
+   "old_variants": [
+    "表演服裝"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Cotton Cloth (1 sq. yd.)",
+   "pingstudio_name": "棉布(1平方碼)",
+   "old_variants": [
+    "棉布（1 平方碼）"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Cow",
+   "pingstudio_name": "母牛",
+   "old_variants": [
+    "家牛"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Cubic Gate",
+   "pingstudio_name": "界門魔方",
+   "old_variants": [
+    "異界之門魔方"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Daern's Instant Fortress",
+   "pingstudio_name": "戴恩的瞬間要塞",
+   "old_variants": [
+    "迪恩的摺疊要塞"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Deck of Many Things",
+   "pingstudio_name": "萬象無常牌",
+   "old_variants": [
+    "永珍無常牌"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Destroying the Demonomicon",
+   "pingstudio_name": "破壞惡魔志",
+   "old_variants": [
+    "摧毀惡魔志"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Destroying the Servant",
+   "pingstudio_name": "破壞機僕",
+   "old_variants": [
+    "摧毀機僕"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Dice Set",
+   "pingstudio_name": "骰子套組",
+   "old_variants": [
+    "骰子組"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Diplomat's Pack",
+   "pingstudio_name": "大使套裝",
+   "old_variants": [
+    "外交套組"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Disguise Self",
+   "pingstudio_name": "易容自我",
+   "old_variants": [
+    "易容術"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Donkey",
+   "pingstudio_name": "驢子",
+   "old_variants": [
+    "驢"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Draft Horse",
+   "pingstudio_name": "挽馬",
+   "old_variants": [
+    "馱用馬"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Dragonchess Set",
+   "pingstudio_name": "龍棋套組",
+   "old_variants": [
+    "龍棋組"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Dread Helm",
+   "pingstudio_name": "可怖頭盔",
+   "old_variants": [
+    "恐怖頭盔"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Driftglobe",
+   "pingstudio_name": "漂浮光球",
+   "old_variants": [
+    "漂浮之球"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Dungeoneer's Pack",
+   "pingstudio_name": "地城探險家套裝",
+   "old_variants": [
+    "地城套組"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Dust of Disappearance",
+   "pingstudio_name": "無蹤塵",
+   "old_variants": [
+    "無蹤粉"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Dust of Dryness",
+   "pingstudio_name": "乾燥塵",
+   "old_variants": [
+    "乾燥粉"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Dust of Sneezing and Choking",
+   "pingstudio_name": "噴嚏窒息塵",
+   "old_variants": [
+    "噴嚏粉"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Ear Horn of Hearing",
+   "pingstudio_name": "助聽耳角",
+   "old_variants": [
+    "聆聽耳號"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Electrum (ep)",
+   "pingstudio_name": "珀金幣(ep)",
+   "old_variants": [
+    "銀金幣(ep)"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Elephant",
+   "pingstudio_name": "象",
+   "old_variants": [
+    "大象"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Emblem",
+   "pingstudio_name": "徽章",
+   "old_variants": [
+    "紋章"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Embroidered glove set with jewel chips",
+   "pingstudio_name": "鑲有珠寶片的繡花絲綢手套",
+   "old_variants": [
+    "鑲有寶石片的繡花手套"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Embroidered silk and velvet mantle set with numerous moonstones",
+   "pingstudio_name": "繡花絲綢和天鵝絨編織並鑲有許多月長石的披風",
+   "old_variants": [
+    "附帶刺繡的絲綢天鵝絨斗篷，鑲有許多月光石"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Emerald",
+   "pingstudio_name": "綠寶石",
+   "old_variants": [
+    "翡翠"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Enduring Spellbook",
+   "pingstudio_name": "不朽法術書",
+   "old_variants": [
+    "耐久法術書"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Entertainer's Pack",
+   "pingstudio_name": "表演家套裝",
+   "old_variants": [
+    "藝人套組"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Ersatz Eye",
+   "pingstudio_name": "人造義眼",
+   "old_variants": [
+    "義眼"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Essence of Ether",
+   "pingstudio_name": "乙太香精",
+   "old_variants": [
+    "乙醚精"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Exotic Saddle",
+   "pingstudio_name": "異種鞍座",
+   "old_variants": [
+    "特種鞍座"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Explorer's Pack",
+   "pingstudio_name": "探索者套裝",
+   "old_variants": [
+    "探索套組"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Eye Agate",
+   "pingstudio_name": "眼狀瑪瑙",
+   "old_variants": [
+    "眼紋瑪瑙"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Eye patch with a mock eye set in blue sapphire and moonstone",
+   "pingstudio_name": "鑲有藍寶石和月長石的單邊眼罩",
+   "old_variants": [
+    "用藍寶石和月石來模仿眼睛的眼罩"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Faerie Fire",
+   "pingstudio_name": "妖火",
+   "old_variants": [
+    "妖火術"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Feed (per day)",
+   "pingstudio_name": "飼料(每日)",
+   "old_variants": [
+    "飼料（每日）"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Figurine of Wondrous Power, Ebony Fly",
+   "pingstudio_name": "異能塑像，黑檀木蒼蠅",
+   "old_variants": [
+    "異能塑像，黑檀蒼蠅"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Figurine of Wondrous Power, Onyx Dog",
+   "pingstudio_name": "異能塑像，瑪瑙犬",
+   "old_variants": [
+    "異能塑像，瑪瑙狗狗"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Figurine of Wondrous Power, Serpentine Owl",
+   "pingstudio_name": "異能塑像，蛇紋石貓頭鷹",
+   "old_variants": [
+    "異能塑像，蛇紋石鴞"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Figurine of Wondrous Power, Silver Raven",
+   "pingstudio_name": "異能塑像，白銀渡鴉",
+   "old_variants": [
+    "異能塑像, 白銀渡鴉"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Fine Clothes",
+   "pingstudio_name": "高級服裝",
+   "old_variants": [
+    "高檔服裝"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Fine gold chain set with a fire opal",
+   "pingstudio_name": "鑲有火蛋白石的純金鍊條",
+   "old_variants": [
+    "鑲有火蛋白石的純金鍊"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Fishing Tackle",
+   "pingstudio_name": "釣魚用具",
+   "old_variants": [
+    "漁具"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Giant's Bane (Requires Attunement)",
+   "pingstudio_name": "巨人剋星(需同調)",
+   "old_variants": [
+    "巨人戮者(需要同調)"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Gloves of Missile Snaring",
+   "pingstudio_name": "避矢奪箭手套",
+   "old_variants": [
+    "闢矢奪箭手套"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Gloves of Swimming and Climbing",
+   "pingstudio_name": "游泳攀爬手套",
+   "old_variants": [
+    "攀泳手套"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Goggles of Night",
+   "pingstudio_name": "夜視護目鏡",
+   "old_variants": [
+    "夜視鏡"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Gold",
+   "pingstudio_name": "黃金",
+   "old_variants": [
+    "金"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Gold bird cage with electrum filigree",
+   "pingstudio_name": "珀金絲裝飾的黃金鳥籠",
+   "old_variants": [
+    "帶銀金裝飾的黃金鳥籠"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Gold circlet set with four aquamarines",
+   "pingstudio_name": "鑲有四顆海藍寶石的黃金項鍊",
+   "old_variants": [
+    "鑲有四顆海藍寶石的金戒指"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Gold cup set with emeralds",
+   "pingstudio_name": "鑲有綠寶石的黃金盃",
+   "old_variants": [
+    "鑲有綠寶石的金盃"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Gold dragon comb set with red garnets as eyes",
+   "pingstudio_name": "鑲有紅色石榴石作為眼睛的金龍梳",
+   "old_variants": [
+    "鑲有紅色石榴石作雙眼的金龍形梳子"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Gold jewelry box with platinum filigree",
+   "pingstudio_name": "鉑金絲裝飾的黃金首飾盒",
+   "old_variants": [
+    "金首飾盒綴有鉑金細絲"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Gold locket with a painted portrait inside",
+   "pingstudio_name": "內部繪有彩繪肖像的黃金鍊墜盒",
+   "old_variants": [
+    "其中藏有畫像的金吊墜"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Gold music box",
+   "pingstudio_name": "黃金音樂盒",
+   "old_variants": [
+    "金制八音盒"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Gold ring set with bloodstones",
+   "pingstudio_name": "鑲有血石的黃金戒指",
+   "old_variants": [
+    "鑲有血玉髓的金戒指"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Grasping Tendrils",
+   "pingstudio_name": "纏握觸鬚",
+   "old_variants": [
+    "擒抱觸鬚"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Gurt's Greataxe",
+   "pingstudio_name": "古爾特的巨斧",
+   "old_variants": [
+    "古特之巨斧"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Hammer",
+   "pingstudio_name": "鐵錘",
+   "old_variants": [
+    "錘子"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Handle Poison",
+   "pingstudio_name": "掌控毒藥",
+   "old_variants": [
+    "操作毒藥"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Hat of Vermin",
+   "pingstudio_name": "害蟲之帽",
+   "old_variants": [
+    "害獸帽"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Healer's Kit",
+   "pingstudio_name": "醫療工具組",
+   "old_variants": [
+    "醫療包"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Hematite",
+   "pingstudio_name": "赤鐵礦",
+   "old_variants": [
+    "赤鐵礦石"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Heward's Handy Haversack",
+   "pingstudio_name": "霍華德的便利袋",
+   "old_variants": [
+    "霍華德便利袋"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Heward's Handy Spice Pouch",
+   "pingstudio_name": "霍華德的便利香料包",
+   "old_variants": [
+    "霍華德便利香料包"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Holy Water (flask)",
+   "pingstudio_name": "聖水(扁瓶裝)",
+   "old_variants": [
+    "聖水 (扁瓶)"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Hunting Trap",
+   "pingstudio_name": "狩獵陷阱",
+   "old_variants": [
+    "捕獵陷阱"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Ink (1-ounce bottle)",
+   "pingstudio_name": "墨水(1盎司小瓶裝)",
+   "old_variants": [
+    "墨水(1盎司/瓶)"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Insect Cloud",
+   "pingstudio_name": "蟲群之雲",
+   "old_variants": [
+    "蟲雲"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Intimidation",
+   "pingstudio_name": "恐嚇",
+   "old_variants": [
+    "威嚇"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Ioun Stone, Absorption",
+   "pingstudio_name": "艾恩石，吸收",
+   "old_variants": [
+    "艾恩石, 吸收"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Ioun Stone, Agility",
+   "pingstudio_name": "艾恩石，機敏",
+   "old_variants": [
+    "艾恩石, 機敏"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Ioun Stone, Awareness",
+   "pingstudio_name": "艾恩石，警覺",
+   "old_variants": [
+    "艾恩石, 警覺"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Ioun Stone, Fortitude",
+   "pingstudio_name": "艾恩石，堅韌",
+   "old_variants": [
+    "艾恩石, 堅韌"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Ioun Stone, Greater Absorption",
+   "pingstudio_name": "艾恩石，強效吸收",
+   "old_variants": [
+    "艾恩石, 高等吸收"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Ioun Stone, Insight",
+   "pingstudio_name": "艾恩石，洞悉",
+   "old_variants": [
+    "艾恩石, 洞悉"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Ioun Stone, Intellect",
+   "pingstudio_name": "艾恩石，才智",
+   "old_variants": [
+    "艾恩石, 才智"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Ioun Stone, Leadership",
+   "pingstudio_name": "艾恩石，統御",
+   "old_variants": [
+    "艾恩石, 統御"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Ioun Stone, Mastery",
+   "pingstudio_name": "艾恩石，精通",
+   "old_variants": [
+    "艾恩石, 精通"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Ioun Stone, Protection",
+   "pingstudio_name": "艾恩石，防護",
+   "old_variants": [
+    "艾恩石, 防護"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Ioun Stone, Regeneration",
+   "pingstudio_name": "艾恩石，再生",
+   "old_variants": [
+    "艾恩石, 再生"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Ioun Stone, Reserve",
+   "pingstudio_name": "艾恩石，儲法",
+   "old_variants": [
+    "艾恩石, 儲法"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Ioun Stone, Strength",
+   "pingstudio_name": "艾恩石，力量",
+   "old_variants": [
+    "艾恩石, 力量"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Ioun Stone, Sustenance",
+   "pingstudio_name": "艾恩石，維生",
+   "old_variants": [
+    "艾恩石, 維生"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Iron Pot",
+   "pingstudio_name": "鐵鍋",
+   "old_variants": [
+    "鐵壺"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Iron Spike",
+   "pingstudio_name": "大鐵釘",
+   "old_variants": [
+    "鐵釘"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Iron Spikes (10)",
+   "pingstudio_name": "大鐵釘(10)",
+   "old_variants": [
+    "長鐵釘(10)"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Jade",
+   "pingstudio_name": "翡翠",
+   "old_variants": [
+    "玉石"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Jade game board with solid gold playing pieces",
+   "pingstudio_name": "翡翠棋盤和純金棋子",
+   "old_variants": [
+    "翡翠遊戲盤和純金棋子"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Jet",
+   "pingstudio_name": "煤玉",
+   "old_variants": [
+    "黑玉"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Jeweled anklet",
+   "pingstudio_name": "鑲有珠寶的腳鐲",
+   "old_variants": [
+    "寶石腳環"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Jeweled gold crown",
+   "pingstudio_name": "鑲有珠寶的黃金王冠",
+   "old_variants": [
+    "寶石金制王冠"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Jeweled platinum ring",
+   "pingstudio_name": "鑲有珠寶的鉑金戒指",
+   "old_variants": [
+    "寶石鉑金戒指"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Ladder (10-foot)",
+   "pingstudio_name": "長梯(10尺)",
+   "old_variants": [
+    "爬梯(10尺)"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Large gold bracelet",
+   "pingstudio_name": "黃金大手鐲",
+   "old_variants": [
+    "金質大手鐲"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Large well-made tapestry",
+   "pingstudio_name": "做工精良的大型織錦",
+   "old_variants": [
+    "造工精良的大壁毯"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Lightning",
+   "pingstudio_name": "閃電",
+   "old_variants": [
+    "電閃"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Lightning Strike",
+   "pingstudio_name": "閃電衝擊",
+   "old_variants": [
+    "閃電打擊"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Linen (1 sq. yd.)",
+   "pingstudio_name": "亞麻布(1平方碼)",
+   "old_variants": [
+    "亞麻布（1 平方碼）"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Lock",
+   "pingstudio_name": "鎖",
+   "old_variants": [
+    "枷鎖"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Lock of Trickery",
+   "pingstudio_name": "詭詐之鎖",
+   "old_variants": [
+    "騙術鎖"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Longship",
+   "pingstudio_name": "維京長船",
+   "old_variants": [
+    "單帆長船"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Lost Crown of Besilmer",
+   "pingstudio_name": "貝希默的失落王冠",
+   "old_variants": [
+    "貝希默之失落王冠"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Mantle of Spell Resistance",
+   "pingstudio_name": "法術抗性披肩",
+   "old_variants": [
+    "法術抗性斗篷"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Manual of Bodily Health",
+   "pingstudio_name": "強身健體手冊",
+   "old_variants": [
+    "強身手冊"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Manual of Clay Golems",
+   "pingstudio_name": "黏土魔像手冊",
+   "old_variants": [
+    "粘土魔像之書"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Manual of Flesh Golems",
+   "pingstudio_name": "血肉魔像手冊",
+   "old_variants": [
+    "血肉魔像之書"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Manual of Gainful Exercise",
+   "pingstudio_name": "增益鍛鍊手冊",
+   "old_variants": [
+    "健體手冊"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Manual of Iron Golems",
+   "pingstudio_name": "鋼鐵魔像手冊",
+   "old_variants": [
+    "鐵魔像之書"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Manual of Quickness of Action",
+   "pingstudio_name": "迅捷行動手冊",
+   "old_variants": [
+    "靈巧手冊"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Manual of Stone Golems",
+   "pingstudio_name": "石魔像手冊",
+   "old_variants": [
+    "石魔像之書"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Map or Scroll Case",
+   "pingstudio_name": "地圖或卷軸筒",
+   "old_variants": [
+    "地圖或卷軸匣"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Merchant's Scale",
+   "pingstudio_name": "商用天秤",
+   "old_variants": [
+    "商用天平"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Mess Kit",
+   "pingstudio_name": "野炊工具組",
+   "old_variants": [
+    "野炊工具"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Mirror of Life Trapping",
+   "pingstudio_name": "攝心魔鏡",
+   "old_variants": [
+    "攝心鏡"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Moonstone",
+   "pingstudio_name": "月長石",
+   "old_variants": [
+    "月光石"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Moss Agate",
+   "pingstudio_name": "苔紋瑪瑙",
+   "old_variants": [
+    "苔蘚瑪瑙"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Mystery Key",
+   "pingstudio_name": "神秘鑰匙",
+   "old_variants": [
+    "謎之鑰"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Nature, Survival",
+   "pingstudio_name": "自然、生存",
+   "old_variants": [
+    "自然、求生"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Necklace string of small pink pearls",
+   "pingstudio_name": "串著粉紅小珍珠的項鍊",
+   "old_variants": [
+    "粉紅色的小珍珠項鍊"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Necrotic Absorbing Tattoo",
+   "pingstudio_name": "黯蝕吸收刺青",
+   "old_variants": [
+    "暗蝕吸收刺青"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Necrotic Resistance",
+   "pingstudio_name": "黯蝕抗性",
+   "old_variants": [
+    "暗蝕抗性"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Obsidian statuette with gold fittings and inlay",
+   "pingstudio_name": "鑲有金飾和嵌物的黑曜石雕像",
+   "old_variants": [
+    "金飾黑曜石小雕像"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Oil (flask)",
+   "pingstudio_name": "燈油(扁瓶裝)",
+   "old_variants": [
+    "燃油 (扁瓶)"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Oil of Etherealness",
+   "pingstudio_name": "乙太化之油",
+   "old_variants": [
+    "跨入乙太界之油"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Oil of Sharpness",
+   "pingstudio_name": "鋒銳之油",
+   "old_variants": [
+    "銳鋒之油"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Oil of Taggit",
+   "pingstudio_name": "腐精油",
+   "old_variants": [
+    "腐精之油"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Orb of Direction",
+   "pingstudio_name": "方向寶珠",
+   "old_variants": [
+    "方向法球"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Orb of Time",
+   "pingstudio_name": "時間寶珠",
+   "old_variants": [
+    "時間法球"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Pack Saddle",
+   "pingstudio_name": "貨運鞍座",
+   "old_variants": [
+    "馱役鞍座"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Painted gold child's sarcophagus",
+   "pingstudio_name": "金漆兒童石棺",
+   "old_variants": [
+    "塗成金色的兒童石棺"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Painted gold war mask",
+   "pingstudio_name": "金漆戰爭面具",
+   "old_variants": [
+    "金制彩繪戰爭面具"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Pair of engraved bone dice",
+   "pingstudio_name": "一對骨制骰子",
+   "old_variants": [
+    "一對骨骰子"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Paper (one sheet)",
+   "pingstudio_name": "紙(一張)",
+   "old_variants": [
+    "紙(每張)"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Parchment (one sheet)",
+   "pingstudio_name": "羊皮紙(一張)",
+   "old_variants": [
+    "羊皮紙(每張)"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Perfume (vial)",
+   "pingstudio_name": "香水(小瓶裝)",
+   "old_variants": [
+    "香水 (小瓶)"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Periapt of Health",
+   "pingstudio_name": "健康護身符",
+   "old_variants": [
+    "保健護符"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Periapt of Wound Closure",
+   "pingstudio_name": "癒合護身符",
+   "old_variants": [
+    "癒合護符"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Persuasion",
+   "pingstudio_name": "說服",
+   "old_variants": [
+    "遊說"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Pipe of Smoke Monsters",
+   "pingstudio_name": "怪物菸鬥",
+   "old_variants": [
+    "怪物菸斗"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Pipes of Haunting",
+   "pingstudio_name": "顫慄之笛",
+   "old_variants": [
+    "顫慄樂笙"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Pipes of the Sewers",
+   "pingstudio_name": "喚鼠排笛",
+   "old_variants": [
+    "喚鼠樂笙"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Pitcher",
+   "pingstudio_name": "水罐",
+   "old_variants": [
+    "罐"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Piton",
+   "pingstudio_name": "岩釘",
+   "old_variants": [
+    "巖釘"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Plate Armor of Etherealness",
+   "pingstudio_name": "乙太化板甲",
+   "old_variants": [
+    "跨入乙太界板甲"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Platinum bracelet set with a sapphire",
+   "pingstudio_name": "鑲有一顆藍寶石的鉑金手鐲",
+   "old_variants": [
+    "鑲一枚藍寶石的鉑金手鐲"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Playing Card Set",
+   "pingstudio_name": "撲克牌套組",
+   "old_variants": [
+    "整副紙牌"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Poisoner's Kit",
+   "pingstudio_name": "製毒工具",
+   "old_variants": [
+    "毒藥工具"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Pole of Angling",
+   "pingstudio_name": "垂釣長杆",
+   "old_variants": [
+    "垂釣之杆"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Pole of Collapsing",
+   "pingstudio_name": "摺疊長杆",
+   "old_variants": [
+    "壓縮之杆"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Portable Hole",
+   "pingstudio_name": "便攜式次元洞",
+   "old_variants": [
+    "次元洞"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Portable Ram",
+   "pingstudio_name": "便攜型攻城錘",
+   "old_variants": [
+    "行動式攻城錘"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Pot of Awakening",
+   "pingstudio_name": "啟蒙盆栽",
+   "old_variants": [
+    "啟蒙花盆"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Potion of Clairvoyance",
+   "pingstudio_name": "銳眼藥水",
+   "old_variants": [
+    "銳眼術藥水"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Potion of Cold Resistance",
+   "pingstudio_name": "冷凍抗性藥水",
+   "old_variants": [
+    "寒冷抗性藥水"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Potion of Greater Healing",
+   "pingstudio_name": "良效治療藥水",
+   "old_variants": [
+    "高等治療藥水"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Potion of Heroism",
+   "pingstudio_name": "英雄氣概藥水",
+   "old_variants": [
+    "英勇藥水"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Potion of Invulnerability",
+   "pingstudio_name": "無敵藥水",
+   "old_variants": [
+    "堅不可摧藥水"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Potion of Necrotic Resistance",
+   "pingstudio_name": "黯蝕抗性藥水",
+   "old_variants": [
+    "暗蝕抗性藥水"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Potion of Speed",
+   "pingstudio_name": "速度藥水",
+   "old_variants": [
+    "加速藥水"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Pouch",
+   "pingstudio_name": "囊袋",
+   "old_variants": [
+    "小包"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Priest's Pack",
+   "pingstudio_name": "祭司套裝",
+   "old_variants": [
+    "祭司套組"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Properties of the Mortar",
+   "pingstudio_name": "臼的屬性",
+   "old_variants": [
+    "臼的詞條"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Properties of the Pestle",
+   "pingstudio_name": "杵的屬性",
+   "old_variants": [
+    "杵的詞條"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Property",
+   "pingstudio_name": "屬性",
+   "old_variants": [
+    "詞條"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Protection",
+   "pingstudio_name": "防護",
+   "old_variants": [
+    "守護"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Quaal's Feather Token",
+   "pingstudio_name": "誇爾羽符",
+   "old_variants": [
+    "夸爾羽符"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Quaal's Feather Token, Anchor",
+   "pingstudio_name": "誇爾羽符，錨",
+   "old_variants": [
+    "夸爾羽符，錨"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Quaal's Feather Token, Bird",
+   "pingstudio_name": "誇爾羽符，鳥",
+   "old_variants": [
+    "夸爾羽符，鳥"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Quaal's Feather Token, Fan",
+   "pingstudio_name": "誇爾羽符，扇",
+   "old_variants": [
+    "夸爾羽符，扇"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Quaal's Feather Token, Swan Boat",
+   "pingstudio_name": "誇爾羽符，天鵝船",
+   "old_variants": [
+    "夸爾羽符，天鵝船"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Quaal's Feather Token, Tree",
+   "pingstudio_name": "誇爾羽符，樹",
+   "old_variants": [
+    "夸爾羽符，樹"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Quaal's Feather Token, Whip",
+   "pingstudio_name": "誇爾羽符，鞭",
+   "old_variants": [
+    "夸爾羽符，鞭"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Random Properties",
+   "pingstudio_name": "隨機屬性",
+   "old_variants": [
+    "隨機詞條"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Retributive Strike",
+   "pingstudio_name": "反饋衝擊",
+   "old_variants": [
+    "復仇打擊"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Rhodochrosite",
+   "pingstudio_name": "紅紋石",
+   "old_variants": [
+    "紅錳礦石"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Riding Horse",
+   "pingstudio_name": "騎用馬",
+   "old_variants": [
+    "乘用馬"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Riding Saddle",
+   "pingstudio_name": "騎乘鞍座",
+   "old_variants": [
+    "乘用鞍座"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Ring of Animal Influence",
+   "pingstudio_name": "支配動物戒指",
+   "old_variants": [
+    "影響動物戒指"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Ring of Cold Resistance",
+   "pingstudio_name": "冷凍抗性戒指",
+   "old_variants": [
+    "寒冷抗性戒指"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Ring of Djinni Summoning",
+   "pingstudio_name": "氣巨靈召喚戒指",
+   "old_variants": [
+    "召喚氣巨靈戒指"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Ring of Evasion",
+   "pingstudio_name": "閃避戒指",
+   "old_variants": [
+    "反射閃避戒指"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Ring of Necrotic Resistance",
+   "pingstudio_name": "黯蝕抗性戒指",
+   "old_variants": [
+    "暗蝕抗性戒指"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Ring of Spell Storing",
+   "pingstudio_name": "法術保存戒指",
+   "old_variants": [
+    "儲法戒指"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Ring of Swimming",
+   "pingstudio_name": "游泳戒指",
+   "old_variants": [
+    "善泳戒指"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Ring of Water Walking",
+   "pingstudio_name": "水行戒指",
+   "old_variants": [
+    "水面行走戒指"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Ring of X-ray Vision",
+   "pingstudio_name": "X光視覺戒指",
+   "old_variants": [
+    "X射線戒指"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Rod of Lordly Might",
+   "pingstudio_name": "王者力量權杖",
+   "old_variants": [
+    "王者權杖"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Rod of Resurrection",
+   "pingstudio_name": "復活權杖",
+   "old_variants": [
+    "復生權杖"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Rod of Rulership",
+   "pingstudio_name": "統治權杖",
+   "old_variants": [
+    "統御權杖"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Rope of Mending",
+   "pingstudio_name": "縫接繩",
+   "old_variants": [
+    "修補繩"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Ruby of the War Mage",
+   "pingstudio_name": "戰法師紅石",
+   "old_variants": [
+    "戰法紅石"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Saddle of the Cavalier",
+   "pingstudio_name": "騎兵鞍座",
+   "old_variants": [
+    "鐵騎馬鞍"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Saffron",
+   "pingstudio_name": "番紅花",
+   "old_variants": [
+    "藏紅花"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Sardonyx",
+   "pingstudio_name": "紅縞瑪瑙",
+   "old_variants": [
+    "纏絲瑪瑙"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Scholar's Pack",
+   "pingstudio_name": "學者套裝",
+   "old_variants": [
+    "學者套組"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Scroll of Protection",
+   "pingstudio_name": "防護卷軸",
+   "old_variants": [
+    "守護卷軸"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Scroll of Protection from Aberrations",
+   "pingstudio_name": "防護異怪卷軸",
+   "old_variants": [
+    "異怪守護卷軸"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Scroll of Protection from Beasts",
+   "pingstudio_name": "防護野獸卷軸",
+   "old_variants": [
+    "野獸守護卷軸"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Scroll of Protection from Celestials",
+   "pingstudio_name": "防護天界生物卷軸",
+   "old_variants": [
+    "天界生物守護卷軸"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Scroll of Protection from Elementals",
+   "pingstudio_name": "防護元素卷軸",
+   "old_variants": [
+    "元素生物守護卷軸"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Scroll of Protection from Fey",
+   "pingstudio_name": "防護精類卷軸",
+   "old_variants": [
+    "妖精守護卷軸"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Scroll of Protection from Fiends",
+   "pingstudio_name": "防護邪魔卷軸",
+   "old_variants": [
+    "邪魔守護卷軸"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Scroll of Protection from Plants",
+   "pingstudio_name": "防護植物卷軸",
+   "old_variants": [
+    "植物守護卷軸"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Scroll of Protection from Undead",
+   "pingstudio_name": "防護不死生物卷軸",
+   "old_variants": [
+    "不死生物守護卷軸"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Sending Stones",
+   "pingstudio_name": "傳訊石",
+   "old_variants": [
+    "短訊石"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Sentience",
+   "pingstudio_name": "智能",
+   "old_variants": [
+    "智慧"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Sentinel Shield",
+   "pingstudio_name": "哨衛之盾",
+   "old_variants": [
+    "警戒之盾"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Set a Trap",
+   "pingstudio_name": "設置陷阱",
+   "old_variants": [
+    "設定陷阱"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Shadow Essence",
+   "pingstudio_name": "陰影精粹",
+   "old_variants": [
+    "暗影精華"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Shield of Expression",
+   "pingstudio_name": "表情之盾",
+   "old_variants": [
+    "表情盾"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Shield of Far Sight",
+   "pingstudio_name": "遠見之盾",
+   "old_variants": [
+    "遠視之盾"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Shield of Missile Attraction",
+   "pingstudio_name": "飛彈吸引之盾",
+   "old_variants": [
+    "引彈盾"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Signal Whistle",
+   "pingstudio_name": "信號哨",
+   "old_variants": [
+    "訊號笛"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Silk robe with gold embroidery",
+   "pingstudio_name": "帶有金色刺繡的絲綢長袍",
+   "old_variants": [
+    "帶金色刺繡的絲綢長袍"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Silver and gold brooch",
+   "pingstudio_name": "銀白銀和黃金制的胸針",
+   "old_variants": [
+    "金銀胸針"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Silver chalice set with moonstones",
+   "pingstudio_name": "鑲有月長石的銀質酒杯",
+   "old_variants": [
+    "鑲有月光石的銀聖盃"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Silver ewer",
+   "pingstudio_name": "銀質水壺",
+   "old_variants": [
+    "銀水壺"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Silver necklace with a gemstone pendant",
+   "pingstudio_name": "附有寶石墜飾的銀製項鍊",
+   "old_variants": [
+    "飾有寶石吊墜的銀項鍊"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Silver-plated steel longsword with jet set in hilt",
+   "pingstudio_name": "劍柄鑲有煤玉的鋼質鍍銀長劍",
+   "old_variants": [
+    "劍柄上鑲嵌著黑玉的鋼質鍍銀長劍"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Sledgehammer",
+   "pingstudio_name": "長柄鐵錘",
+   "old_variants": [
+    "攻城大錘"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Slippers of Spider Climbing",
+   "pingstudio_name": "蛛行拖鞋",
+   "old_variants": [
+    "蛛行便鞋"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Small gold bracelet",
+   "pingstudio_name": "黃金小手鐲",
+   "old_variants": [
+    "金制小手鐲"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Small gold idol",
+   "pingstudio_name": "小型黃金神像",
+   "old_variants": [
+    "金質小型神像"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Spell Scroll (Cantrip)",
+   "pingstudio_name": "法術卷軸(戲法)",
+   "old_variants": [
+    "法術卷軸 (戲法)"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Spellguard Shield",
+   "pingstudio_name": "抗法盾牌",
+   "old_variants": [
+    "抗法盾"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Sprig of Mistletoe",
+   "pingstudio_name": "槲寄生枝",
+   "old_variants": [
+    "槲寄生枝條"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Stabling (per day)",
+   "pingstudio_name": "馬廄設備(每日)",
+   "old_variants": [
+    "馬廄(每日)"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Staff of Thunder and Lightning",
+   "pingstudio_name": "雷霆閃電法杖",
+   "old_variants": [
+    "雷霆法杖"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Staff of the Woodlands",
+   "pingstudio_name": "林地法杖",
+   "old_variants": [
+    "叢林法杖"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Star Sapphire",
+   "pingstudio_name": "星彩藍寶石",
+   "old_variants": [
+    "星光藍色藍寶石"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Star rose quartz",
+   "pingstudio_name": "星光粉晶",
+   "old_variants": [
+    "星光玫瑰石英"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Steel Mirror",
+   "pingstudio_name": "鋼面小鏡",
+   "old_variants": [
+    "鋼面鏡"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Stone of Controlling Earth Elementals",
+   "pingstudio_name": "控制土元素之石",
+   "old_variants": [
+    "命令土元素石核"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Stone of Good Luck",
+   "pingstudio_name": "幸運石",
+   "old_variants": [
+    "吉運之石"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Survival",
+   "pingstudio_name": "生存",
+   "old_variants": [
+    "求生"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Survival Mantle",
+   "pingstudio_name": "倖存披肩",
+   "old_variants": [
+    "生存覆甲"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Tankard",
+   "pingstudio_name": "啤酒杯",
+   "old_variants": [
+    "大杯"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Tankard of Sobriety",
+   "pingstudio_name": "清醒啤酒杯",
+   "old_variants": [
+    "清醒杯"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Teeth of Dahlver-Nar",
+   "pingstudio_name": "達文-納之牙",
+   "old_variants": [
+    "達夫納之牙"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Tentacle Rod",
+   "pingstudio_name": "觸手權杖",
+   "old_variants": [
+    "觸鬚權杖"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Three-Dragon Ante Set",
+   "pingstudio_name": "三龍牌套組",
+   "old_variants": [
+    "整副三龍牌"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Thunder and Lightning",
+   "pingstudio_name": "雷霆閃電",
+   "old_variants": [
+    "雷霆"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Thunderclap",
+   "pingstudio_name": "雷鳴迸發",
+   "old_variants": [
+    "驚雷",
+    "鳴雷破"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Tinderbox",
+   "pingstudio_name": "打火匣",
+   "old_variants": [
+    "火絨盒"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Tome of Clear Thought",
+   "pingstudio_name": "清澈思想卷冊",
+   "old_variants": [
+    "靜思卷冊"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Tome of Leadership and Influence",
+   "pingstudio_name": "統御影響卷冊",
+   "old_variants": [
+    "統御卷冊"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Torch",
+   "pingstudio_name": "火炬",
+   "old_variants": [
+    "火把"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Traveler's Clothes",
+   "pingstudio_name": "旅行者服裝",
+   "old_variants": [
+    "旅行服裝"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Tree",
+   "pingstudio_name": "樹",
+   "old_variants": [
+    "古樹"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Trident of Fish Command",
+   "pingstudio_name": "命令魚類三叉戟",
+   "old_variants": [
+    "喚魚三叉戟"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Truth Serum",
+   "pingstudio_name": "吐真血清",
+   "old_variants": [
+    "吐真劑"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Twist of Fate",
+   "pingstudio_name": "編織命運",
+   "old_variants": [
+    "扭曲命運"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Unbreakable Arrow",
+   "pingstudio_name": "不破之箭",
+   "old_variants": [
+    "不破箭矢"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Wagon",
+   "pingstudio_name": "運貨馬車",
+   "old_variants": [
+    "四輪貨車"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Wand of Magic Detection",
+   "pingstudio_name": "偵測魔法魔杖",
+   "old_variants": [
+    "搜魔魔杖"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Wand of Scowls",
+   "pingstudio_name": "怒顏魔杖",
+   "old_variants": [
+    "愁苦魔杖"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Wand of Smiles",
+   "pingstudio_name": "微笑魔杖",
+   "old_variants": [
+    "歡笑魔杖"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Wand of Wonder",
+   "pingstudio_name": "驚奇魔杖",
+   "old_variants": [
+    "驚異魔杖"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Whip",
+   "pingstudio_name": "鞭",
+   "old_variants": [
+    "鞭子"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Wings of Flying",
+   "pingstudio_name": "飛行之翼",
+   "old_variants": [
+    "飛翼斗篷"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Yellow Sapphire",
+   "pingstudio_name": "黃寶石",
+   "old_variants": [
+    "黃色藍寶石"
+   ],
+   "kind": "override"
+  }
+ ]
+}

@@ -1,0 +1,347 @@
+{
+ "說明": "背景譯名覆寫表（使用者裁決 2026-12-27：全分類一律使用 pingstudio 譯名，查不到保留 kiwee 譯名簡轉繁）。以 ENG_name 對照；異體字已正規化；ping 多譯名取多數決；尾隨括號註記與內嵌英文已清理（見 tools/make_overrides.py）。",
+ "category": "backgrounds",
+ "label": "背景",
+ "tags": [
+  "background"
+ ],
+ "stats": {
+  "ours": 337,
+  "notfound": 264,
+  "matched": 73,
+  "same": 32,
+  "override": 41,
+  "ambiguous_ping": 2,
+  "cleaned": 6
+ },
+ "overrides": [
+  {
+   "ENG_name": "Charlatan",
+   "pingstudio_name": "詐欺師",
+   "old_variants": [
+    "騙子"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Clan Crafter",
+   "pingstudio_name": "氏族工匠",
+   "old_variants": [
+    "宗族工匠"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Cloistered Scholar",
+   "pingstudio_name": "修院學士",
+   "old_variants": [
+    "與世隔絕的學者"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Favorite Schemes",
+   "pingstudio_name": "偏好騙術",
+   "old_variants": [
+    "偏好騙局"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Feature: Bad Reputation",
+   "pingstudio_name": "特性：惡名昭彰",
+   "old_variants": [
+    "特性：惡名"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Feature: City Secrets",
+   "pingstudio_name": "特性：城市密徑",
+   "old_variants": [
+    "特性：城中秘密"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Feature: Criminal Contact",
+   "pingstudio_name": "特性：罪犯人脈",
+   "old_variants": [
+    "特性：罪犯接頭人"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Feature: Discovery",
+   "pingstudio_name": "特性：發現",
+   "old_variants": [
+    "特性：研究發現"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Feature: Ear to the Ground",
+   "pingstudio_name": "特性：在地之耳",
+   "old_variants": [
+    "特性：耳目眾多"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Feature: False Identity",
+   "pingstudio_name": "特性：假身分",
+   "old_variants": [
+    "特性：虛假身份"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Feature: Inheritance",
+   "pingstudio_name": "特性：繼承權",
+   "old_variants": [
+    "特性：繼承遺產"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Feature: Kept in Style",
+   "pingstudio_name": "特性：保持時尚",
+   "old_variants": [
+    "特性：保持風度"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Feature: Military Rank",
+   "pingstudio_name": "特性：軍事階級",
+   "old_variants": [
+    "特性：軍銜"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Feature: Position of Privilege",
+   "pingstudio_name": "特性：特權階級",
+   "old_variants": [
+    "特性：特權地位"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Feature: Researcher",
+   "pingstudio_name": "特性：研究者",
+   "old_variants": [
+    "特性：研究員"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Feature: Respect of the Stout Folk",
+   "pingstudio_name": "特性：矮人的敬重",
+   "old_variants": [
+    "特性：矮人的尊敬"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Feature: Retainers",
+   "pingstudio_name": "特性：家臣",
+   "old_variants": [
+    "特性：家僕"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Feature: Rustic Hospitality",
+   "pingstudio_name": "特性：鄉民款待",
+   "old_variants": [
+    "特性：好客鄉民"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Feature: Shelter of the Faithful",
+   "pingstudio_name": "特性：信徒之家",
+   "old_variants": [
+    "特性：信仰庇護"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Feature: Ship's Passage",
+   "pingstudio_name": "特性：船行水路",
+   "old_variants": [
+    "特性：船家路子"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Feature: Uthgardt Heritage",
+   "pingstudio_name": "特性：烏斯伽傳統",
+   "old_variants": [
+    "特性：烏斯伽之傳承"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Feature: Watcher's Eye",
+   "pingstudio_name": "特性：守望者之眼",
+   "old_variants": [
+    "特性：守衛者之眼"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Inheritor",
+   "pingstudio_name": "繼承者",
+   "old_variants": [
+    "繼承人"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Marine",
+   "pingstudio_name": "海軍",
+   "old_variants": [
+    "水手"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Mercenary Veteran",
+   "pingstudio_name": "傭兵老將",
+   "old_variants": [
+    "老傭兵"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Sage",
+   "pingstudio_name": "學者",
+   "old_variants": [
+    "智者"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Shipwright",
+   "pingstudio_name": "船工",
+   "old_variants": [
+    "船木工"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Smuggler",
+   "pingstudio_name": "走私者",
+   "old_variants": [
+    "走私犯"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Specialty",
+   "pingstudio_name": "特色",
+   "old_variants": [
+    "手法"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Suggested Characteristics",
+   "pingstudio_name": "建議特徵",
+   "old_variants": [
+    "建議人物特徵"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Urban Bounty Hunter",
+   "pingstudio_name": "城市賞金獵人",
+   "old_variants": [
+    "城市獵人"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Urchin",
+   "pingstudio_name": "孤兒",
+   "old_variants": [
+    "流浪兒"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Uthgardt Tribe Member",
+   "pingstudio_name": "烏斯伽部落成員",
+   "old_variants": [
+    "烏斯伽部族成員"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Variant City Watch (Investigator)",
+   "pingstudio_name": "變體城市守衛",
+   "old_variants": [
+    "變體：調查員"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Variant Criminal (Spy)",
+   "pingstudio_name": "變體罪犯",
+   "old_variants": [
+    "變體罪犯：密探"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Variant Entertainer (Gladiator)",
+   "pingstudio_name": "變體藝人",
+   "old_variants": [
+    "變體藝人：角鬥士"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Variant Guild Artisan (Guild Merchant)",
+   "pingstudio_name": "變體公會工匠",
+   "old_variants": [
+    "變體公會工匠：公會商人"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Variant Noble (Knight)",
+   "pingstudio_name": "變體貴族",
+   "old_variants": [
+    "變體貴族：騎士"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Variant Sailor (Pirate)",
+   "pingstudio_name": "變體水手",
+   "old_variants": [
+    "變體水手：海盜"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Waterdhavian Noble",
+   "pingstudio_name": "深水城貴族",
+   "old_variants": [
+    "深水人貴族"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Why Are You Here?",
+   "pingstudio_name": "你為何來此？",
+   "old_variants": [
+    "為何來此？"
+   ],
+   "kind": "override"
+  }
+ ]
+}

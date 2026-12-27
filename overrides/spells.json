@@ -1,0 +1,1655 @@
+{
+ "說明": "法術名覆寫表（使用者裁決 1B，2026-12-27）：以英文名對照 pingstudio 繁中站譯名覆寫 kiwee 譯名；pingstudio 查不到的保留 kiwee。異體字已正規化為台灣標準字形。上游同步後重跑 trial_v2.py 即可重新產生。",
+ "stats": {
+  "ours": 582,
+  "matched": 502,
+  "same": 340,
+  "override": 162,
+  "notfound": 80,
+  "restore": 1
+ },
+ "overrides": [
+  {
+   "ENG_name": "Acid Splash",
+   "kiwee_name": "酸液飛濺",
+   "post_terms_name": "酸液飛濺",
+   "pingstudio_name": "酸液濺爆",
+   "old_variants": [
+    "酸液飛濺"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Aganazzar's Scorcher",
+   "kiwee_name": "阿迦納薩噴火術",
+   "post_terms_name": "阿迦納薩噴火術",
+   "pingstudio_name": "阿加納薩噴火術",
+   "old_variants": [
+    "阿迦納薩噴火術"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Alter Self",
+   "kiwee_name": "變身術",
+   "post_terms_name": "變身術",
+   "pingstudio_name": "變造自身",
+   "old_variants": [
+    "變身術"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Animal Shapes",
+   "kiwee_name": "動物形態",
+   "post_terms_name": "動物形態",
+   "pingstudio_name": "動物化形",
+   "old_variants": [
+    "動物形態"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Animate Objects",
+   "kiwee_name": "活化物件",
+   "post_terms_name": "活化物件",
+   "pingstudio_name": "活化物體",
+   "old_variants": [
+    "活化物件"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Antilife Shell",
+   "kiwee_name": "防活物護罩",
+   "post_terms_name": "防活物護罩",
+   "pingstudio_name": "反活物護罩",
+   "old_variants": [
+    "防活物護罩"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Antimagic Field",
+   "kiwee_name": "反魔法場",
+   "post_terms_name": "反魔法場",
+   "pingstudio_name": "反魔法結界",
+   "old_variants": [
+    "反魔法場"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Antipathy/Sympathy",
+   "kiwee_name": "嫌惡術/關懷術",
+   "post_terms_name": "嫌惡術/關懷術",
+   "pingstudio_name": "嫌惡/共感術",
+   "old_variants": [
+    "嫌惡術/關懷術"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Arcane Gate",
+   "kiwee_name": "秘法門",
+   "post_terms_name": "秘法門",
+   "pingstudio_name": "秘法之門",
+   "old_variants": [
+    "秘法門"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Armor of Agathys",
+   "kiwee_name": "黯冰獄鎧",
+   "post_terms_name": "黯冰獄鎧",
+   "pingstudio_name": "艾嘉西斯之鎧",
+   "old_variants": [
+    "黯冰獄鎧"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Augury",
+   "kiwee_name": "卜筮術",
+   "post_terms_name": "卜筮術",
+   "pingstudio_name": "卜筮",
+   "old_variants": [
+    "卜筮術"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Beast Bond",
+   "kiwee_name": "獸之聯結",
+   "post_terms_name": "獸之聯結",
+   "pingstudio_name": "野獸聯結",
+   "old_variants": [
+    "獸之聯結"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Beast Sense",
+   "kiwee_name": "野獸感官",
+   "post_terms_name": "野獸感官",
+   "pingstudio_name": "野獸知覺",
+   "old_variants": [
+    "野獸感官"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Bigby's Hand",
+   "kiwee_name": "畢格比之手",
+   "post_terms_name": "畢格比之手",
+   "pingstudio_name": "畢格比之掌",
+   "old_variants": [
+    "畢格比之手"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Blade Barrier",
+   "kiwee_name": "劍刃護壁",
+   "post_terms_name": "劍刃護壁",
+   "pingstudio_name": "劍刃障壁",
+   "old_variants": [
+    "劍刃護壁"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Blindness/Deafness",
+   "kiwee_name": "目盲術/耳聾術",
+   "post_terms_name": "目盲術/耳聾術",
+   "pingstudio_name": "目盲/耳聾術",
+   "old_variants": [
+    "目盲術/耳聾術"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Bones of the Earth",
+   "kiwee_name": "地之骨",
+   "post_terms_name": "地之骨",
+   "pingstudio_name": "大地之骨",
+   "old_variants": [
+    "地之骨"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Branding Smite",
+   "kiwee_name": "印記斬",
+   "post_terms_name": "印記斬",
+   "pingstudio_name": "烙印斬",
+   "old_variants": [
+    "印記斬"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Catnap",
+   "kiwee_name": "假寐術",
+   "post_terms_name": "假寐術",
+   "pingstudio_name": "休憩術",
+   "old_variants": [
+    "假寐術"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Chain Lightning",
+   "kiwee_name": "連鎖閃電",
+   "post_terms_name": "連鎖閃電",
+   "pingstudio_name": "連環閃電",
+   "old_variants": [
+    "連鎖閃電"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Charm Person",
+   "kiwee_name": "魅惑類人",
+   "post_terms_name": "魅惑類人",
+   "pingstudio_name": "魅惑人類",
+   "old_variants": [
+    "魅惑類人"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Chill Touch",
+   "kiwee_name": "顫慄之觸",
+   "post_terms_name": "顫慄之觸",
+   "pingstudio_name": "寒顫之觸",
+   "old_variants": [
+    "顫慄之觸"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Chromatic Orb",
+   "kiwee_name": "繁綵球",
+   "post_terms_name": "繁綵球",
+   "pingstudio_name": "幻色法球",
+   "old_variants": [
+    "繁綵球"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Circle of Death",
+   "kiwee_name": "死亡法陣",
+   "post_terms_name": "死亡法陣",
+   "pingstudio_name": "死亡之環",
+   "old_variants": [
+    "死亡法陣"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Circle of Power",
+   "kiwee_name": "原力法陣",
+   "post_terms_name": "原力法陣",
+   "pingstudio_name": "威能法環",
+   "old_variants": [
+    "原力法陣"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Clairvoyance",
+   "kiwee_name": "鷹眼術",
+   "post_terms_name": "鷹眼術",
+   "pingstudio_name": "銳眼術",
+   "old_variants": [
+    "鷹眼術"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Compelled Duel",
+   "kiwee_name": "強令對決",
+   "post_terms_name": "強令對決",
+   "pingstudio_name": "強迫決鬥",
+   "old_variants": [
+    "強令對決"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Conjure Animals",
+   "kiwee_name": "咒喚獸群",
+   "post_terms_name": "召喚獸群",
+   "pingstudio_name": "召喚動物",
+   "old_variants": [
+    "召喚獸群",
+    "咒喚獸群"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Conjure Barrage",
+   "kiwee_name": "箭如雨下",
+   "post_terms_name": "箭如雨下",
+   "pingstudio_name": "召喚箭幕",
+   "old_variants": [
+    "箭如雨下"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Conjure Celestial",
+   "kiwee_name": "咒喚聖光",
+   "post_terms_name": "召喚聖光",
+   "pingstudio_name": "召喚天界生物",
+   "old_variants": [
+    "召喚聖光",
+    "咒喚聖光"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Conjure Elemental",
+   "kiwee_name": "咒喚元素",
+   "post_terms_name": "召喚元素",
+   "pingstudio_name": "召喚元素生物",
+   "old_variants": [
+    "召喚元素",
+    "咒喚元素"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Conjure Fey",
+   "kiwee_name": "咒喚妖精",
+   "post_terms_name": "召喚妖精",
+   "pingstudio_name": "召喚精類生物",
+   "old_variants": [
+    "召喚妖精",
+    "咒喚妖精"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Conjure Minor Elementals",
+   "kiwee_name": "咒喚微元素群",
+   "post_terms_name": "召喚微元素群",
+   "pingstudio_name": "召喚次級元素生物",
+   "old_variants": [
+    "召喚微元素群",
+    "咒喚微元素群"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Conjure Volley",
+   "kiwee_name": "萬箭齊發",
+   "post_terms_name": "萬箭齊發",
+   "pingstudio_name": "召喚箭雨",
+   "old_variants": [
+    "萬箭齊發"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Conjure Woodland Beings",
+   "kiwee_name": "咒喚林地衛士",
+   "post_terms_name": "召喚林地衛士",
+   "pingstudio_name": "召喚林地之精",
+   "old_variants": [
+    "召喚林地衛士",
+    "咒喚林地衛士"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Control Flames",
+   "kiwee_name": "控火術",
+   "post_terms_name": "控火術",
+   "pingstudio_name": "控火",
+   "old_variants": [
+    "控火術"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Control Winds",
+   "kiwee_name": "操控風力",
+   "post_terms_name": "操控風力",
+   "pingstudio_name": "操控風相",
+   "old_variants": [
+    "操控風力"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Counterspell",
+   "kiwee_name": "法術反制",
+   "post_terms_name": "法術反制",
+   "pingstudio_name": "反制法術",
+   "old_variants": [
+    "法術反制"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Create Food and Water",
+   "kiwee_name": "造糧術",
+   "post_terms_name": "造糧術",
+   "pingstudio_name": "創造飲食",
+   "old_variants": [
+    "造糧術"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Create Homunculus",
+   "kiwee_name": "創造人工生命體",
+   "post_terms_name": "創造人工生命體",
+   "pingstudio_name": "創造荷蒙庫魯斯",
+   "old_variants": [
+    "創造人工生命體"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Create Undead",
+   "kiwee_name": "喚起死靈",
+   "post_terms_name": "喚起死靈",
+   "pingstudio_name": "創造不死生物",
+   "old_variants": [
+    "喚起死靈"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Create or Destroy Water",
+   "kiwee_name": "造水術/枯水術",
+   "post_terms_name": "造水術/枯水術",
+   "pingstudio_name": "造水/枯水術",
+   "old_variants": [
+    "造水術/枯水術"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Crown of Stars",
+   "kiwee_name": "眾星冠冕",
+   "post_terms_name": "眾星冠冕",
+   "pingstudio_name": "群星冠冕",
+   "old_variants": [
+    "眾星冠冕"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Crusader's Mantle",
+   "kiwee_name": "十字軍披風",
+   "post_terms_name": "十字軍披風",
+   "pingstudio_name": "十字軍斗篷",
+   "old_variants": [
+    "十字軍披風"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Cure Wounds",
+   "kiwee_name": "療傷術",
+   "post_terms_name": "療傷術",
+   "pingstudio_name": "治療傷勢",
+   "old_variants": [
+    "療傷術"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Dark Star",
+   "kiwee_name": "暗黑星辰",
+   "post_terms_name": "暗黑星辰",
+   "pingstudio_name": "黑暗星辰",
+   "old_variants": [
+    "暗黑星辰"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Dawn",
+   "kiwee_name": "拂曉",
+   "post_terms_name": "拂曉",
+   "pingstudio_name": "拂曉之光",
+   "old_variants": [
+    "拂曉"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Death Ward",
+   "kiwee_name": "防死結界",
+   "post_terms_name": "防死結界",
+   "pingstudio_name": "防死護咒",
+   "old_variants": [
+    "防死結界"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Demiplane",
+   "kiwee_name": "半位面",
+   "post_terms_name": "半位面",
+   "pingstudio_name": "創造半位面",
+   "old_variants": [
+    "半位面"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Detect Poison and Disease",
+   "kiwee_name": "偵測毒性和疾病",
+   "post_terms_name": "偵測毒性和疾病",
+   "pingstudio_name": "偵測毒素或疾病",
+   "old_variants": [
+    "偵測毒性和疾病"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Dimension Door",
+   "kiwee_name": "任意門",
+   "post_terms_name": "任意門",
+   "pingstudio_name": "次元門",
+   "old_variants": [
+    "任意門"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Dispel Evil and Good",
+   "kiwee_name": "驅逐善惡",
+   "post_terms_name": "驅逐善惡",
+   "pingstudio_name": "反制善惡",
+   "old_variants": [
+    "驅逐善惡"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Dissonant Whispers",
+   "kiwee_name": "不諧低語",
+   "post_terms_name": "不諧低語",
+   "pingstudio_name": "噪音暗語",
+   "old_variants": [
+    "不諧低語"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Divine Favor",
+   "kiwee_name": "神恩",
+   "post_terms_name": "神恩",
+   "pingstudio_name": "神恩術",
+   "old_variants": [
+    "神恩"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Dominate Person",
+   "kiwee_name": "支配類人",
+   "post_terms_name": "支配類人",
+   "pingstudio_name": "支配人類",
+   "old_variants": [
+    "支配類人"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Dust Devil",
+   "kiwee_name": "龍捲塵暴",
+   "post_terms_name": "龍捲塵暴",
+   "pingstudio_name": "塵捲風",
+   "old_variants": [
+    "龍捲塵暴"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Earth Tremor",
+   "kiwee_name": "地顫",
+   "post_terms_name": "地顫",
+   "pingstudio_name": "大地震顫",
+   "old_variants": [
+    "地顫"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Earthbind",
+   "kiwee_name": "地縛",
+   "post_terms_name": "地縛",
+   "pingstudio_name": "地縛術",
+   "old_variants": [
+    "地縛"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Elemental Bane",
+   "kiwee_name": "元素災厄",
+   "post_terms_name": "元素災厄",
+   "pingstudio_name": "元素災禍",
+   "old_variants": [
+    "元素災厄"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Encode Thoughts",
+   "kiwee_name": "思想編碼",
+   "post_terms_name": "思想編碼",
+   "pingstudio_name": "思維編碼",
+   "old_variants": [
+    "思想編碼"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Erupting Earth",
+   "kiwee_name": "土石噴發",
+   "post_terms_name": "土石噴發",
+   "pingstudio_name": "土石爆發",
+   "old_variants": [
+    "土石噴發"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Etherealness",
+   "kiwee_name": "以太化",
+   "post_terms_name": "以太化",
+   "pingstudio_name": "跨入乙太界",
+   "old_variants": [
+    "以太化"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Faerie Fire",
+   "kiwee_name": "妖火",
+   "post_terms_name": "妖火",
+   "pingstudio_name": "妖火術",
+   "old_variants": [
+    "妖火"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "False Life",
+   "kiwee_name": "虛假生命",
+   "post_terms_name": "虛假生命",
+   "pingstudio_name": "摹造生命",
+   "old_variants": [
+    "虛假生命"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Find the Path",
+   "kiwee_name": "尋路術",
+   "post_terms_name": "尋路術",
+   "pingstudio_name": "尋找捷徑",
+   "old_variants": [
+    "尋路術"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Flame Arrows",
+   "kiwee_name": "烈焰箭矢",
+   "post_terms_name": "烈焰箭矢",
+   "pingstudio_name": "火焰箭矢",
+   "old_variants": [
+    "烈焰箭矢"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Flock of Familiars",
+   "kiwee_name": "魔寵群",
+   "post_terms_name": "魔寵群",
+   "pingstudio_name": "群聚魔寵",
+   "old_variants": [
+    "魔寵群"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Foresight",
+   "kiwee_name": "預見術",
+   "post_terms_name": "預見術",
+   "pingstudio_name": "預視術",
+   "old_variants": [
+    "預見術"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Freedom of Movement",
+   "kiwee_name": "行動自如",
+   "post_terms_name": "行動自如",
+   "pingstudio_name": "行動自如術",
+   "old_variants": [
+    "行動自如"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Frost Fingers",
+   "kiwee_name": "冰冷一指",
+   "post_terms_name": "冰冷一指",
+   "pingstudio_name": "冷凍一指",
+   "old_variants": [
+    "冰冷一指"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Galder's Tower",
+   "kiwee_name": "加德爾高塔術",
+   "post_terms_name": "加德爾高塔術",
+   "pingstudio_name": "高德爾之塔",
+   "old_variants": [
+    "加德爾高塔術"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Glyph of Warding",
+   "kiwee_name": "守衛刻文",
+   "post_terms_name": "守衛刻文",
+   "pingstudio_name": "守衛銘文",
+   "old_variants": [
+    "守衛刻文"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Grasping Vine",
+   "kiwee_name": "擒抱藤",
+   "post_terms_name": "擒抱藤",
+   "pingstudio_name": "抓攫藤蔓",
+   "old_variants": [
+    "擒抱藤"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Guardian of Faith",
+   "kiwee_name": "信仰守衛",
+   "post_terms_name": "信仰守衛",
+   "pingstudio_name": "虔誠守衛",
+   "old_variants": [
+    "信仰守衛"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Gust",
+   "kiwee_name": "舞風術",
+   "post_terms_name": "舞風術",
+   "pingstudio_name": "舞風",
+   "old_variants": [
+    "舞風術"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Hail of Thorns",
+   "kiwee_name": "棘雹術",
+   "post_terms_name": "棘雹術",
+   "pingstudio_name": "棘刺雹",
+   "old_variants": [
+    "棘雹術"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Harm",
+   "kiwee_name": "重傷術",
+   "post_terms_name": "重傷術",
+   "pingstudio_name": "傷害術",
+   "old_variants": [
+    "重傷術"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Heal",
+   "kiwee_name": "醫療術",
+   "post_terms_name": "醫療術",
+   "pingstudio_name": "治癒術",
+   "old_variants": [
+    "醫療術"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Healing Spirit",
+   "kiwee_name": "治癒之魂",
+   "post_terms_name": "治癒之魂",
+   "pingstudio_name": "治癒精魂",
+   "old_variants": [
+    "治癒之魂"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Hold Monster",
+   "kiwee_name": "定身怪物",
+   "post_terms_name": "定身怪物",
+   "pingstudio_name": "怪物定身術",
+   "old_variants": [
+    "定身怪物"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Hold Person",
+   "kiwee_name": "定身類人",
+   "post_terms_name": "定身類人",
+   "pingstudio_name": "人類定身術",
+   "old_variants": [
+    "定身類人"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Holy Aura",
+   "kiwee_name": "聖潔靈光",
+   "post_terms_name": "聖潔靈光",
+   "pingstudio_name": "神聖靈光",
+   "old_variants": [
+    "聖潔靈光"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Illusory Dragon",
+   "kiwee_name": "幻影巨龍",
+   "post_terms_name": "幻影巨龍",
+   "pingstudio_name": "幻象巨龍",
+   "old_variants": [
+    "幻影巨龍"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Immolation",
+   "kiwee_name": "焚燒術",
+   "post_terms_name": "焚燒術",
+   "pingstudio_name": "燔焚術",
+   "old_variants": [
+    "焚燒術"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Infernal Calling",
+   "kiwee_name": "地獄呼喚",
+   "post_terms_name": "地獄呼喚",
+   "pingstudio_name": "煉獄呼喚",
+   "old_variants": [
+    "地獄呼喚"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Inflict Wounds",
+   "kiwee_name": "致傷術",
+   "post_terms_name": "致傷術",
+   "pingstudio_name": "造成傷勢",
+   "old_variants": [
+    "致傷術"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Intellect Fortress",
+   "kiwee_name": "智慧壁壘",
+   "post_terms_name": "智慧壁壘",
+   "pingstudio_name": "智能壁壘",
+   "old_variants": [
+    "智慧壁壘"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Investiture of Ice",
+   "kiwee_name": "寒冰賦權",
+   "post_terms_name": "寒冰賦權",
+   "pingstudio_name": "冷凍賦權",
+   "old_variants": [
+    "寒冰賦權"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Investiture of Stone",
+   "kiwee_name": "磐石賦權",
+   "post_terms_name": "磐石賦權",
+   "pingstudio_name": "堅巖賦權",
+   "old_variants": [
+    "磐石賦權"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Lesser Restoration",
+   "kiwee_name": "次等復原術",
+   "post_terms_name": "次等復原術",
+   "pingstudio_name": "次級復原術",
+   "old_variants": [
+    "次等復原術"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Locate Object",
+   "kiwee_name": "物件定位術",
+   "post_terms_name": "物件定位術",
+   "pingstudio_name": "物品定位術",
+   "old_variants": [
+    "物件定位術"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Maddening Darkness",
+   "kiwee_name": "瘋狂之暗",
+   "post_terms_name": "瘋狂之暗",
+   "pingstudio_name": "發狂黑暗",
+   "old_variants": [
+    "瘋狂之暗"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Major Image",
+   "kiwee_name": "高等幻影",
+   "post_terms_name": "高等幻影",
+   "pingstudio_name": "強效幻影",
+   "old_variants": [
+    "高等幻影"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Mass Cure Wounds",
+   "kiwee_name": "群體療傷術",
+   "post_terms_name": "群體療傷術",
+   "pingstudio_name": "群體治療傷勢",
+   "old_variants": [
+    "群體療傷術"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Mass Heal",
+   "kiwee_name": "群體醫療術",
+   "post_terms_name": "群體醫療術",
+   "pingstudio_name": "群體治癒術",
+   "old_variants": [
+    "群體醫療術"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Maximilian's Earthen Grasp",
+   "kiwee_name": "麥克斯米利安的地之攫",
+   "post_terms_name": "麥克斯米利安的地之攫",
+   "pingstudio_name": "馬克西米利安大地之攫",
+   "old_variants": [
+    "麥克斯米利安的地之攫"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Melf's Minute Meteors",
+   "kiwee_name": "馬友夫微流星",
+   "post_terms_name": "馬友夫微流星",
+   "pingstudio_name": "馬友夫微隕星",
+   "old_variants": [
+    "馬友夫微流星"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Mental Prison",
+   "kiwee_name": "精神監獄",
+   "post_terms_name": "精神監獄",
+   "pingstudio_name": "心靈監獄",
+   "old_variants": [
+    "精神監獄"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Mighty Fortress",
+   "kiwee_name": "堅固堡壘",
+   "post_terms_name": "堅固堡壘",
+   "pingstudio_name": "宏偉堡壘",
+   "old_variants": [
+    "堅固堡壘"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Mind Spike",
+   "kiwee_name": "心靈尖刺",
+   "post_terms_name": "心靈尖刺",
+   "pingstudio_name": "心靈探針",
+   "old_variants": [
+    "心靈尖刺"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Modify Memory",
+   "kiwee_name": "篡改記憶",
+   "post_terms_name": "篡改記憶",
+   "pingstudio_name": "修改記憶",
+   "old_variants": [
+    "篡改記憶"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Mold Earth",
+   "kiwee_name": "塑土術",
+   "post_terms_name": "塑土術",
+   "pingstudio_name": "鑄土",
+   "old_variants": [
+    "塑土術"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Otiluke's Freezing Sphere",
+   "kiwee_name": "歐提路克冰封法球",
+   "post_terms_name": "歐提路克冰封法球",
+   "pingstudio_name": "歐提路克冰凍法球",
+   "old_variants": [
+    "歐提路克冰封法球"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Otiluke's Resilient Sphere",
+   "kiwee_name": "歐提路克彈力法球",
+   "post_terms_name": "歐提路克彈力法球",
+   "pingstudio_name": "歐提路克魔封法球",
+   "old_variants": [
+    "歐提路克彈力法球"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Otto's Irresistible Dance",
+   "kiwee_name": "奧圖迷舞",
+   "post_terms_name": "奧圖迷舞",
+   "pingstudio_name": "奧圖狂舞術",
+   "old_variants": [
+    "奧圖迷舞"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Pass without Trace",
+   "kiwee_name": "行動無蹤",
+   "post_terms_name": "行動無蹤",
+   "pingstudio_name": "行蹤無跡",
+   "old_variants": [
+    "行動無蹤"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Planar Ally",
+   "kiwee_name": "異界誓盟",
+   "post_terms_name": "異界誓盟",
+   "pingstudio_name": "異界盟友",
+   "old_variants": [
+    "異界誓盟"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Plane Shift",
+   "kiwee_name": "位面轉移",
+   "post_terms_name": "位面轉移",
+   "pingstudio_name": "異界傳送",
+   "old_variants": [
+    "位面轉移"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Poison Spray",
+   "kiwee_name": "毒氣噴湧",
+   "post_terms_name": "毒氣噴湧",
+   "pingstudio_name": "毒氣噴灑",
+   "old_variants": [
+    "毒氣噴湧"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Power Word Heal",
+   "kiwee_name": "律令醫療",
+   "post_terms_name": "律令醫療",
+   "pingstudio_name": "律令治癒",
+   "old_variants": [
+    "律令醫療"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Prayer of Healing",
+   "kiwee_name": "治療禱言",
+   "post_terms_name": "治療禱言",
+   "pingstudio_name": "治癒祈禱",
+   "old_variants": [
+    "治療禱言"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Prestidigitation",
+   "kiwee_name": "魔法伎倆",
+   "post_terms_name": "魔法伎倆",
+   "pingstudio_name": "魔法技倆",
+   "old_variants": [
+    "魔法伎倆"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Primal Savagery",
+   "kiwee_name": "原初蠻擊",
+   "post_terms_name": "原初蠻擊",
+   "pingstudio_name": "原始野性",
+   "old_variants": [
+    "原初蠻擊"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Programmed Illusion",
+   "kiwee_name": "預置幻影",
+   "post_terms_name": "預置幻影",
+   "pingstudio_name": "預置幻象",
+   "old_variants": [
+    "預置幻影"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Project Image",
+   "kiwee_name": "投影術",
+   "post_terms_name": "投影術",
+   "pingstudio_name": "投射幻影",
+   "old_variants": [
+    "投影術"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Psychic Scream",
+   "kiwee_name": "心靈尖嘯",
+   "post_terms_name": "心靈尖嘯",
+   "pingstudio_name": "精神尖嘯",
+   "old_variants": [
+    "心靈尖嘯"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Pyrotechnics",
+   "kiwee_name": "煙火術",
+   "post_terms_name": "煙火術",
+   "pingstudio_name": "煙火表演",
+   "old_variants": [
+    "煙火術"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Raise Dead",
+   "kiwee_name": "死者復活",
+   "post_terms_name": "死者復活",
+   "pingstudio_name": "喚醒死者",
+   "old_variants": [
+    "死者復活"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Resistance",
+   "kiwee_name": "抵抗術",
+   "post_terms_name": "抵抗術",
+   "pingstudio_name": "提升抗力",
+   "old_variants": [
+    "抵抗術"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Resurrection",
+   "kiwee_name": "復生術",
+   "post_terms_name": "復生術",
+   "pingstudio_name": "復活術",
+   "old_variants": [
+    "復生術"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Reverse Gravity",
+   "kiwee_name": "反轉重力",
+   "post_terms_name": "反轉重力",
+   "pingstudio_name": "重力反轉",
+   "old_variants": [
+    "反轉重力"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Rope Trick",
+   "kiwee_name": "魔繩術",
+   "post_terms_name": "魔繩術",
+   "pingstudio_name": "通天繩",
+   "old_variants": [
+    "魔繩術"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Sacred Flame",
+   "kiwee_name": "聖火術",
+   "post_terms_name": "聖火術",
+   "pingstudio_name": "聖焰",
+   "old_variants": [
+    "聖火術"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Sanctuary",
+   "kiwee_name": "庇護術",
+   "post_terms_name": "庇護術",
+   "pingstudio_name": "聖域術",
+   "old_variants": [
+    "庇護術"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Scrying",
+   "kiwee_name": "探知術",
+   "post_terms_name": "探知術",
+   "pingstudio_name": "探知",
+   "old_variants": [
+    "探知術"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Searing Smite",
+   "kiwee_name": "熾焰斬",
+   "post_terms_name": "熾焰斬",
+   "pingstudio_name": "熾炎斬",
+   "old_variants": [
+    "熾焰斬"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Shadow of Moil",
+   "kiwee_name": "莫伊之影",
+   "post_terms_name": "莫伊之影",
+   "pingstudio_name": "騷亂之影",
+   "old_variants": [
+    "莫伊之影"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Shape Water",
+   "kiwee_name": "操水術",
+   "post_terms_name": "操水術",
+   "pingstudio_name": "塑水",
+   "old_variants": [
+    "操水術"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Sickening Radiance",
+   "kiwee_name": "致病輻射",
+   "post_terms_name": "致病輻射",
+   "pingstudio_name": "致病光輝",
+   "old_variants": [
+    "致病輻射"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Skill Empowerment",
+   "kiwee_name": "授予技能",
+   "post_terms_name": "授予技能",
+   "pingstudio_name": "技能賦權",
+   "old_variants": [
+    "授予技能"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Skywrite",
+   "kiwee_name": "寫入空中",
+   "post_terms_name": "寫入空中",
+   "pingstudio_name": "天空書寫",
+   "old_variants": [
+    "寫入空中"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Slow",
+   "kiwee_name": "緩慢術",
+   "post_terms_name": "緩慢術",
+   "pingstudio_name": "緩速術",
+   "old_variants": [
+    "緩慢術"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Soul Cage",
+   "kiwee_name": "靈魂牢籠",
+   "post_terms_name": "靈魂牢籠",
+   "pingstudio_name": "靈魂囚籠",
+   "old_variants": [
+    "靈魂牢籠"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Spare the Dying",
+   "kiwee_name": "維生術",
+   "post_terms_name": "維生術",
+   "pingstudio_name": "拯救瀕死",
+   "old_variants": [
+    "維生術"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Speak with Animals",
+   "kiwee_name": "動物交談",
+   "post_terms_name": "動物交談",
+   "pingstudio_name": "動物交談術",
+   "old_variants": [
+    "動物交談"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Speak with Dead",
+   "kiwee_name": "死者交談",
+   "post_terms_name": "死者交談",
+   "pingstudio_name": "死者交談術",
+   "old_variants": [
+    "死者交談"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Speak with Plants",
+   "kiwee_name": "植物交談",
+   "post_terms_name": "植物交談",
+   "pingstudio_name": "植物交談術",
+   "old_variants": [
+    "植物交談"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Spirit Guardians",
+   "kiwee_name": "靈體衛士",
+   "post_terms_name": "靈體衛士",
+   "pingstudio_name": "靈體守衛",
+   "old_variants": [
+    "靈體衛士"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Staggering Smite",
+   "kiwee_name": "驚懼斬",
+   "post_terms_name": "驚懼斬",
+   "pingstudio_name": "驚震斬",
+   "old_variants": [
+    "驚懼斬"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Steel Wind Strike",
+   "kiwee_name": "鋼風斬",
+   "post_terms_name": "鋼風斬",
+   "pingstudio_name": "鋼風打擊",
+   "old_variants": [
+    "鋼風斬"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Storm Sphere",
+   "kiwee_name": "風暴法球",
+   "post_terms_name": "風暴法球",
+   "pingstudio_name": "暴風法球",
+   "old_variants": [
+    "風暴法球"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Summon Construct",
+   "kiwee_name": "構裝召喚術",
+   "post_terms_name": "構裝召喚術",
+   "pingstudio_name": "構裝體召喚術",
+   "old_variants": [
+    "構裝召喚術"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Summon Fey",
+   "kiwee_name": "妖精召喚術",
+   "post_terms_name": "妖精召喚術",
+   "pingstudio_name": "精類召喚術",
+   "old_variants": [
+    "妖精召喚術"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Summon Greater Demon",
+   "kiwee_name": "高階惡魔召喚術",
+   "post_terms_name": "高階惡魔召喚術",
+   "pingstudio_name": "召喚高等惡魔",
+   "old_variants": [
+    "高階惡魔召喚術"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Summon Undead",
+   "kiwee_name": "亡靈召喚術",
+   "post_terms_name": "不死生物召喚術",
+   "pingstudio_name": "亡靈召喚術",
+   "old_variants": [
+    "不死生物召喚術",
+    "亡靈召喚術"
+   ],
+   "kind": "restore"
+  },
+  {
+   "ENG_name": "Sunbeam",
+   "kiwee_name": "陽炎射線",
+   "post_terms_name": "陽炎射線",
+   "pingstudio_name": "烈日光束",
+   "old_variants": [
+    "陽炎射線"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Synaptic Static",
+   "kiwee_name": "突觸靜止",
+   "post_terms_name": "突觸靜止",
+   "pingstudio_name": "突觸噪亂",
+   "old_variants": [
+    "突觸靜止"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Temple of the Gods",
+   "kiwee_name": "神廟術",
+   "post_terms_name": "神廟術",
+   "pingstudio_name": "諸神殿堂",
+   "old_variants": [
+    "神廟術"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Tenser's Transformation",
+   "kiwee_name": "譚森變形術",
+   "post_terms_name": "譚森變形術",
+   "pingstudio_name": "譚森魔能轉換術",
+   "old_variants": [
+    "譚森變形術"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Thunderous Smite",
+   "kiwee_name": "雷鳴斬",
+   "post_terms_name": "雷鳴斬",
+   "pingstudio_name": "雷霆斬",
+   "old_variants": [
+    "雷鳴斬"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Tidal Wave",
+   "kiwee_name": "潮湧",
+   "post_terms_name": "潮湧",
+   "pingstudio_name": "潮湧浪",
+   "old_variants": [
+    "潮湧"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Tiny Servant",
+   "kiwee_name": "迷你僕役",
+   "post_terms_name": "迷你僕役",
+   "pingstudio_name": "微型僕役",
+   "old_variants": [
+    "迷你僕役"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Tongues",
+   "kiwee_name": "巧言術",
+   "post_terms_name": "巧言術",
+   "pingstudio_name": "巧舌術",
+   "old_variants": [
+    "巧言術"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Transport via Plants",
+   "kiwee_name": "木遁術",
+   "post_terms_name": "木遁術",
+   "pingstudio_name": "植物遁走術",
+   "old_variants": [
+    "木遁術"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "True Resurrection",
+   "kiwee_name": "完全復生術",
+   "post_terms_name": "完全復生術",
+   "pingstudio_name": "完全復活術",
+   "old_variants": [
+    "完全復生術"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "True Strike",
+   "kiwee_name": "克敵先擊",
+   "post_terms_name": "克敵先擊",
+   "pingstudio_name": "克敵機先",
+   "old_variants": [
+    "克敵先擊"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Vicious Mockery",
+   "kiwee_name": "惡言相加",
+   "post_terms_name": "惡言相加",
+   "pingstudio_name": "惡毒嘲笑",
+   "old_variants": [
+    "惡言相加"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Vitriolic Sphere",
+   "kiwee_name": "濃酸球",
+   "post_terms_name": "濃酸球",
+   "pingstudio_name": "硫酸法球",
+   "old_variants": [
+    "濃酸球"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Wall of Force",
+   "kiwee_name": "力場牆",
+   "post_terms_name": "力場牆",
+   "pingstudio_name": "力牆術",
+   "old_variants": [
+    "力場牆"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Warding Bond",
+   "kiwee_name": "守護之鏈",
+   "post_terms_name": "守護之鏈",
+   "pingstudio_name": "守護聯結",
+   "old_variants": [
+    "守護之鏈"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Water Walk",
+   "kiwee_name": "水上行走",
+   "post_terms_name": "水上行走",
+   "pingstudio_name": "水面行走",
+   "old_variants": [
+    "水上行走"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Watery Sphere",
+   "kiwee_name": "碧水法球",
+   "post_terms_name": "碧水法球",
+   "pingstudio_name": "水體法球",
+   "old_variants": [
+    "碧水法球"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Whirlwind",
+   "kiwee_name": "旋風術",
+   "post_terms_name": "旋風術",
+   "pingstudio_name": "龍捲旋風",
+   "old_variants": [
+    "旋風術"
+   ],
+   "kind": "override"
+  }
+ ],
+ "category": "spells",
+ "label": "法術",
+ "tags": [
+  "spell"
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "說明": "物件譯名覆寫表（使用者裁決 2026-12-27：全分類一律使用 pingstudio 譯名，查不到保留 kiwee 譯名簡轉繁）。以 ENG_name 對照；異體字已正規化；ping 多譯名取多數決；尾隨括號註記與內嵌英文已清理（見 tools/make_overrides.py）。",
+ "category": "objects",
+ "label": "物件",
+ "tags": [
+  "object"
+ ],
+ "stats": {
+  "ours": 73,
+  "notfound": 63,
+  "matched": 9,
+  "override": 3,
+  "ping_untranslated": 1,
+  "same": 6
+ },
+ "overrides": [
+  {
+   "ENG_name": "Ballista",
+   "pingstudio_name": "弩砲",
+   "old_variants": [
+    "弩炮"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Cannon",
+   "pingstudio_name": "火砲",
+   "old_variants": [
+    "火炮"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Mangonel",
+   "pingstudio_name": "彈射投石機",
+   "old_variants": [
+    "投石機"
+   ],
+   "kind": "override"
+  }
+ ]
+}

@@ -1,0 +1,257 @@
+{
+ "說明": "專長譯名覆寫表（使用者裁決 2026-12-27：全分類一律使用 pingstudio 譯名，查不到保留 kiwee 譯名簡轉繁）。以 ENG_name 對照；異體字已正規化；ping 多譯名取多數決；尾隨括號註記與內嵌英文已清理（見 tools/make_overrides.py）。",
+ "category": "feats",
+ "label": "專長",
+ "tags": [
+  "feat"
+ ],
+ "stats": {
+  "ours": 708,
+  "notfound": 635,
+  "matched": 73,
+  "same": 43,
+  "override": 30
+ },
+ "overrides": [
+  {
+   "ENG_name": "Athlete",
+   "pingstudio_name": "運動健將",
+   "old_variants": [
+    "運動員"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Dragon Fear",
+   "pingstudio_name": "龍族恐怖",
+   "old_variants": [
+    "龍之威怖"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Dragon Hide",
+   "pingstudio_name": "龍族皮革",
+   "old_variants": [
+    "龍之鱗爪"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Elemental Adept",
+   "pingstudio_name": "元素行家",
+   "old_variants": [
+    "元素掌控"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Fade Away",
+   "pingstudio_name": "消失無蹤",
+   "old_variants": [
+    "匿影無蹤"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Fey Teleportation",
+   "pingstudio_name": "精類傳送",
+   "old_variants": [
+    "妖精傳送"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Fey Touched",
+   "pingstudio_name": "精類觸碰",
+   "old_variants": [
+    "精類之觸"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Great Weapon Master",
+   "pingstudio_name": "巨武大師",
+   "old_variants": [
+    "巨武器大師"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Healer",
+   "pingstudio_name": "治療師",
+   "old_variants": [
+    "醫療師"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Heavily Armored",
+   "pingstudio_name": "重度著甲",
+   "old_variants": [
+    "重甲運用"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Inspiring Leader",
+   "pingstudio_name": "激勵統御",
+   "old_variants": [
+    "領袖之證"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Keen Mind",
+   "pingstudio_name": "敏思強記",
+   "old_variants": [
+    "敏銳心靈"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Lightly Armored",
+   "pingstudio_name": "輕度著甲",
+   "old_variants": [
+    "輕甲運用"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Metamagic Adept",
+   "pingstudio_name": "超魔法導師",
+   "old_variants": [
+    "超魔導師"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Mobile",
+   "pingstudio_name": "機動性",
+   "old_variants": [
+    "靈活移動"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Moderately Armored",
+   "pingstudio_name": "中度著甲",
+   "old_variants": [
+    "中甲運用"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Observant",
+   "pingstudio_name": "敏銳觀察",
+   "old_variants": [
+    "觀察力"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Polearm Master",
+   "pingstudio_name": "長武大師",
+   "old_variants": [
+    "長柄武器大師"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Prodigy",
+   "pingstudio_name": "奇才",
+   "old_variants": [
+    "天賦異稟"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Resilient",
+   "pingstudio_name": "適應力",
+   "old_variants": [
+    "強健身心"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Savage Attacker",
+   "pingstudio_name": "野蠻攻擊者",
+   "old_variants": [
+    "兇蠻打手"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Second Chance",
+   "pingstudio_name": "二次機會",
+   "old_variants": [
+    "花開二度"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Shadow Touched",
+   "pingstudio_name": "影界觸碰",
+   "old_variants": [
+    "影界之觸"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Skilled",
+   "pingstudio_name": "技巧嫻熟",
+   "old_variants": [
+    "熟習"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Skulker",
+   "pingstudio_name": "潛行者",
+   "old_variants": [
+    "隱伏者"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Squat Nimbleness",
+   "pingstudio_name": "矮身靈巧",
+   "old_variants": [
+    "低身機敏"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Svirfneblin Magic",
+   "pingstudio_name": "斯奈布力魔法",
+   "old_variants": [
+    "斯涅布力魔法"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Tavern Brawler",
+   "pingstudio_name": "酒館拳王",
+   "old_variants": [
+    "酒館鬥毆者"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Telepathic",
+   "pingstudio_name": "心電感應",
+   "old_variants": [
+    "心靈感應"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "War Caster",
+   "pingstudio_name": "戰鬥施法者",
+   "old_variants": [
+    "戰地施法者"
+   ],
+   "kind": "override"
+  }
+ ]
+}

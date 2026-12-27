@@ -1,0 +1,15 @@
+{
+ "說明": "獎勵譯名覆寫表（使用者裁決 2026-12-27：全分類一律使用 pingstudio 譯名，查不到保留 kiwee 譯名簡轉繁）。以 ENG_name 對照；異體字已正規化；ping 多譯名取多數決；尾隨括號註記與內嵌英文已清理（見 tools/make_overrides.py）。",
+ "category": "rewards",
+ "label": "獎勵",
+ "tags": [
+  "reward"
+ ],
+ "stats": {
+  "ours": 293,
+  "notfound": 292,
+  "matched": 1,
+  "same": 1
+ },
+ "overrides": []
+}

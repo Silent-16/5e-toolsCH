@@ -1,0 +1,75 @@
+{
+ "說明": "狀態與疾病譯名覆寫表（使用者裁決 2026-12-27：全分類一律使用 pingstudio 譯名，查不到保留 kiwee 譯名簡轉繁）。以 ENG_name 對照；異體字已正規化；ping 多譯名取多數決；尾隨括號註記與內嵌英文已清理（見 tools/make_overrides.py）。",
+ "category": "conditionsdiseases",
+ "label": "狀態與疾病",
+ "tags": [
+  "condition",
+  "disease",
+  "status"
+ ],
+ "stats": {
+  "ours": 96,
+  "notfound": 76,
+  "matched": 20,
+  "same": 13,
+  "override": 7
+ },
+ "overrides": [
+  {
+   "ENG_name": "Cackle Fever",
+   "pingstudio_name": "狂笑熱",
+   "old_variants": [
+    "瘋笑病"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Frightened",
+   "pingstudio_name": "恐懼",
+   "old_variants": [
+    "恐慌"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Grappled",
+   "pingstudio_name": "被擒",
+   "old_variants": [
+    "受擒"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Incapacitated",
+   "pingstudio_name": "無力",
+   "old_variants": [
+    "失能"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Prone",
+   "pingstudio_name": "伏地",
+   "old_variants": [
+    "倒地"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Shivering Sickness",
+   "pingstudio_name": "震顫之疾",
+   "old_variants": [
+    "寒顫病"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Sight Rot",
+   "pingstudio_name": "視力腐化",
+   "old_variants": [
+    "腐眼症"
+   ],
+   "kind": "override"
+  }
+ ]
+}

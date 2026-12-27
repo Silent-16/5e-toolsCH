@@ -1,0 +1,105 @@
+{
+ "說明": "動作譯名覆寫表（使用者裁決 2026-12-27：全分類一律使用 pingstudio 譯名，查不到保留 kiwee 譯名簡轉繁）。以 ENG_name 對照；異體字已正規化；ping 多譯名取多數決；尾隨括號註記與內嵌英文已清理（見 tools/make_overrides.py）。",
+ "category": "actions",
+ "label": "動作",
+ "tags": [
+  "action"
+ ],
+ "stats": {
+  "ours": 47,
+  "matched": 34,
+  "override": 11,
+  "notfound": 13,
+  "same": 23
+ },
+ "overrides": [
+  {
+   "ENG_name": "Activate an Item",
+   "pingstudio_name": "激活物品",
+   "old_variants": [
+    "啟用物品"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Cast a Spell",
+   "pingstudio_name": "施法",
+   "old_variants": [
+    "施展法術"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Dodge",
+   "pingstudio_name": "閃避",
+   "old_variants": [
+    "迴避"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Don or Doff a Shield",
+   "pingstudio_name": "著裝與卸除盾牌",
+   "old_variants": [
+    "裝備或卸除盾牌"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "End Concentration",
+   "pingstudio_name": "停止專注",
+   "old_variants": [
+    "終止專注"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Escape a Grapple",
+   "pingstudio_name": "從擒抱中逃脫",
+   "old_variants": [
+    "結束擒抱"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Improvising an Action",
+   "pingstudio_name": "即興動作",
+   "old_variants": [
+    "即興發揮的一次動作"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Interacting with Objects Around You",
+   "pingstudio_name": "與身邊的物體互動",
+   "old_variants": [
+    "與身邊物件互動"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Moving a Grappled Target",
+   "pingstudio_name": "移動被擒的目標",
+   "old_variants": [
+    "擒抱中移動"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Other Activity",
+   "pingstudio_name": "其他行動",
+   "old_variants": [
+    "其他動作"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Ready",
+   "pingstudio_name": "準備",
+   "old_variants": [
+    "預備"
+   ],
+   "kind": "override"
+  }
+ ]
+}

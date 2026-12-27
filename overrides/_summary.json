@@ -1,0 +1,139 @@
+{
+  "bestiary": {
+    "ours": 11703,
+    "notfound": 10461,
+    "matched": 1242,
+    "override": 577,
+    "same": 665,
+    "ambiguous_ping": 22,
+    "cleaned": 35
+  },
+  "items": {
+    "ours": 2859,
+    "matched": 944,
+    "same": 610,
+    "override": 334,
+    "notfound": 1915,
+    "cleaned": 1,
+    "ambiguous_ping": 4
+  },
+  "items-base": {
+    "ours": 246,
+    "notfound": 163,
+    "matched": 83,
+    "same": 62,
+    "override": 21
+  },
+  "class": {
+    "ours": 2159,
+    "notfound": 1204,
+    "matched": 955,
+    "same": 572,
+    "override": 383,
+    "ambiguous_ping": 6,
+    "cleaned": 1
+  },
+  "races": {
+    "ours": 690,
+    "notfound": 455,
+    "matched": 234,
+    "override": 79,
+    "same": 155,
+    "ping_suspect": 1
+  },
+  "feats": {
+    "ours": 708,
+    "notfound": 635,
+    "matched": 73,
+    "same": 43,
+    "override": 30
+  },
+  "backgrounds": {
+    "ours": 337,
+    "notfound": 264,
+    "matched": 73,
+    "same": 32,
+    "override": 41,
+    "ambiguous_ping": 2,
+    "cleaned": 6
+  },
+  "optionalfeatures": {
+    "ours": 184,
+    "notfound": 33,
+    "matched": 151,
+    "override": 69,
+    "same": 82,
+    "ambiguous_ping": 4
+  },
+  "conditionsdiseases": {
+    "ours": 96,
+    "notfound": 76,
+    "matched": 20,
+    "same": 13,
+    "override": 7
+  },
+  "deities": {
+    "ours": 570,
+    "notfound": 185,
+    "matched": 360,
+    "same": 284,
+    "ping_untranslated": 25,
+    "override": 76,
+    "ambiguous_ping": 3
+  },
+  "objects": {
+    "ours": 73,
+    "notfound": 63,
+    "matched": 9,
+    "override": 3,
+    "ping_untranslated": 1,
+    "same": 6
+  },
+  "vehicles": {
+    "ours": 149,
+    "notfound": 149
+  },
+  "trapshazards": {
+    "ours": 160,
+    "notfound": 119,
+    "matched": 41,
+    "same": 26,
+    "override": 15
+  },
+  "rewards": {
+    "ours": 293,
+    "notfound": 292,
+    "matched": 1,
+    "same": 1
+  },
+  "actions": {
+    "ours": 47,
+    "matched": 34,
+    "override": 11,
+    "notfound": 13,
+    "same": 23
+  },
+  "languages": {
+    "ours": 114,
+    "notfound": 114
+  },
+  "charcreationoptions": {
+    "ours": 99,
+    "notfound": 99
+  },
+  "cultsboons": {
+    "ours": 98,
+    "notfound": 98
+  },
+  "psionics": {
+    "ours": 230,
+    "notfound": 230
+  },
+  "variantrules": {
+    "ours": 698,
+    "notfound": 661,
+    "matched": 37,
+    "same": 28,
+    "override": 9
+  }
+}

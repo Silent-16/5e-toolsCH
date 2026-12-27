@@ -1,0 +1,650 @@
+{
+ "說明": "種族譯名覆寫表（使用者裁決 2026-12-27：全分類一律使用 pingstudio 譯名，查不到保留 kiwee 譯名簡轉繁）。以 ENG_name 對照；異體字已正規化；ping 多譯名取多數決；尾隨括號註記與內嵌英文已清理（見 tools/make_overrides.py）。",
+ "category": "races",
+ "label": "種族",
+ "tags": [
+  "race"
+ ],
+ "stats": {
+  "ours": 690,
+  "notfound": 455,
+  "matched": 234,
+  "override": 79,
+  "same": 155,
+  "ping_suspect": 1
+ },
+ "overrides": [
+  {
+   "ENG_name": "Aarakocra",
+   "pingstudio_name": "阿蘭寇拉鷹人",
+   "old_variants": [
+    "鳥羽人"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Abyssal",
+   "pingstudio_name": "深淵",
+   "old_variants": [
+    "深淵語"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Amphibious",
+   "pingstudio_name": "兩棲",
+   "old_variants": [
+    "水陸兩棲"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Baalzebul",
+   "pingstudio_name": "巴力西卜",
+   "old_variants": [
+    "巴爾澤布"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Blessing of the Raven Queen",
+   "pingstudio_name": "鴉後的祝福",
+   "old_variants": [
+    "鴉後祝福"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Bullywug",
+   "pingstudio_name": "狂蛙人",
+   "old_variants": [
+    "啵靈蛙"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Call to the Wave",
+   "pingstudio_name": "呼喚波濤",
+   "old_variants": [
+    "呼喚波浪"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Centaur",
+   "pingstudio_name": "半人馬",
+   "old_variants": [
+    "人馬"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Courier's Speed",
+   "pingstudio_name": "郵差之速",
+   "old_variants": [
+    "信使極速"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Creature Type",
+   "pingstudio_name": "生物類型",
+   "old_variants": [
+    "生物型別"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Custom Lineage",
+   "pingstudio_name": "自定血統",
+   "old_variants": [
+    "定製血統"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Deep/Svirfneblin",
+   "pingstudio_name": "地底/斯奈布力",
+   "old_variants": [
+    "地底/斯涅布力"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Dispater",
+   "pingstudio_name": "狄斯帕特",
+   "old_variants": [
+    "迪斯帕特"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Draconblood",
+   "pingstudio_name": "龍國血統",
+   "old_variants": [
+    "龍血裔"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Duergar Resilience",
+   "pingstudio_name": "灰矮人韌性",
+   "old_variants": [
+    "灰矮人體魄"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Dwarven Toughness",
+   "pingstudio_name": "矮人耐性",
+   "old_variants": [
+    "矮人剛毅"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Earth Walk",
+   "pingstudio_name": "大地步行",
+   "old_variants": [
+    "地面行走"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Eerie Token",
+   "pingstudio_name": "怪誕徽記",
+   "old_variants": [
+    "神秘信物"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Ever Hospitable",
+   "pingstudio_name": "永遠熱情好客",
+   "old_variants": [
+    "永恆款待"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Fey Ancestry",
+   "pingstudio_name": "精類血統",
+   "old_variants": [
+    "妖精血統"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Fey Step",
+   "pingstudio_name": "妖精步",
+   "old_variants": [
+    "妖精步伐"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Firbolg",
+   "pingstudio_name": "費爾伯格",
+   "old_variants": [
+    "費爾伯格人"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Forest",
+   "pingstudio_name": "林",
+   "old_variants": [
+    "森林"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Gifted Scribe",
+   "pingstudio_name": "天才抄寫員",
+   "old_variants": [
+    "天才文員"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Githyanki",
+   "pingstudio_name": "吉斯洋基",
+   "old_variants": [
+    "吉斯洋基人"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Githzerai",
+   "pingstudio_name": "吉斯澤萊",
+   "old_variants": [
+    "吉斯澤萊人"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Glasya",
+   "pingstudio_name": "格萊希亞",
+   "old_variants": [
+    "格萊西亞"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Gnoll",
+   "pingstudio_name": "豺狼人",
+   "old_variants": [
+    "鬣狗人"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Grimlock",
+   "pingstudio_name": "石盲蠻族",
+   "old_variants": [
+    "幽邃盲族"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Guardian's Shield",
+   "pingstudio_name": "哨兵之盾",
+   "old_variants": [
+    "衛護之盾"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Healing Touch",
+   "pingstudio_name": "醫療之觸",
+   "old_variants": [
+    "治癒之觸"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Hellfire",
+   "pingstudio_name": "地獄之火",
+   "old_variants": [
+    "地獄火"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Infernal Legacy",
+   "pingstudio_name": "煉獄傳承",
+   "old_variants": [
+    "地獄遺贈"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Innkeeper's Magic",
+   "pingstudio_name": "旅店老闆的魔法",
+   "old_variants": [
+    "掌櫃魔法"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Intuitive Motion",
+   "pingstudio_name": "運動直覺",
+   "old_variants": [
+    "直覺行動"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Khenra Twins",
+   "pingstudio_name": "胡狼人雙子",
+   "old_variants": [
+    "孿生胡狼人"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Kuo-Toa",
+   "pingstudio_name": "寇濤魚人",
+   "old_variants": [
+    "寇濤"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Legacy of Phlegethos",
+   "pingstudio_name": "福萊格索斯之遺贈",
+   "old_variants": [
+    "弗萊格索斯之遺贈"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Magical Passage",
+   "pingstudio_name": "魔法通道",
+   "old_variants": [
+    "魔法通行"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Mental Discipline",
+   "pingstudio_name": "心靈紀律",
+   "old_variants": [
+    "精神戒訓"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Mephistopheles",
+   "pingstudio_name": "梅菲斯托費勒斯",
+   "old_variants": [
+    "墨菲斯托費利斯"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Merge with Stone",
+   "pingstudio_name": "與石交融",
+   "old_variants": [
+    "混入大地"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Mingle with the Wind",
+   "pingstudio_name": "與風相混",
+   "old_variants": [
+    "融入清風"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Minotaur",
+   "pingstudio_name": "米諾陶",
+   "old_variants": [
+    "牛頭人"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Minotaur (Amonkhet)",
+   "pingstudio_name": "米諾陶 (阿芒凱)",
+   "old_variants": [
+    "牛頭人 (阿芒凱)"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Natural Illusionist",
+   "pingstudio_name": "天生幻術",
+   "old_variants": [
+    "天生幻術師"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Necrotic Resistance",
+   "pingstudio_name": "黯蝕抗性",
+   "old_variants": [
+    "暗蝕抗性"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Necrotic Shroud",
+   "pingstudio_name": "死靈障幕",
+   "old_variants": [
+    "死靈環繞"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Primal Connection",
+   "pingstudio_name": "原始鏈接",
+   "old_variants": [
+    "原初聯結"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Protector",
+   "pingstudio_name": "守護者",
+   "old_variants": [
+    "守護"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Radiant Soul",
+   "pingstudio_name": "光輝靈魂",
+   "old_variants": [
+    "光耀之魂"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Ravenite",
+   "pingstudio_name": "拾荒種",
+   "old_variants": [
+    "峽谷裔"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Reach to the Blaze",
+   "pingstudio_name": "觸及烈焰",
+   "old_variants": [
+    "烈焰之觸"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Relentless Endurance",
+   "pingstudio_name": "頑強耐性",
+   "old_variants": [
+    "堅韌不屈"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Rock",
+   "pingstudio_name": "岩",
+   "old_variants": [
+    "岩石"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Savage Attacks",
+   "pingstudio_name": "野蠻攻擊",
+   "old_variants": [
+    "兇蠻攻擊"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Scourge",
+   "pingstudio_name": "天譴",
+   "old_variants": [
+    "天罰"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Scribe's Insight",
+   "pingstudio_name": "抄寫員的領悟",
+   "old_variants": [
+    "文員領悟"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Sea Elf Training",
+   "pingstudio_name": "海精靈武器訓練",
+   "old_variants": [
+    "海精靈訓練"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Sentinel's Intuition",
+   "pingstudio_name": "哨兵直覺",
+   "old_variants": [
+    "守衛直覺"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Simic Hybrid",
+   "pingstudio_name": "析米克混合體",
+   "old_variants": [
+    "析米克混生體"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Speak with Small Beasts",
+   "pingstudio_name": "小型野獸溝通",
+   "old_variants": [
+    "小型野獸交談"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Spider Climb",
+   "pingstudio_name": "蛛行",
+   "old_variants": [
+    "蛛行術"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Stone Camouflage",
+   "pingstudio_name": "岩地偽裝",
+   "old_variants": [
+    "巖地偽裝"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Storm's Boon",
+   "pingstudio_name": "暴風之祝福",
+   "old_variants": [
+    "暴風恩惠"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Stout",
+   "pingstudio_name": "強魄",
+   "old_variants": [
+    "敦實"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Stout Resilience",
+   "pingstudio_name": "強魄韌性",
+   "old_variants": [
+    "敦實體魄"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Sunlight Sensitivity",
+   "pingstudio_name": "日光敏感",
+   "old_variants": [
+    "日照敏感"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Superior Darkvision",
+   "pingstudio_name": "高級黑暗視覺",
+   "old_variants": [
+    "增強黑暗視覺"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "The Bigger They Are",
+   "pingstudio_name": "它們不過是大了點",
+   "old_variants": [
+    "大點而已"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Timberwalk",
+   "pingstudio_name": "木行",
+   "old_variants": [
+    "林行者"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Troglodyte",
+   "pingstudio_name": "戰蜥人",
+   "old_variants": [
+    "穴蜥人"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Variant; Hellfire",
+   "pingstudio_name": "變體; 地獄之火",
+   "old_variants": [
+    "變體; 地獄火"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Variant; Infernal Legacy",
+   "pingstudio_name": "變體; 煉獄傳承",
+   "old_variants": [
+    "變體; 地獄遺贈"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Variant; Winged",
+   "pingstudio_name": "變體; 飛翔之翼",
+   "old_variants": [
+    "變體; 飛翼"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Vigilant Guardian",
+   "pingstudio_name": "警覺衛士",
+   "old_variants": [
+    "警醒護衛"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Wards and Seals",
+   "pingstudio_name": "保護與封鎖",
+   "old_variants": [
+    "警衛封印"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Yuan-ti Pureblood",
+   "pingstudio_name": "純血蛇人",
+   "old_variants": [
+    "純血原體蛇人"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Zombie",
+   "pingstudio_name": "殭屍",
+   "old_variants": [
+    "喪屍"
+   ],
+   "kind": "override"
+  }
+ ]
+}

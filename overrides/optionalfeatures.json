@@ -1,0 +1,570 @@
+{
+ "說明": "選用特性譯名覆寫表（使用者裁決 2026-12-27：全分類一律使用 pingstudio 譯名，查不到保留 kiwee 譯名簡轉繁）。以 ENG_name 對照；異體字已正規化；ping 多譯名取多數決；尾隨括號註記與內嵌英文已清理（見 tools/make_overrides.py）。",
+ "category": "optionalfeatures",
+ "label": "選用特性",
+ "tags": [
+  "optfeature"
+ ],
+ "stats": {
+  "ours": 184,
+  "notfound": 33,
+  "matched": 151,
+  "override": 69,
+  "same": 82,
+  "ambiguous_ping": 4
+ },
+ "overrides": [
+  {
+   "ENG_name": "Agonizing Blast",
+   "pingstudio_name": "痛苦衝擊",
+   "old_variants": [
+    "苦痛魔爆"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Ambush",
+   "pingstudio_name": "突襲",
+   "old_variants": [
+    "伏擊"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Archery",
+   "pingstudio_name": "弓道",
+   "old_variants": [
+    "箭術"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Armor of Magical Strength",
+   "pingstudio_name": "魔法力量盔甲",
+   "old_variants": [
+    "魔法力量護甲"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Armor of Shadows",
+   "pingstudio_name": "暗影護甲",
+   "old_variants": [
+    "幽影護甲"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Ascendant Step",
+   "pingstudio_name": "躍升步伐",
+   "old_variants": [
+    "星移步法"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Bait and Switch",
+   "pingstudio_name": "誘餌戰術",
+   "old_variants": [
+    "換位詐術"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Banishing Arrow",
+   "pingstudio_name": "放逐箭",
+   "old_variants": [
+    "放逐矢"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Beguiling Arrow",
+   "pingstudio_name": "迷惑箭",
+   "old_variants": [
+    "欺詐矢"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Beguiling Influence",
+   "pingstudio_name": "迷人影響力",
+   "old_variants": [
+    "誘導話術"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Blessed Warrior",
+   "pingstudio_name": "受祝勇士",
+   "old_variants": [
+    "受祝福的勇士"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Book of Ancient Secrets",
+   "pingstudio_name": "遠古奧秘卷冊",
+   "old_variants": [
+    "遠古奧秘之書"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Bursting Arrow",
+   "pingstudio_name": "爆裂箭",
+   "old_variants": [
+    "爆裂矢"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Chains of Carceri",
+   "pingstudio_name": "卡瑟利之縛",
+   "old_variants": [
+    "卡瑟利之鏈"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Cloud Rune",
+   "pingstudio_name": "雲之符文",
+   "old_variants": [
+    "雲霧符文"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Devil's Sight",
+   "pingstudio_name": "魔鬼視覺",
+   "old_variants": [
+    "魔鬼視界"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Disarming Attack",
+   "pingstudio_name": "繳械擊",
+   "old_variants": [
+    "繳械攻擊"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Distant Spell",
+   "pingstudio_name": "遠程法術",
+   "old_variants": [
+    "遠端法術"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Distracting Strike",
+   "pingstudio_name": "擾亂擊",
+   "old_variants": [
+    "擾亂打擊"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Dreadful Word",
+   "pingstudio_name": "恐懼之語",
+   "old_variants": [
+    "恐懼箴言"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Dueling",
+   "pingstudio_name": "決鬥",
+   "old_variants": [
+    "對決"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Eldritch Smite",
+   "pingstudio_name": "魔能重斬",
+   "old_variants": [
+    "魔能斬"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Eldritch Spear",
+   "pingstudio_name": "魔能之矛",
+   "old_variants": [
+    "魔能長槍"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Elemental Attunement",
+   "pingstudio_name": "元素調律",
+   "old_variants": [
+    "元素同調"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Enfeebling Arrow",
+   "pingstudio_name": "衰弱箭",
+   "old_variants": [
+    "虛弱矢"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Evasive Footwork",
+   "pingstudio_name": "躲閃步伐",
+   "old_variants": [
+    "靈巧步法"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Extended Spell",
+   "pingstudio_name": "延時法術",
+   "old_variants": [
+    "延效法術"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Eyes of the Rune Keeper",
+   "pingstudio_name": "符文師之眼",
+   "old_variants": [
+    "符文守護者之眼"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Feinting Attack",
+   "pingstudio_name": "詭詐擊",
+   "old_variants": [
+    "詭詐攻擊"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Fiendish Vigor",
+   "pingstudio_name": "邪魔精力",
+   "old_variants": [
+    "邪魔活力"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Fire Rune",
+   "pingstudio_name": "火之符文",
+   "old_variants": [
+    "火焰符文"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Flames of the Phoenix",
+   "pingstudio_name": "鳳凰火",
+   "old_variants": [
+    "鳳凰烈焰"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Frost Rune",
+   "pingstudio_name": "霜之符文",
+   "old_variants": [
+    "寒霜符文"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Gaze of Two Minds",
+   "pingstudio_name": "聯心之視",
+   "old_variants": [
+    "共視感官"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Gift of the Depths",
+   "pingstudio_name": "深海之賜",
+   "old_variants": [
+    "深海贈禮"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Gift of the Ever-Living Ones",
+   "pingstudio_name": "永生者之賜",
+   "old_variants": [
+    "永生者贈禮"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Goading Attack",
+   "pingstudio_name": "挑釁擊",
+   "old_variants": [
+    "挑釁攻擊"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Grasping Arrow",
+   "pingstudio_name": "糾纏箭",
+   "old_variants": [
+    "纏繞矢"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Great Weapon Fighting",
+   "pingstudio_name": "巨武戰鬥",
+   "old_variants": [
+    "巨武器戰鬥"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Lunging Attack",
+   "pingstudio_name": "突刺擊",
+   "old_variants": [
+    "突刺攻擊"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Maneuvering Attack",
+   "pingstudio_name": "靈動擊",
+   "old_variants": [
+    "靈動攻擊"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Menacing Attack",
+   "pingstudio_name": "恐嚇擊",
+   "old_variants": [
+    "恐嚇攻擊"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Minions of Chaos",
+   "pingstudio_name": "渾沌僕役",
+   "old_variants": [
+    "混沌手下"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Mire the Mind",
+   "pingstudio_name": "陷困心靈",
+   "old_variants": [
+    "心靈泥沼"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Mist Stance",
+   "pingstudio_name": "雲霧式",
+   "old_variants": [
+    "雲霧勢"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Pact of the Blade",
+   "pingstudio_name": "鋒刃魔契",
+   "old_variants": [
+    "刃之魔契"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Pact of the Chain",
+   "pingstudio_name": "鎖鏈魔契",
+   "old_variants": [
+    "鏈之魔契"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Pact of the Tome",
+   "pingstudio_name": "書卷魔契",
+   "old_variants": [
+    "書之魔契"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Piercing Arrow",
+   "pingstudio_name": "穿透箭",
+   "old_variants": [
+    "穿梭矢"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Precision Attack",
+   "pingstudio_name": "精準擊",
+   "old_variants": [
+    "精準攻擊"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Pushing Attack",
+   "pingstudio_name": "推撞擊",
+   "old_variants": [
+    "推撞攻擊"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Rally",
+   "pingstudio_name": "鼓舞",
+   "old_variants": [
+    "重整旗鼓"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Relentless Hex",
+   "pingstudio_name": "無間巫咒",
+   "old_variants": [
+    "殘酷巫咒"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Repelling Blast",
+   "pingstudio_name": "斥力衝擊",
+   "old_variants": [
+    "斥力魔爆"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Replicate Magic Item",
+   "pingstudio_name": "複製魔法物品",
+   "old_variants": [
+    "仿製魔法物品"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Resistant Armor",
+   "pingstudio_name": "抗力盔甲",
+   "old_variants": [
+    "抗力護甲"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Seeking Arrow",
+   "pingstudio_name": "追蹤箭",
+   "old_variants": [
+    "追蹤矢"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Shadow Arrow",
+   "pingstudio_name": "暗影箭",
+   "old_variants": [
+    "遮影矢"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Shape the Flowing River",
+   "pingstudio_name": "形塑流川",
+   "old_variants": [
+    "身化長流"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Shroud of Shadow",
+   "pingstudio_name": "暗影蔽幕",
+   "old_variants": [
+    "暗影壽衣"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Stone Rune",
+   "pingstudio_name": "石之符文",
+   "old_variants": [
+    "岩石符文"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Sweeping Attack",
+   "pingstudio_name": "橫掃擊",
+   "old_variants": [
+    "橫掃攻擊"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Thief of Five Fates",
+   "pingstudio_name": "五運竊賊",
+   "old_variants": [
+    "命運竊賊"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Thirsting Blade",
+   "pingstudio_name": "飢渴鋒刃",
+   "old_variants": [
+    "飢渴魔刃"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Trickster's Escape",
+   "pingstudio_name": "詭術逃脫",
+   "old_variants": [
+    "詭術師的逃脫術"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Trip Attack",
+   "pingstudio_name": "絆摔擊",
+   "old_variants": [
+    "摔絆攻擊"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Unarmed Fighting",
+   "pingstudio_name": "徒手格鬥",
+   "old_variants": [
+    "徒手戰鬥"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Wave of Rolling Earth",
+   "pingstudio_name": "滾石浪",
+   "old_variants": [
+    "滾石流"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Witch Sight",
+   "pingstudio_name": "巫者視界",
+   "old_variants": [
+    "巫術視界"
+   ],
+   "kind": "override"
+  }
+ ]
+}

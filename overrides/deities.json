@@ -1,0 +1,627 @@
+{
+ "說明": "神祇譯名覆寫表（使用者裁決 2026-12-27：全分類一律使用 pingstudio 譯名，查不到保留 kiwee 譯名簡轉繁）。以 ENG_name 對照；異體字已正規化；ping 多譯名取多數決；尾隨括號註記與內嵌英文已清理（見 tools/make_overrides.py）。",
+ "category": "deities",
+ "label": "神祇",
+ "tags": [
+  "deity"
+ ],
+ "stats": {
+  "ours": 570,
+  "notfound": 185,
+  "matched": 360,
+  "same": 284,
+  "ping_untranslated": 25,
+  "override": 76,
+  "ambiguous_ping": 3
+ },
+ "overrides": [
+  {
+   "ENG_name": "Apep",
+   "pingstudio_name": "阿佩普",
+   "old_variants": [
+    "阿匹卜"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Aphrodite",
+   "pingstudio_name": "阿芙蘿黛蒂",
+   "old_variants": [
+    "阿芙洛狄忒"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Appearance",
+   "pingstudio_name": "外觀",
+   "old_variants": [
+    "外貌"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Araleth Letheranil",
+   "pingstudio_name": "阿拉勒斯·勒斯拉",
+   "old_variants": [
+    "阿拉勒斯·勒斯拉尼"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Bahgtru",
+   "pingstudio_name": "巴格茹",
+   "old_variants": [
+    "巴格杵"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Balder",
+   "pingstudio_name": "巴德爾",
+   "old_variants": [
+    "巴爾德爾"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Bast",
+   "pingstudio_name": "芭斯特",
+   "old_variants": [
+    "貝斯蒂"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Bleredd",
+   "pingstudio_name": "布勒瑞德",
+   "old_variants": [
+    "貝勒瑞德"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Brandobaris",
+   "pingstudio_name": "布蘭多巴里斯",
+   "old_variants": [
+    "布蘭多布李斯"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Brigantia",
+   "pingstudio_name": "布里甘緹雅",
+   "old_variants": [
+    "佈雷根提亞"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Charmalaine",
+   "pingstudio_name": "查瑪蓮",
+   "old_variants": [
+    "楚瑪琳"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Chauntea",
+   "pingstudio_name": "裳禔亞",
+   "old_variants": [
+    "裳緹亞"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Chemosh",
+   "pingstudio_name": "奇魔須",
+   "old_variants": [
+    "凱魔須"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Corellon",
+   "pingstudio_name": "柯瑞隆",
+   "old_variants": [
+    "科瑞隆"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Corellon Larethian",
+   "pingstudio_name": "柯瑞隆·拉瑞斯安",
+   "old_variants": [
+    "科瑞隆·拉瑞斯安"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Deep Duerra",
+   "pingstudio_name": "深地-杜菈",
+   "old_variants": [
+    "深地·杜拉"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Deep Sashelas",
+   "pingstudio_name": "深海·塞悉拉",
+   "old_variants": [
+    "深海·賽悉拉"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Demeter",
+   "pingstudio_name": "狄蜜特",
+   "old_variants": [
+    "德墨忒爾"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Depiction",
+   "pingstudio_name": "描述",
+   "old_variants": [
+    "描繪"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Dionysus",
+   "pingstudio_name": "戴奧尼索斯",
+   "old_variants": [
+    "狄俄尼索斯"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Dumathoin",
+   "pingstudio_name": "杜馬鬆",
+   "old_variants": [
+    "杜馬松"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Erathis",
+   "pingstudio_name": "艾拉西斯",
+   "old_variants": [
+    "厄拉西斯"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Freya",
+   "pingstudio_name": "芙蕾雅",
+   "old_variants": [
+    "弗蕾亞"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Gelf Darkhearth",
+   "pingstudio_name": "葛夫·暗爐",
+   "old_variants": [
+    "格爾夫·暗爐"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Goibhniu",
+   "pingstudio_name": "格布紐",
+   "old_variants": [
+    "戈伊布尼烏"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Grolantor",
+   "pingstudio_name": "葛洛藍託",
+   "old_variants": [
+    "格洛蘭託"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Hades",
+   "pingstudio_name": "哈帝斯",
+   "old_variants": [
+    "哈迪斯"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Haela Brightaxe",
+   "pingstudio_name": "海菈·明斧",
+   "old_variants": [
+    "海·明斧"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Hathor",
+   "pingstudio_name": "哈託爾",
+   "old_variants": [
+    "哈托爾"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Hecate",
+   "pingstudio_name": "黑卡蒂",
+   "old_variants": [
+    "赫卡忒"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Hephaestus",
+   "pingstudio_name": "赫菲斯托斯",
+   "old_variants": [
+    "赫斐斯托斯"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Hercules",
+   "pingstudio_name": "海克力士",
+   "old_variants": [
+    "赫拉克利斯"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Hermes",
+   "pingstudio_name": "赫密士",
+   "old_variants": [
+    "赫爾墨斯"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Hestia",
+   "pingstudio_name": "赫斯緹雅",
+   "old_variants": [
+    "赫斯提亞"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Ilmater",
+   "pingstudio_name": "伊爾瑪特",
+   "old_variants": [
+    "伊爾梅特"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Imhotep",
+   "pingstudio_name": "印和闐",
+   "old_variants": [
+    "伊蒙霍特普"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Incabulos",
+   "pingstudio_name": "英凱布洛斯",
+   "old_variants": [
+    "英凱布居羅斯"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Kiaransalee",
+   "pingstudio_name": "齊雅溫莎莉",
+   "old_variants": [
+    "齊雅溫紗麗"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Kiri-Jolith",
+   "pingstudio_name": "奇力·喬裡思",
+   "old_variants": [
+    "奇力·裘理斯"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Klothys",
+   "pingstudio_name": "克洛緹絲",
+   "old_variants": [
+    "克洛緹斯"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Kol Korran",
+   "pingstudio_name": "寇·科蘭",
+   "old_variants": [
+    "寇·柯蘭"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Labelas Enoreth",
+   "pingstudio_name": "拉貝拉斯·恩諾瑞思",
+   "old_variants": [
+    "勒比拉斯·因諾瑞"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Leira",
+   "pingstudio_name": "萊拉",
+   "old_variants": [
+    "蕾拉"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Loviatar",
+   "pingstudio_name": "勞薇艾塔",
+   "old_variants": [
+    "勞薇塔"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Maglubiyet",
+   "pingstudio_name": "瑪格魯比耶",
+   "old_variants": [
+    "馬格魯比耶"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Majere",
+   "pingstudio_name": "馬哲理",
+   "old_variants": [
+    "馬哲裡"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Malar",
+   "pingstudio_name": "瑪拉",
+   "old_variants": [
+    "獁拉"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Manannan mac Lir",
+   "pingstudio_name": "馬納南·麥克李爾",
+   "old_variants": [
+    "馬納南馬克利爾"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Math Mathonwy",
+   "pingstudio_name": "馬斯·馬索努伊",
+   "old_variants": [
+    "麥斯·麥斯維恩"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Melora",
+   "pingstudio_name": "麥羅拉",
+   "old_variants": [
+    "梅洛拉"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Mogis",
+   "pingstudio_name": "墨癸斯",
+   "old_variants": [
+    "墨癸司"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Morrigan",
+   "pingstudio_name": "摩莉甘",
+   "old_variants": [
+    "莫瑞甘"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Nike",
+   "pingstudio_name": "尼姬",
+   "old_variants": [
+    "尼刻"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Nuada",
+   "pingstudio_name": "努亞達",
+   "old_variants": [
+    "努阿達"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Obad-Hai",
+   "pingstudio_name": "歐拜·亥",
+   "old_variants": [
+    "歐拜·亥-"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Olladra",
+   "pingstudio_name": "歐拉卓",
+   "old_variants": [
+    "尤拉卓"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Onatar",
+   "pingstudio_name": "昂那塔",
+   "old_variants": [
+    "昂納塔"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Osiris",
+   "pingstudio_name": "歐西里斯",
+   "old_variants": [
+    "奧西里斯"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Poseidon",
+   "pingstudio_name": "波賽頓",
+   "old_variants": [
+    "波塞冬"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Ptah",
+   "pingstudio_name": "普塔",
+   "old_variants": [
+    "布塔"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Re-Horakhty",
+   "pingstudio_name": "拉·哈拉胡提",
+   "old_variants": [
+    "拉·赫拉克提-"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Semuanya",
+   "pingstudio_name": "瑟莫恩雅",
+   "old_variants": [
+    "賽莫利亞"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Sif",
+   "pingstudio_name": "希芙",
+   "old_variants": [
+    "西芙"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Sirrion",
+   "pingstudio_name": "西里安",
+   "old_variants": [
+    "西瑞安"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Skadi",
+   "pingstudio_name": "絲卡蒂",
+   "old_variants": [
+    "斯卡蒂"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Skerrit",
+   "pingstudio_name": "斯凱裡特",
+   "old_variants": [
+    "斯凱里特"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Skoraeus Stonebones",
+   "pingstudio_name": "司寇雷烏斯·岩骨",
+   "old_variants": [
+    "司寇雷烏斯·巖骨"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "St. Cuthbert",
+   "pingstudio_name": "聖庫斯伯特",
+   "old_variants": [
+    "聖庫斯伯特."
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Surtur",
+   "pingstudio_name": "史爾特爾",
+   "old_variants": [
+    "蘇爾特"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "The Blood of Vol",
+   "pingstudio_name": "沃爾血族",
+   "old_variants": [
+    "沃爾之血"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "The Path of Light",
+   "pingstudio_name": "光芒大道",
+   "old_variants": [
+    "光明之道"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "The Spirits of the Past",
+   "pingstudio_name": "過往戰魂",
+   "old_variants": [
+    "先祖英靈"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "The Undying Court",
+   "pingstudio_name": "不朽評議會",
+   "old_variants": [
+    "不朽王庭"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Thoth",
+   "pingstudio_name": "托特",
+   "old_variants": [
+    "透特"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Tyche",
+   "pingstudio_name": "堤喀",
+   "old_variants": [
+    "提喀"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Ulaa",
+   "pingstudio_name": "歐菈",
+   "old_variants": [
+    "舞拉"
+   ],
+   "kind": "override"
+  }
+ ]
+}

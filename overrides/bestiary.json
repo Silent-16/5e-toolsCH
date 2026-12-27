@@ -1,0 +1,4651 @@
+{
+ "說明": "怪物譯名覆寫表（使用者裁決 2026-12-27：全分類一律使用 pingstudio 譯名，查不到保留 kiwee 譯名簡轉繁）。以 ENG_name 對照；異體字已正規化；ping 多譯名取多數決；尾隨括號註記與內嵌英文已清理（見 tools/make_overrides.py）。",
+ "category": "bestiary",
+ "label": "怪物",
+ "tags": [
+  "creature"
+ ],
+ "stats": {
+  "ours": 11703,
+  "notfound": 10461,
+  "matched": 1242,
+  "override": 577,
+  "same": 665,
+  "ambiguous_ping": 22,
+  "cleaned": 35
+ },
+ "overrides": [
+  {
+   "ENG_name": "Aarakocra",
+   "pingstudio_name": "阿蘭寇拉鷹人",
+   "old_variants": [
+    "鳥羽人"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Aberrant Ground",
+   "pingstudio_name": "怪異地表",
+   "old_variants": [
+    "怪異之地"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Abominable Yeti",
+   "pingstudio_name": "巨惡耶提",
+   "old_variants": [
+    "巨惡雪怪"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Acid Slime",
+   "pingstudio_name": "強酸黏液",
+   "old_variants": [
+    "強痠軟泥"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Adhesive (Object Form Only)",
+   "pingstudio_name": "黏著 (限定物體型態)",
+   "old_variants": [
+    "黏著 (僅物件形態）"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Adhesive Filament",
+   "pingstudio_name": "黏性長絲",
+   "old_variants": [
+    "釋放黏絲"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Aerisi Kalinoth",
+   "pingstudio_name": "阿莉希·卡蘿娜斯",
+   "old_variants": [
+    "阿莉希·卡羅娜斯"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Aggressive",
+   "pingstudio_name": "侵略性",
+   "old_variants": [
+    "好鬥"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Air Elemental Myrmidon",
+   "pingstudio_name": "氣元素追隨者",
+   "old_variants": [
+    "氣元素侍從"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Air Form",
+   "pingstudio_name": "氣態形體",
+   "old_variants": [
+    "空氣形態"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Ambusher",
+   "pingstudio_name": "伏擊者",
+   "old_variants": [
+    "伏擊"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Amorphous Form (Air, Fire, and Water Only)",
+   "pingstudio_name": "不定形態（僅限於氣、火和水）",
+   "old_variants": [
+    "不定形態（僅氣、火、水）"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Amphibious",
+   "pingstudio_name": "兩棲",
+   "old_variants": [
+    "水陸兩棲"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Amphibious (Hybrid Form Only)",
+   "pingstudio_name": "兩棲 (限定半魚人型態)",
+   "old_variants": [
+    "兩棲 (僅半魚人型態)"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Antimagic Cone",
+   "pingstudio_name": "反魔法錐形力場",
+   "old_variants": [
+    "反魔法錐域"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Antimagic Shell",
+   "pingstudio_name": "反魔法外殼",
+   "old_variants": [
+    "反魔法蝸殼"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Antimagic Susceptibility",
+   "pingstudio_name": "反魔法敏感",
+   "old_variants": [
+    "魔力依賴"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Apprentice Wizard",
+   "pingstudio_name": "法師學徒",
+   "old_variants": [
+    "學徒法師"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Arcanaloth",
+   "pingstudio_name": "奧登羅斯魔",
+   "old_variants": [
+    "奧法羅斯魔"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Arcane Advantage",
+   "pingstudio_name": "秘法優勢",
+   "old_variants": [
+    "奧秘優勢"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Arcane Ward",
+   "pingstudio_name": "奧法防護",
+   "old_variants": [
+    "奧術守禦"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Archer's Eye (3/Day)",
+   "pingstudio_name": "射手之眼 (3/日)",
+   "old_variants": [
+    "射手銳眼（3/日）"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Army Arcana",
+   "pingstudio_name": "軍隊秘法",
+   "old_variants": [
+    "軍之奧秘"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Assassinate",
+   "pingstudio_name": "刺殺",
+   "old_variants": [
+    "暗殺"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Aura of Annihilation",
+   "pingstudio_name": "湮滅靈光",
+   "old_variants": [
+    "毀滅光環"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Aura of Blood Thirst",
+   "pingstudio_name": "噬血靈光",
+   "old_variants": [
+    "嗜血靈光"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Aversion of Fire",
+   "pingstudio_name": "厭惡火焰",
+   "old_variants": [
+    "厭火"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Avoidance",
+   "pingstudio_name": "迴避",
+   "old_variants": [
+    "豁免閃避"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Axe Beak",
+   "pingstudio_name": "斧喙鳥",
+   "old_variants": [
+    "斧嘴鳥"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Baleful Baying",
+   "pingstudio_name": "惡毒嚎吠",
+   "old_variants": [
+    "邪惡嚎叫"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Bandit",
+   "pingstudio_name": "強盜",
+   "old_variants": [
+    "匪徒"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Bandit Captain",
+   "pingstudio_name": "強盜首領",
+   "old_variants": [
+    "匪幫隊長"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Banshee",
+   "pingstudio_name": "報喪女妖",
+   "old_variants": [
+    "報喪妖"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Barlgura",
+   "pingstudio_name": "巴古拉魔",
+   "old_variants": [
+    "惡猿魔"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Bastian Thermandar",
+   "pingstudio_name": "巴斯汀·薩曼德",
+   "old_variants": [
+    "巴斯蒂安·薩曼德"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Battleaxe (Humanoid Form Only)",
+   "pingstudio_name": "戰斧 (限定類人形態)",
+   "old_variants": [
+    "戰斧（限類人形態）"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Beast of Burden",
+   "pingstudio_name": "駝獸",
+   "old_variants": [
+    "役畜",
+    "馱獸"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Beholder Zombie",
+   "pingstudio_name": "殭屍眼魔",
+   "old_variants": [
+    "眼魔喪屍"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Berserk",
+   "pingstudio_name": "狂暴",
+   "old_variants": [
+    "失心狂怒",
+    "狂怒"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Berserk Lashing (Clay Only)",
+   "pingstudio_name": "狂怒亂擊（僅限粘土）",
+   "old_variants": [
+    "狂怒亂擊（僅粘土）"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Bite (Demon Only)",
+   "pingstudio_name": "啃咬（僅限於惡魔）",
+   "old_variants": [
+    "啃咬（僅惡魔）"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Bite (Hybrid Form Only)",
+   "pingstudio_name": "啃咬 (限定半魚人形態)",
+   "old_variants": [
+    "啃咬 (僅半魚人形態)"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Bite (Snake Form Only)",
+   "pingstudio_name": "啃咬 (限定蛇型態)",
+   "old_variants": [
+    "啃咬 (僅蛇型態)"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Black Dragon Wyrmling",
+   "pingstudio_name": "黑龍幼龍",
+   "old_variants": [
+    "黑龍雛龍"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Black Earth Rod",
+   "pingstudio_name": "黑土權杖",
+   "old_variants": [
+    "黑土杖"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Blinding Dust",
+   "pingstudio_name": "致盲沙塵",
+   "old_variants": [
+    "致盲粉塵"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Blood Drain",
+   "pingstudio_name": "血液汲取",
+   "old_variants": [
+    "吸取血液"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Blood Frenzy",
+   "pingstudio_name": "鮮血狂熱",
+   "old_variants": [
+    "血腥狂怒"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Blue Dragon Wyrmling",
+   "pingstudio_name": "藍龍幼龍",
+   "old_variants": [
+    "藍龍雛龍"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Blurred Movement",
+   "pingstudio_name": "朦朧移動",
+   "old_variants": [
+    "模糊移動"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Body Thief",
+   "pingstudio_name": "竊據身體",
+   "old_variants": [
+    "竊取身體"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Boggle Oil",
+   "pingstudio_name": "搗蛋鬼之油",
+   "old_variants": [
+    "搗蛋鬼油"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Bolt",
+   "pingstudio_name": "能量束",
+   "old_variants": [
+    "弩矢"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Bond of the Black Earth",
+   "pingstudio_name": "黑土之系",
+   "old_variants": [
+    "黑土之縛"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Bonded Mount",
+   "pingstudio_name": "聯結坐騎",
+   "old_variants": [
+    "乘騎紐帶"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Bone Naga (Guardian)",
+   "pingstudio_name": "骸骨納迦(守護者)",
+   "old_variants": [
+    "骸骨納迦（巡守）"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Boulder",
+   "pingstudio_name": "投石",
+   "old_variants": [
+    "巨石"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Bound",
+   "pingstudio_name": "聯繫",
+   "old_variants": [
+    "連線"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Brass Dragon Wyrmling",
+   "pingstudio_name": "黃銅龍幼龍",
+   "old_variants": [
+    "黃銅龍雛龍"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Break Concentration",
+   "pingstudio_name": "中斷專注",
+   "old_variants": [
+    "打破專注"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Bronze Dragon Wyrmling",
+   "pingstudio_name": "青銅龍幼龍",
+   "old_variants": [
+    "青銅龍雛龍"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Bulette",
+   "pingstudio_name": "鯊蜥獸",
+   "old_variants": [
+    "鯊蜥"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Bullywug",
+   "pingstudio_name": "狂蛙人",
+   "old_variants": [
+    "啵靈蛙"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Burrowing Worm",
+   "pingstudio_name": "蠕蟲鑽噬",
+   "old_variants": [
+    "蠕蟲寄生"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Burrowshark",
+   "pingstudio_name": "穴居鯊衛",
+   "old_variants": [
+    "穴居鯊魚"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Cambion",
+   "pingstudio_name": "魔裔",
+   "old_variants": [
+    "坎比翁"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Cast Spell (Costs 1–3 Actions)",
+   "pingstudio_name": "施放法術 (消耗 1–3動作)",
+   "old_variants": [
+    "施法（消耗1–3動作）"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Cast a Spell",
+   "pingstudio_name": "施放法術",
+   "old_variants": [
+    "施展法術"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Catoblepas",
+   "pingstudio_name": "卡託佈雷帕斯",
+   "old_variants": [
+    "卡託布萊帕斯"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Cave Bear",
+   "pingstudio_name": "穴熊",
+   "old_variants": [
+    "穴居熊"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Centaur",
+   "pingstudio_name": "半人馬",
+   "old_variants": [
+    "人馬"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Chameleon Skin",
+   "pingstudio_name": "變色皮膚",
+   "old_variants": [
+    "善變皮膚"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Change Shape (2/Day)",
+   "pingstudio_name": "荒野變形 (2/日)",
+   "old_variants": [
+    "變形 (2/日)"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Charming Melody",
+   "pingstudio_name": "魅惑旋律",
+   "old_variants": [
+    "魅惑之音"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Children of the Night (1/Day)",
+   "pingstudio_name": "夜之子民 (1/日)",
+   "old_variants": [
+    "夜之子 (1/日)"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Chilling Grasp",
+   "pingstudio_name": "寒凍攫抓",
+   "old_variants": [
+    "寒顫之觸"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Chilling Mist",
+   "pingstudio_name": "寒顫迷霧",
+   "old_variants": [
+    "刺骨寒霧",
+    "寒冷迷霧"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Chomp",
+   "pingstudio_name": "咀嚼",
+   "old_variants": [
+    "切齒"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Claw",
+   "pingstudio_name": "爪抓",
+   "old_variants": [
+    "爪擊"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Claw (Anathema Form Only)",
+   "pingstudio_name": "爪抓 (限定咒恨者型態)",
+   "old_variants": [
+    "爪擊（僅蛇人形態）"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Claw (Hybrid Form Only)",
+   "pingstudio_name": "爪抓 (限定半魚人形態)",
+   "old_variants": [
+    "爪擊 (僅半魚人形態)"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Claw Attack",
+   "pingstudio_name": "爪抓攻擊",
+   "old_variants": [
+    "爪擊"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Claws",
+   "pingstudio_name": "爪抓",
+   "old_variants": [
+    "爪擊"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Claws (Slaad Only)",
+   "pingstudio_name": "爪擊（僅限史拉蟾）",
+   "old_variants": [
+    "爪擊（僅史拉蟾）"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Claws (Yugoloth Only)",
+   "pingstudio_name": "爪擊（僅限於尤格羅斯魔）",
+   "old_variants": [
+    "爪擊（僅尤格羅斯魔）"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Clay Golem",
+   "pingstudio_name": "黏土魔像",
+   "old_variants": [
+    "粘土魔像"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Cloaker",
+   "pingstudio_name": "斗篷偽怪",
+   "old_variants": [
+    "斗篷怪"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Cloud Giant Smiling One",
+   "pingstudio_name": "雲巨人·微笑者",
+   "old_variants": [
+    "雲巨人歡笑者"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Club",
+   "pingstudio_name": "棍棒",
+   "old_variants": [
+    "短棒"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Cockatrice",
+   "pingstudio_name": "雞蛇獸",
+   "old_variants": [
+    "蛇雞"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Combustion (Costs 3 Actions)",
+   "pingstudio_name": "燃燒作用 (消耗 3動作)",
+   "old_variants": [
+    "焚燒 (消耗 3動作)"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Command Ally",
+   "pingstudio_name": "號令盟友",
+   "old_variants": [
+    "指揮盟友"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Confer Fire Resistance",
+   "pingstudio_name": "火焰抗性賦予",
+   "old_variants": [
+    "賦予火焰抗性"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Constrict (Serpent Form Only)",
+   "pingstudio_name": "絞纏 (限定蛇型態)",
+   "old_variants": [
+    "絞纏（僅巨蛇形態）"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Construct Spirit",
+   "pingstudio_name": "構裝體靈魄",
+   "old_variants": [
+    "構裝靈魄"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Copper Dragon Wyrmling",
+   "pingstudio_name": "赤銅龍幼龍",
+   "old_variants": [
+    "赤銅龍雛龍"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Create Specter",
+   "pingstudio_name": "創造幽靈",
+   "old_variants": [
+    "生成惡靈"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Crush",
+   "pingstudio_name": "輾壓",
+   "old_variants": [
+    "碾壓"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Crushing Hug",
+   "pingstudio_name": "壓輾擁抱",
+   "old_variants": [
+    "碾壓擁抱"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Crushing Leap",
+   "pingstudio_name": "飛躍衝擊",
+   "old_variants": [
+    "碾壓躍擊"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Crushing Wave Priest",
+   "pingstudio_name": "粉碎浪潮祭司",
+   "old_variants": [
+    "破碎波濤祭司"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Crushing Wave Reaver",
+   "pingstudio_name": "粉碎浪潮掠奪者",
+   "old_variants": [
+    "破碎波濤掠奪者"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Cult Fanatic",
+   "pingstudio_name": "邪教狂信徒",
+   "old_variants": [
+    "邪教狂信者"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Cunning Action",
+   "pingstudio_name": "巧妙動作",
+   "old_variants": [
+    "靈巧動作"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Dagger (Human Form Only)",
+   "pingstudio_name": "匕首 (限定人類型態)",
+   "old_variants": [
+    "匕首 (僅人型別態)"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Damage Transfer",
+   "pingstudio_name": "傷害轉移",
+   "old_variants": [
+    "傷害轉嫁"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Darkling Elder",
+   "pingstudio_name": "暗靈長老",
+   "old_variants": [
+    "暗靈長者"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Deadly Leap",
+   "pingstudio_name": "致命跳躍",
+   "old_variants": [
+    "致命一躍"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Death Burn",
+   "pingstudio_name": "死亡焚焰",
+   "old_variants": [
+    "焚身焰"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Death Burst",
+   "pingstudio_name": "死亡自爆",
+   "old_variants": [
+    "自爆"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Death Fangs (2/Day)",
+   "pingstudio_name": "死亡毒牙 (2/日)",
+   "old_variants": [
+    "死亡獠牙（2/日）"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Death Flash",
+   "pingstudio_name": "死亡焚耀",
+   "old_variants": [
+    "焚身耀"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Death Glare",
+   "pingstudio_name": "死亡瞪視",
+   "old_variants": [
+    "死亡怒視"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Death Ray {@recharge 5}",
+   "pingstudio_name": "死亡射線 {@recharge 5}",
+   "old_variants": [
+    "致死射線 {@recharge 5}"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Death Throes",
+   "pingstudio_name": "死亡焚爆",
+   "old_variants": [
+    "焚身爆"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Death Throes (Demon Only)",
+   "pingstudio_name": "焚身爆（僅限惡魔）",
+   "old_variants": [
+    "焚身爆（僅惡魔）"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Deathly Touch (Ghostly Only)",
+   "pingstudio_name": "致死之觸（僅限於虛靈）",
+   "old_variants": [
+    "致死之觸（僅幽體）"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Deep Gnome (Svirfneblin)",
+   "pingstudio_name": "地底侏儒 (斯奈布力)",
+   "old_variants": [
+    "地底侏儒（斯涅布力）"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Deep Rothé",
+   "pingstudio_name": "地底洛斯獸",
+   "old_variants": [
+    "深地洛斯獸"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Deflect Attack",
+   "pingstudio_name": "偏轉攻擊",
+   "old_variants": [
+    "招架攻擊"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Deva",
+   "pingstudio_name": "梵天神侍",
+   "old_variants": [
+    "天神使徒"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Devil's Sight (Devil Only)",
+   "pingstudio_name": "魔鬼視界（僅限魔鬼）",
+   "old_variants": [
+    "魔鬼視界（僅魔鬼）"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Dimensional Rift",
+   "pingstudio_name": "次元裂縫",
+   "old_variants": [
+    "裂痕"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Dimetrodon",
+   "pingstudio_name": "長棘龍",
+   "old_variants": [
+    "異齒龍"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Diseased Giant Rats",
+   "pingstudio_name": "巨鼠",
+   "old_variants": [
+    "致病巨鼠"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Displacement",
+   "pingstudio_name": "位移幻象",
+   "old_variants": [
+    "移影換位"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Displacer Beast",
+   "pingstudio_name": "位移獸",
+   "old_variants": [
+    "移位獸"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Disrupt Life",
+   "pingstudio_name": "干擾生命",
+   "old_variants": [
+    "擾亂生命"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Distress Spores",
+   "pingstudio_name": "苦痛孢子",
+   "old_variants": [
+    "痛覺孢子"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Doppelganger",
+   "pingstudio_name": "二重身",
+   "old_variants": [
+    "變形怪"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Draegloth",
+   "pingstudio_name": "卓格羅斯",
+   "old_variants": [
+    "卓格洛斯魔"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Draft Horse",
+   "pingstudio_name": "挽馬",
+   "old_variants": [
+    "馱用馬"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Drannin Splithelm",
+   "pingstudio_name": "德蘭尼·裂盔",
+   "old_variants": [
+    "德蘭寧·拆盔者"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Dreadful Glare",
+   "pingstudio_name": "恐怖凝視",
+   "old_variants": [
+    "恐怖怒視"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Dreamwalker's Charm",
+   "pingstudio_name": "夢行者魅惑",
+   "old_variants": [
+    "夢行者之惑"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Drider",
+   "pingstudio_name": "蛛化精靈",
+   "old_variants": [
+    "蛛化卓爾"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Drone",
+   "pingstudio_name": "蜂鳴噪音",
+   "old_variants": [
+    "蜂鳴"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Drow Elite Warrior",
+   "pingstudio_name": "卓爾菁英戰士",
+   "old_variants": [
+    "卓爾精英武者"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Drow Priestess of Lolth",
+   "pingstudio_name": "卓爾·羅絲女祭司",
+   "old_variants": [
+    "卓爾羅絲女祭司"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Dwarven Resilience",
+   "pingstudio_name": "矮人韌性",
+   "old_variants": [
+    "矮人體魄"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Earth Elemental Myrmidon",
+   "pingstudio_name": "土元素追隨者",
+   "old_variants": [
+    "土元素侍從"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Earthen Defeat",
+   "pingstudio_name": "化土敗亡",
+   "old_variants": [
+    "化土敗退"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Elephant",
+   "pingstudio_name": "象",
+   "old_variants": [
+    "大象"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Elizar Dryflagon",
+   "pingstudio_name": "艾利札·幹壺",
+   "old_variants": [
+    "埃力薩·空壺"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Elk",
+   "pingstudio_name": "麋鹿",
+   "old_variants": [
+    "赤鹿"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Energy Drain",
+   "pingstudio_name": "能量吸取",
+   "old_variants": [
+    "能量汲取"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Enslave (Recharges after a Short or Long Rest)",
+   "pingstudio_name": "奴役 (短休或長休之後充能)",
+   "old_variants": [
+    "奴役 (短休或長休後充能)",
+    "奴役（短休或長休後充能）"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Erinyes",
+   "pingstudio_name": "欲魔",
+   "old_variants": [
+    "罪魔"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Eternal Flame Guardian",
+   "pingstudio_name": "永焰守護者",
+   "old_variants": [
+    "永恆火焰守護者"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Eternal Flame Priest",
+   "pingstudio_name": "永焰祭司",
+   "old_variants": [
+    "永恆火焰祭司"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Ethereal Awareness",
+   "pingstudio_name": "乙太察覺",
+   "old_variants": [
+    "以太警覺"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Ethereal Jaunt",
+   "pingstudio_name": "乙太漫旅",
+   "old_variants": [
+    "以太漫遊"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Ethereal Sight",
+   "pingstudio_name": "乙太視界",
+   "old_variants": [
+    "以太視界"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Etherealness",
+   "pingstudio_name": "靈體化",
+   "old_variants": [
+    "跨入乙太界"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Ettercap",
+   "pingstudio_name": "伊特蛛怪",
+   "old_variants": [
+    "伊特怪"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Extra Heads",
+   "pingstudio_name": "額外頭顱",
+   "old_variants": [
+    "多頭"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Extract Brain",
+   "pingstudio_name": "吸腦",
+   "old_variants": [
+    "抽取大腦",
+    "採腦",
+    "提取大腦"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Extract Brain (Costs 2 Actions)",
+   "pingstudio_name": "吸腦 (消耗 2動作)",
+   "old_variants": [
+    "採腦（消耗2動作）"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Eye Ray (Beholderkin Only)",
+   "pingstudio_name": "眼波射線（僅限類眼魔）",
+   "old_variants": [
+    "眼波射線（僅類眼魔）"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "False Appearance",
+   "pingstudio_name": "擬形",
+   "old_variants": [
+    "無定形"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "False Appearance (Object Form Only)",
+   "pingstudio_name": "擬形 (限定物體型態)",
+   "old_variants": [
+    "擬形（僅物件形態）"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Fathomer",
+   "pingstudio_name": "深測者",
+   "old_variants": [
+    "測深者"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Fear Aura",
+   "pingstudio_name": "恐懼靈氣",
+   "old_variants": [
+    "恐懼靈光"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Fear of Fire",
+   "pingstudio_name": "畏懼火焰",
+   "old_variants": [
+    "畏火"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Festering Aura (Putrid Only)",
+   "pingstudio_name": "腐滅靈光（僅限腐屍）",
+   "old_variants": [
+    "腐滅靈光（僅腐屍）"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Fey Ancestry",
+   "pingstudio_name": "精類血統",
+   "old_variants": [
+    "妖精血統"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Fey Spirit",
+   "pingstudio_name": "精類靈魄",
+   "old_variants": [
+    "妖精靈魄"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Fey Step",
+   "pingstudio_name": "精類步",
+   "old_variants": [
+    "妖精步伐"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Fiery Strikes {@recharge}",
+   "pingstudio_name": "烈焰猛擊{@recharge}",
+   "old_variants": [
+    "焚燬打擊{@recharge}"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Filament",
+   "pingstudio_name": "長絲",
+   "old_variants": [
+    "前庭"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Fire Elemental Myrmidon",
+   "pingstudio_name": "火元素追隨者",
+   "old_variants": [
+    "火元素侍從"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Fire Form",
+   "pingstudio_name": "火焰形體",
+   "old_variants": [
+    "火焰形態"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Fire Giant Dreadnought",
+   "pingstudio_name": "火巨人·無畏者",
+   "old_variants": [
+    "火巨人無畏者"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Firenewt Warlock of Imix",
+   "pingstudio_name": "火蠑螈·伊密克斯契術師",
+   "old_variants": [
+    "熔螈·伊米希契術師"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Firenewt Warrior",
+   "pingstudio_name": "火蠑螈戰士",
+   "old_variants": [
+    "熔螈騎士"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Fireshield",
+   "pingstudio_name": "炎盾",
+   "old_variants": [
+    "火焰護盾"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Flail",
+   "pingstudio_name": "連枷",
+   "old_variants": [
+    "鏈枷"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Flail Snail",
+   "pingstudio_name": "連枷蝸牛",
+   "old_variants": [
+    "鏈枷蝸牛"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Flail Tentacle",
+   "pingstudio_name": "連枷觸手",
+   "old_variants": [
+    "鏈枷觸手"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Flail Tentacles",
+   "pingstudio_name": "連枷觸手",
+   "old_variants": [
+    "鏈枷觸鬚"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Flail of Madness",
+   "pingstudio_name": "瘋狂連枷",
+   "old_variants": [
+    "瘋狂鏈枷"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Flail of Pain",
+   "pingstudio_name": "痛苦連枷",
+   "old_variants": [
+    "痛苦鏈枷"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Flail of Paralysis",
+   "pingstudio_name": "麻痺連枷",
+   "old_variants": [
+    "麻痺鏈枷"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Flameskull",
+   "pingstudio_name": "燃燒顱骨",
+   "old_variants": [
+    "燃焰之顱"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Flaming Weapon (Recharges after a Short or Long Rest)",
+   "pingstudio_name": "烈焰武器 (短休或長休之後充能)",
+   "old_variants": [
+    "火焰武器 (短休或長休之後充能)"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Flind",
+   "pingstudio_name": "弗林德豺狼人",
+   "old_variants": [
+    "弗林德鬣狗人"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Flurry of Bites",
+   "pingstudio_name": "疾風連咬",
+   "old_variants": [
+    "疾風連啃"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Flyby (Air Only)",
+   "pingstudio_name": "飛掠（僅限空）",
+   "old_variants": [
+    "飛掠（僅天空）"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Flying Sword",
+   "pingstudio_name": "飛行劍",
+   "old_variants": [
+    "凌空劍"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Foe Smiter of Ilneval",
+   "pingstudio_name": "依那瓦的破敵者",
+   "old_variants": [
+    "依那伏的號令"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Force Strike",
+   "pingstudio_name": "力場衝擊",
+   "old_variants": [
+    "力場打擊"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Force-Empowered Slam",
+   "pingstudio_name": "力場猛擊",
+   "old_variants": [
+    "力場動能猛擊"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Freedom of Movement",
+   "pingstudio_name": "行動自如",
+   "old_variants": [
+    "行動自如術"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Freezing Strikes {@recharge}",
+   "pingstudio_name": "寒凍猛擊{@recharge}",
+   "old_variants": [
+    "凍寒打擊{@recharge}"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Frighten Foe (Costs 2 Actions)",
+   "pingstudio_name": "令敵恐懼 (消耗 2動作)",
+   "old_variants": [
+    "令敵恐懼（消耗2個動作）"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Frightening Strain",
+   "pingstudio_name": "驚恐音聲",
+   "old_variants": [
+    "驚怖之律"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Frost Giant Everlasting One",
+   "pingstudio_name": "霜巨人·永恆者",
+   "old_variants": [
+    "霜巨人永恆者"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Galeb Duhr",
+   "pingstudio_name": "格萊石人",
+   "old_variants": [
+    "石人"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Gar Shatterkeel",
+   "pingstudio_name": "加爾·碎骨",
+   "old_variants": [
+    "戈爾·碎骨"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Garrote",
+   "pingstudio_name": "絞繩",
+   "old_variants": [
+    "絞索"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Gentle Lullaby",
+   "pingstudio_name": "柔美催眠曲",
+   "old_variants": [
+    "催眠之曲"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Ghald",
+   "pingstudio_name": "葛哈德",
+   "old_variants": [
+    "格哈德"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Ghost",
+   "pingstudio_name": "鬼魂",
+   "old_variants": [
+    "幽魂"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Giant Elk",
+   "pingstudio_name": "巨麋鹿",
+   "old_variants": [
+    "巨赤鹿"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Giant Lizard",
+   "pingstudio_name": "巨蜥蜴",
+   "old_variants": [
+    "巨蜥"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Giant Strider",
+   "pingstudio_name": "巨闊步鳥",
+   "old_variants": [
+    "闊步鳥"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Giant Toad",
+   "pingstudio_name": "巨蟾蜍",
+   "old_variants": [
+    "巨蟾"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Giant Weasel",
+   "pingstudio_name": "巨鼬鼠",
+   "old_variants": [
+    "巨鼬"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Gibbering Mouther",
+   "pingstudio_name": "懼噬體",
+   "old_variants": [
+    "囈語之口"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Girallon",
+   "pingstudio_name": "四臂猩猩",
+   "old_variants": [
+    "四臂猿怪"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Githyanki Warrior",
+   "pingstudio_name": "吉斯洋基戰士",
+   "old_variants": [
+    "吉斯洋基武者"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Githzerai Zerth",
+   "pingstudio_name": "吉斯澤萊澤斯修士",
+   "old_variants": [
+    "吉斯澤萊澤錫修士"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Gnoll",
+   "pingstudio_name": "豺狼人",
+   "old_variants": [
+    "鬣狗人"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Gnoll Fang of Yeenoghu",
+   "pingstudio_name": "豺狼人·耶諾古毒牙",
+   "old_variants": [
+    "鬣狗人·耶諾古毒牙"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Gnoll Flesh Gnawer",
+   "pingstudio_name": "豺狼人噬肉者",
+   "old_variants": [
+    "鬣狗人食腐者"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Gnoll Hunter",
+   "pingstudio_name": "豺狼人獵手",
+   "old_variants": [
+    "鬣狗人獵手"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Gnoll Pack Lord",
+   "pingstudio_name": "豺狼人頭領",
+   "old_variants": [
+    "鬣狗人頭領"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Gnoll Witherling",
+   "pingstudio_name": "豺狼人凋零者",
+   "old_variants": [
+    "鬣狗人凋零者"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Goblin",
+   "pingstudio_name": "地精",
+   "old_variants": [
+    "地精語"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Gold Dragon Wyrmling",
+   "pingstudio_name": "金龍幼龍",
+   "old_variants": [
+    "金龍雛龍"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Gore",
+   "pingstudio_name": "角撞",
+   "old_variants": [
+    "頂撞"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Gorgon",
+   "pingstudio_name": "石化牛",
+   "old_variants": [
+    "石化鐵牛"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Grasping Tendrils",
+   "pingstudio_name": "攫抓觸手",
+   "old_variants": [
+    "擒抱觸鬚"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Grave Bolt (Skeletal Only)",
+   "pingstudio_name": "暗澹箭（僅限於骷髏）",
+   "old_variants": [
+    "暗澹箭（僅骷髏）"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Graystaff Magic",
+   "pingstudio_name": "灰杖魔法",
+   "old_variants": [
+    "灰杖巫術"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Greatclub",
+   "pingstudio_name": "巨棍",
+   "old_variants": [
+    "巨棒"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Green Dragon Wyrmling",
+   "pingstudio_name": "綠龍幼龍",
+   "old_variants": [
+    "綠龍雛龍"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Grick Alpha",
+   "pingstudio_name": "穴居攫怪菁英",
+   "old_variants": [
+    "阿爾法穴居攫怪"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Grim Harvest",
+   "pingstudio_name": "殘怖收割",
+   "old_variants": [
+    "懼怖收割"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Grim Harvest (1/Turn)",
+   "pingstudio_name": "殘怖收割 (1/回合)",
+   "old_variants": [
+    "懼怖收割（1/回合）"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Grimlock",
+   "pingstudio_name": "石盲蠻族",
+   "old_variants": [
+    "幽邃盲族"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Grung Elite Warrior",
+   "pingstudio_name": "格龍蛙人菁英戰士",
+   "old_variants": [
+    "格龍蛙人精英戰士"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Grung Wildling",
+   "pingstudio_name": "格龍蛙人荒野者",
+   "old_variants": [
+    "格龍蛙人蠻荒祭司"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Guard",
+   "pingstudio_name": "衛兵",
+   "old_variants": [
+    "警衛"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Guardian Naga",
+   "pingstudio_name": "守護者納迦",
+   "old_variants": [
+    "守秘納迦"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Guided Strike (Recharges after a Short or Long Rest)",
+   "pingstudio_name": "神導打擊 (短休或長休之後充能)",
+   "old_variants": [
+    "引導打擊（短休或長休後重新充能）"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Guiding Wind (Recharges after a Short or Long Rest)",
+   "pingstudio_name": "導引之風 (短休或長休之後充能)",
+   "old_variants": [
+    "指引之風 (短休或長休之後充能)"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Gust",
+   "pingstudio_name": "烈風驟起",
+   "old_variants": [
+    "舞風"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Harpy",
+   "pingstudio_name": "鳥身女妖",
+   "old_variants": [
+    "鳥妖"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Hawk",
+   "pingstudio_name": "獵鷹",
+   "old_variants": [
+    "隼"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Heated Body",
+   "pingstudio_name": "灼熱身軀",
+   "old_variants": [
+    "灼熱之軀"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Heated Body (Metal Only)",
+   "pingstudio_name": "灼熱之軀（僅限金屬）",
+   "old_variants": [
+    "灼熱之軀（僅金屬）"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Hellenrae",
+   "pingstudio_name": "海倫芮",
+   "old_variants": [
+    "海倫蕾"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Hezrou",
+   "pingstudio_name": "狂戰魔",
+   "old_variants": [
+    "狂蟾魔"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Hobgoblin Captain",
+   "pingstudio_name": "大地精隊長",
+   "old_variants": [
+    "大地精長官"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Hobgoblin Iron Shadow",
+   "pingstudio_name": "大地精·鐵之影",
+   "old_variants": [
+    "大地精鐵影"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Hobgoblin Warlord",
+   "pingstudio_name": "大地精督軍",
+   "old_variants": [
+    "大地精軍閥"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Homunculus",
+   "pingstudio_name": "荷蒙庫魯斯",
+   "old_variants": [
+    "人工生命體"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Horn",
+   "pingstudio_name": "角擊",
+   "old_variants": [
+    "號角",
+    "角撞"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Horrifying Visage",
+   "pingstudio_name": "駭人面容",
+   "old_variants": [
+    "恐懼面容"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Howl {@recharge 5}",
+   "pingstudio_name": "嚎哭{@recharge 5}",
+   "old_variants": [
+    "尖嘯{@recharge 5}"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Howling Defeat",
+   "pingstudio_name": "哀嚎敗亡",
+   "old_variants": [
+    "哀嚎敗退"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Hunter Shark",
+   "pingstudio_name": "獵手鯊",
+   "old_variants": [
+    "尋獵鯊"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Hydra",
+   "pingstudio_name": "海德拉",
+   "old_variants": [
+    "多頭蛇"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Illithilich",
+   "pingstudio_name": "奪心魔巫妖",
+   "old_variants": [
+    "靈吸巫妖"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Illusory Appearance",
+   "pingstudio_name": "幻象外貌",
+   "old_variants": [
+    "幻形"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Imix",
+   "pingstudio_name": "伊密克斯",
+   "old_variants": [
+    "伊米西"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Imix's Blessing",
+   "pingstudio_name": "伊密克斯的祝福",
+   "old_variants": [
+    "伊米西的賜福"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Imprison Soul",
+   "pingstudio_name": "囚禁靈魂",
+   "old_variants": [
+    "囚魂"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Ink Cloud",
+   "pingstudio_name": "墨雲",
+   "old_variants": [
+    "墨汁雲"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Innate Spellcasting (Anathema Form Only)",
+   "pingstudio_name": "天生施法 (限定咒恨者型態)",
+   "old_variants": [
+    "天生施法（僅仇恨者形態）"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Innate Spellcasting (Yuan-ti Form Only)",
+   "pingstudio_name": "天生施法 (限定蛇人型態)",
+   "old_variants": [
+    "天生施法 (僅蛇人型態)"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Inscrutable",
+   "pingstudio_name": "神秘莫測",
+   "old_variants": [
+    "莫測者"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Instinctive Charm",
+   "pingstudio_name": "本能魅惑",
+   "old_variants": [
+    "直覺魅惑"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Invisibility",
+   "pingstudio_name": "隱形",
+   "old_variants": [
+    "隱形術"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Invisible Passage",
+   "pingstudio_name": "隱形通行",
+   "old_variants": [
+    "隱形通道"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Invisible Stalker",
+   "pingstudio_name": "隱形潛獵者",
+   "old_variants": [
+    "隱形追獵者"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Invisible in Water",
+   "pingstudio_name": "水中隱形",
+   "old_variants": [
+    "隱於水中"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Invoke Nightmare (Recharges after a Short or Long Rest)",
+   "pingstudio_name": "引發噩夢 (短休或長休之後充能)",
+   "old_variants": [
+    "噩夢再臨（短休或長休後充能）"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Iron Boots",
+   "pingstudio_name": "鋼鐵之靴",
+   "old_variants": [
+    "鐵靴子"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Iron Golem",
+   "pingstudio_name": "鋼鐵魔像",
+   "old_variants": [
+    "鐵魔像"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Ironbound Pursuit",
+   "pingstudio_name": "鐵靴追擊",
+   "old_variants": [
+    "復鐵追捕"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Jackal",
+   "pingstudio_name": "豺狼",
+   "old_variants": [
+    "胡狼"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Jackalwere",
+   "pingstudio_name": "化豺",
+   "old_variants": [
+    "化形胡狼"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Keen Hearing and Smell",
+   "pingstudio_name": "敏銳聽覺和嗅覺",
+   "old_variants": [
+    "敏銳嗅聽覺"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Keen Tracker",
+   "pingstudio_name": "敏銳追跡",
+   "old_variants": [
+    "敏銳追蹤者"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Kiss",
+   "pingstudio_name": "致命之吻",
+   "old_variants": [
+    "咒吻"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Kuo-toa",
+   "pingstudio_name": "寇濤魚人",
+   "old_variants": [
+    "寇濤"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Kuo-toa Archpriest",
+   "pingstudio_name": "寇濤魚人大祭司",
+   "old_variants": [
+    "寇濤大祭司"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Kuo-toa Monitor",
+   "pingstudio_name": "寇濤魚人監督者",
+   "old_variants": [
+    "寇濤監察者"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Kuo-toa Whip",
+   "pingstudio_name": "寇濤魚人鞭策者",
+   "old_variants": [
+    "寇濤驅策者"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Lamia",
+   "pingstudio_name": "人身獅",
+   "old_variants": [
+    "拉迷亞"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Larva",
+   "pingstudio_name": "墮魂幼蟲",
+   "old_variants": [
+    "幼蟲魔"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Legendary Resistance (3/Day)",
+   "pingstudio_name": "傳奇抗性 (3/日)",
+   "old_variants": [
+    "傳奇抗性（3/日）"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Leucrotta",
+   "pingstudio_name": "鹿誇塔豺獸",
+   "old_variants": [
+    "血糜獸"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Life Drain",
+   "pingstudio_name": "生命吸取",
+   "old_variants": [
+    "吸取生命"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Light Sensitivity",
+   "pingstudio_name": "光線敏感",
+   "old_variants": [
+    "光照敏感"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Lightfooted",
+   "pingstudio_name": "輕盈步伐",
+   "old_variants": [
+    "輕盈舞步"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Lightning Strike {@recharge}",
+   "pingstudio_name": "閃電猛擊{@recharge}",
+   "old_variants": [
+    "閃電打擊{@recharge}"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Lightning Sword",
+   "pingstudio_name": "閃電之劍",
+   "old_variants": [
+    "閃電劍刃",
+    "雷電劍"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Limited Magic Immunity",
+   "pingstudio_name": "有限魔法免疫",
+   "old_variants": [
+    "有限魔免"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Liquid Form",
+   "pingstudio_name": "液體型態",
+   "old_variants": [
+    "液體形態"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Longbow (Yuan-ti Form Only)",
+   "pingstudio_name": "長弓 (限定蛇人型態)",
+   "old_variants": [
+    "長弓 (僅蛇人型態)"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Low Cunning",
+   "pingstudio_name": "低矮狡詐",
+   "old_variants": [
+    "卑劣狡詐"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Maddening Feast",
+   "pingstudio_name": "瘋狂盛宴",
+   "old_variants": [
+    "癲狂盛宴"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Magic Club",
+   "pingstudio_name": "魔法棍棒",
+   "old_variants": [
+    "魔法短棒"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Malison Type",
+   "pingstudio_name": "惡咒類型",
+   "old_variants": [
+    "惡咒型別"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Mammoth",
+   "pingstudio_name": "猛獁象",
+   "old_variants": [
+    "猛獁"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Manticore",
+   "pingstudio_name": "蠍尾獅",
+   "old_variants": [
+    "刺尾獅"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Marlos Urnrayle",
+   "pingstudio_name": "馬洛斯·沃雷",
+   "old_variants": [
+    "馬洛斯·恩雷爾"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Maul",
+   "pingstudio_name": "巨錘",
+   "old_variants": [
+    "揮打"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Maw Demon",
+   "pingstudio_name": "腹齒魔",
+   "old_variants": [
+    "巨口魔"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Medusa",
+   "pingstudio_name": "梅杜莎",
+   "old_variants": [
+    "美杜莎"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Meenlock",
+   "pingstudio_name": "凌弱精怪",
+   "old_variants": [
+    "凌弱怪"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Mental Fortitude",
+   "pingstudio_name": "心靈堅韌",
+   "old_variants": [
+    "精神堅韌"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Merrshaulk's Slumber (1/Day)",
+   "pingstudio_name": "麥爾紹克之沉睡 (1/日)",
+   "old_variants": [
+    "麥爾紹克之沉眠（1/日）"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Mesmerizing Chirr {@recharge}",
+   "pingstudio_name": "催眠蛙鳴 {@recharge}",
+   "old_variants": [
+    "迷惑唧叫 {@recharge}"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Mezzoloth",
+   "pingstudio_name": "麥澤羅斯魔",
+   "old_variants": [
+    "毒蟲羅斯魔"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Mind Blast (Costs 3 Actions)",
+   "pingstudio_name": "心靈震爆 (消耗 3動作)",
+   "old_variants": [
+    "心靈震爆（花費3個動作）"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Mind Blast {@recharge 5}",
+   "pingstudio_name": "心靈震爆 {@recharge 5}",
+   "old_variants": [
+    "心靈震爆{@recharge 5}"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Mind Fangs (2/Day)",
+   "pingstudio_name": "心靈毒牙 (2/日)",
+   "old_variants": [
+    "心靈獠牙（2次/天）"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Mindwitness",
+   "pingstudio_name": "證心者眼魔",
+   "old_variants": [
+    "證心者"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Minotaur",
+   "pingstudio_name": "米諾陶",
+   "old_variants": [
+    "牛頭人"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Minotaur Skeleton",
+   "pingstudio_name": "骷髏米諾陶",
+   "old_variants": [
+    "骷髏牛頭人"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Miraj Vizann",
+   "pingstudio_name": "莫拉·維贊",
+   "old_variants": [
+    "米拉吉·維扎恩"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Misty Escape",
+   "pingstudio_name": "霧遁",
+   "old_variants": [
+    "霧隱遁行"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Morkoth",
+   "pingstudio_name": "莫客魚怪",
+   "old_variants": [
+    "莫克魚怪"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Mouth of Grolantor",
+   "pingstudio_name": "葛洛藍託之口",
+   "old_variants": [
+    "格洛蘭託之口"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Mouth of Madness",
+   "pingstudio_name": "瘋狂之口",
+   "old_variants": [
+    "瘋狂巨口"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Mucous Cloud",
+   "pingstudio_name": "黏液雲團",
+   "old_variants": [
+    "粘液之雲"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Multiattack (Anathema Form Only)",
+   "pingstudio_name": "多重攻擊 (限定咒恨者型態)",
+   "old_variants": [
+    "多重攻擊（僅蛇人形態）"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Multiattack (Yuan-ti Form Only)",
+   "pingstudio_name": "多重攻擊 (限定蛇人型態)",
+   "old_variants": [
+    "多重攻擊 (僅蛇人型態)"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Necromancer",
+   "pingstudio_name": "死靈法師",
+   "old_variants": [
+    "死靈師"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Negative Energy Cone",
+   "pingstudio_name": "負能量錐形力場",
+   "old_variants": [
+    "負能量錐域"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Nilbogism",
+   "pingstudio_name": "林布哥症候群",
+   "old_variants": [
+    "林布哥症"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Nimble Escape",
+   "pingstudio_name": "靈敏脫逃",
+   "old_variants": [
+    "迅捷逃逸"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Nothic",
+   "pingstudio_name": "諾斯獨眼怪",
+   "old_variants": [
+    "諾斯怪"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Nurtured One of Yurtrus",
+   "pingstudio_name": "耶卓斯育疫者",
+   "old_variants": [
+    "約卓斯育疫者"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Nycaloth",
+   "pingstudio_name": "尼卡羅斯魔",
+   "old_variants": [
+    "征伐羅斯魔"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Ochre Jelly",
+   "pingstudio_name": "赭凍怪",
+   "old_variants": [
+    "赭果凍"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Ogre Zombie",
+   "pingstudio_name": "殭屍食人魔",
+   "old_variants": [
+    "食人魔殭屍"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Ogrémoch",
+   "pingstudio_name": "歐格莫克",
+   "old_variants": [
+    "歐雷莫克"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Olhydra's Armor (Human Form Only)",
+   "pingstudio_name": "奧莉德拉之護甲 (限定人類型態)",
+   "old_variants": [
+    "奧莉德拉之護甲 (僅人型別態)"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "One with the Storm (3 Actions)",
+   "pingstudio_name": "融身風暴 (消耗 3動作)",
+   "old_variants": [
+    "風暴合一（消耗3動作）"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "One-Eyed Shiver",
+   "pingstudio_name": "獨眼顫慄者",
+   "old_variants": [
+    "獨眼戰慄"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Ophidiophobia Aura",
+   "pingstudio_name": "恐蛇靈光",
+   "old_variants": [
+    "懼蛇靈光"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Orc Blade of Ilneval",
+   "pingstudio_name": "獸人·依那瓦之刃",
+   "old_variants": [
+    "獸人·依那伏之刃"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Orc Eye of Gruumsh",
+   "pingstudio_name": "獸人·格烏什之眼",
+   "old_variants": [
+    "格烏什之眼"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Orc Hand of Yurtrus",
+   "pingstudio_name": "獸人·耶卓斯之手",
+   "old_variants": [
+    "獸人·約卓斯之手"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Orc Nurtured One of Yurtrus",
+   "pingstudio_name": "獸人·耶卓斯育疫者",
+   "old_variants": [
+    "獸人·約卓斯育疫者"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Orc Red Fang of Shargaas",
+   "pingstudio_name": "獸人·沙葛司之紅牙",
+   "old_variants": [
+    "獸人·沙葛司紅牙"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Orc War Chief",
+   "pingstudio_name": "獸人戰酋",
+   "old_variants": [
+    "獸人軍官"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Otherworldly Perception",
+   "pingstudio_name": "異界感知",
+   "old_variants": [
+    "超凡察覺"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Outsize Strength",
+   "pingstudio_name": "特大神力",
+   "old_variants": [
+    "巨大力量"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Overbearing Pack",
+   "pingstudio_name": "群體鎮壓",
+   "old_variants": [
+    "馱役"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Pack Tactics",
+   "pingstudio_name": "群體戰術",
+   "old_variants": [
+    "叢集戰術"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Pack Tactics (Land and Water Only)",
+   "pingstudio_name": "集群戰術（僅限陸與水）",
+   "old_variants": [
+    "叢集戰術（僅大地與海洋）"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Panpipes",
+   "pingstudio_name": "潘神排笛",
+   "old_variants": [
+    "牧神笛"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Panther",
+   "pingstudio_name": "黑豹",
+   "old_variants": [
+    "豹"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Pegasus",
+   "pingstudio_name": "飛馬",
+   "old_variants": [
+    "天馬"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Peryton",
+   "pingstudio_name": "佩利冬",
+   "old_variants": [
+    "鹿鷹"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Piercer",
+   "pingstudio_name": "穿刺蟲",
+   "old_variants": [
+    "石錐怪"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Pike",
+   "pingstudio_name": "長柄槍",
+   "old_variants": [
+    "長矛"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Piscine Anatomy",
+   "pingstudio_name": "魚類部位",
+   "old_variants": [
+    "魚類肢體"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Planetar",
+   "pingstudio_name": "異域神侍",
+   "old_variants": [
+    "異界神侍"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Plant Camouflage",
+   "pingstudio_name": "植物偽裝",
+   "old_variants": [
+    "植被偽裝"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Poison's Disciple (2/Day)",
+   "pingstudio_name": "劇毒信徒 (1/日)",
+   "old_variants": [
+    "劇毒信徒（2/日）"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Poisonous Skin",
+   "pingstudio_name": "劇毒皮膚",
+   "old_variants": [
+    "毒性皮膚"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Poltergeist",
+   "pingstudio_name": "作祟幽靈",
+   "old_variants": [
+    "騷靈"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Poor Depth Perception",
+   "pingstudio_name": "拙劣距離感",
+   "old_variants": [
+    "縱感欠缺"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Probing Telepathy",
+   "pingstudio_name": "心靈探索",
+   "old_variants": [
+    "探查感應"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Proboscis",
+   "pingstudio_name": "刺喙",
+   "old_variants": [
+    "叮咬"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Psychic Crush {@recharge 5}",
+   "pingstudio_name": "精神粉碎 {@recharge 5}",
+   "old_variants": [
+    "靈能碾壓{@recharge 5}"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Psychic Gray Ooze",
+   "pingstudio_name": "灰泥怪",
+   "old_variants": [
+    "靈能灰泥怪"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Psychic Link",
+   "pingstudio_name": "精神鏈接",
+   "old_variants": [
+    "心靈連結"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Psychic Pulse",
+   "pingstudio_name": "精神脈衝",
+   "old_variants": [
+    "心靈脈衝"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Psychic Slam (Star Spawn Only)",
+   "pingstudio_name": "靈能猛擊（僅限星之子）",
+   "old_variants": [
+    "靈能猛擊（僅星之子）"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Pummel",
+   "pingstudio_name": "狠揍",
+   "old_variants": [
+    "猛砸"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Purple Worm",
+   "pingstudio_name": "巨紫蠕蟲",
+   "old_variants": [
+    "紫蟲"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Quaggoth",
+   "pingstudio_name": "澤地熊人",
+   "old_variants": [
+    "幽邃熊怪"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Quaggoth Spore Servant",
+   "pingstudio_name": "澤地熊人孢子僕役",
+   "old_variants": [
+    "幽邃熊怪孢子奴僕"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Quaggoth Thonot",
+   "pingstudio_name": "澤地熊人·索諾祭司",
+   "old_variants": [
+    "幽邃熊怪·索諾祭司"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Quasit",
+   "pingstudio_name": "誇塞魔",
+   "old_variants": [
+    "小惡魔"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Radiant Bow (Avenger Only)",
+   "pingstudio_name": "光耀之弓（僅限復仇聖靈）",
+   "old_variants": [
+    "光耀之弓（僅復仇聖靈）"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Radiant Mace (Defender Only)",
+   "pingstudio_name": "光耀之錘（僅限守護聖靈）",
+   "old_variants": [
+    "光耀之錘（僅守護聖靈）"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Rampage",
+   "pingstudio_name": "暴走",
+   "old_variants": [
+    "橫行"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Reactive",
+   "pingstudio_name": "靈敏反應",
+   "old_variants": [
+    "機敏反應"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Read Thoughts",
+   "pingstudio_name": "讀取思想",
+   "old_variants": [
+    "讀心"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Red Dragon Wyrmling",
+   "pingstudio_name": "紅龍幼龍",
+   "old_variants": [
+    "紅龍雛龍"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Reel",
+   "pingstudio_name": "拖曳",
+   "old_variants": [
+    "拖拽"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Reflection",
+   "pingstudio_name": "反影",
+   "old_variants": [
+    "倒影"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Reflective Carapace",
+   "pingstudio_name": "反射甲殼",
+   "old_variants": [
+    "反彈甲殼"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Regeneration (Slaad Only)",
+   "pingstudio_name": "再生（僅限史拉蟾）",
+   "old_variants": [
+    "再生（僅史拉蟾）"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Repair (3/Day)",
+   "pingstudio_name": "修理（3次/天）",
+   "old_variants": [
+    "修理（ 3 次/天）"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Resonant Connection",
+   "pingstudio_name": "共鳴鏈接",
+   "old_variants": [
+    "共鳴聯結"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Revenant",
+   "pingstudio_name": "還魂屍",
+   "old_variants": [
+    "還魂鬼"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Reversal of Fortune",
+   "pingstudio_name": "反轉命運",
+   "old_variants": [
+    "逆轉命運"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Riding Horse",
+   "pingstudio_name": "騎用馬",
+   "old_variants": [
+    "乘用馬"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Rock",
+   "pingstudio_name": "投石",
+   "old_variants": [
+    "擲石"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Rolling Charge",
+   "pingstudio_name": "滾石衝鋒",
+   "old_variants": [
+    "滾壓衝鋒"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Roper",
+   "pingstudio_name": "樹繩妖",
+   "old_variants": [
+    "石繩怪"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Rotting Claw (Putrid Only)",
+   "pingstudio_name": "腐爛爪擊（僅限於腐屍）。",
+   "old_variants": [
+    "腐滅爪擊（僅腐屍）"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Rotting Fist",
+   "pingstudio_name": "腐壞之拳",
+   "old_variants": [
+    "腐朽拳擊"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Rug of Smothering",
+   "pingstudio_name": "悶窒魔毯",
+   "old_variants": [
+    "悶人毯"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Sahuagin",
+   "pingstudio_name": "沙華魚人",
+   "old_variants": [
+    "鯊華魚人"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Sahuagin Baron",
+   "pingstudio_name": "沙華魚人男爵",
+   "old_variants": [
+    "鯊華男爵"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Sahuagin Priestess",
+   "pingstudio_name": "沙華魚人女祭司",
+   "old_variants": [
+    "鯊華女祭司"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Satyr",
+   "pingstudio_name": "薩特羊人",
+   "old_variants": [
+    "半羊人"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Scimitar (Yuan-ti Form Only)",
+   "pingstudio_name": "彎刀 (限定蛇人型態)",
+   "old_variants": [
+    "彎刀（僅蛇人形態）"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Scourge",
+   "pingstudio_name": "鞭打",
+   "old_variants": [
+    "刑鞭"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Sculpt Spells",
+   "pingstudio_name": "形塑法術",
+   "old_variants": [
+    "法術塑形"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Sea Spawn",
+   "pingstudio_name": "海之眷族",
+   "old_variants": [
+    "海嗣"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Searing Armor",
+   "pingstudio_name": "熾灼盔甲",
+   "old_variants": [
+    "灼熱護甲"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Sense Magic",
+   "pingstudio_name": "傳感魔法",
+   "old_variants": [
+    "感知魔法"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Sever Psychic Link",
+   "pingstudio_name": "斷開精神鏈接",
+   "old_variants": [
+    "切斷心靈連結"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Shadow",
+   "pingstudio_name": "陰影",
+   "old_variants": [
+    "幽影"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Shadow Blend",
+   "pingstudio_name": "融入陰影",
+   "old_variants": [
+    "影遁"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Shadow Demon",
+   "pingstudio_name": "影魔",
+   "old_variants": [
+    "幽影惡魔"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Shadow Mastiff Alpha",
+   "pingstudio_name": "陰影獒犬菁英",
+   "old_variants": [
+    "陰影獒犬首領"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Shadow Spirit",
+   "pingstudio_name": "幽影靈魄",
+   "old_variants": [
+    "暗影靈魄"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Shadow Teleport {@recharge 5}",
+   "pingstudio_name": "陰影傳送 {@recharge 5}",
+   "old_variants": [
+    "暗影傳送 {@recharge 5}"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Shapechanger",
+   "pingstudio_name": "變形者",
+   "old_variants": [
+    "變形生物"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Shapechanger (2/Day)",
+   "pingstudio_name": "變形者 (2/日)",
+   "old_variants": [
+    "變形生物 (2/日)"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Shared Spellcasting (Coven Only)",
+   "pingstudio_name": "共享施法 (限定集會)",
+   "old_variants": [
+    "共享施法 (僅集會)"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Shed Skin (1/Day)",
+   "pingstudio_name": "蛻皮 (1/日)",
+   "old_variants": [
+    "剝皮者 (1次/日)"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Shell Defense",
+   "pingstudio_name": "蝸殼防禦",
+   "old_variants": [
+    "龜殼防禦"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Shielded Mind",
+   "pingstudio_name": "心靈屏障",
+   "old_variants": [
+    "遮蔽心靈"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Shimmering Shield",
+   "pingstudio_name": "閃耀護盾",
+   "old_variants": [
+    "閃光護盾"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Shoalar Quanderil",
+   "pingstudio_name": "索勒·剛卓",
+   "old_variants": [
+    "修拉·坎德拉"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Shock Susceptibility",
+   "pingstudio_name": "電擊敏感",
+   "old_variants": [
+    "電敏"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Shoosuva",
+   "pingstudio_name": "蘇蘇瓦魔犬",
+   "old_variants": [
+    "蘇蘇瓦魔"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Shrapnel Explosion",
+   "pingstudio_name": "碎鎧爆裂",
+   "old_variants": [
+    "破片爆炸"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Shred",
+   "pingstudio_name": "撕咬",
+   "old_variants": [
+    "撕扯"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Shrieker",
+   "pingstudio_name": "尖叫蕈",
+   "old_variants": [
+    "尖叫菌"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Silver Dragon Wyrmling",
+   "pingstudio_name": "銀龍幼龍",
+   "old_variants": [
+    "銀龍雛龍"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Slayer",
+   "pingstudio_name": "殘殺者",
+   "old_variants": [
+    "殺手"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Sleep Gaze",
+   "pingstudio_name": "催眠凝視",
+   "old_variants": [
+    "睡眠凝視"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Smite",
+   "pingstudio_name": "猛擊",
+   "old_variants": [
+    "聖裁"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Smother",
+   "pingstudio_name": "纏悶",
+   "old_variants": [
+    "卷緊"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Song of Rest",
+   "pingstudio_name": "紓壓曲",
+   "old_variants": [
+    "休憩曲"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Soul Feeding",
+   "pingstudio_name": "靈魂飼食",
+   "old_variants": [
+    "靈魂飼餵"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Soul Rend {@recharge}",
+   "pingstudio_name": "撕裂靈魂 {@recharge}",
+   "old_variants": [
+    "裂魂{@recharge}"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Spawn of Kyuss",
+   "pingstudio_name": "凱沃斯屍蟲眷族",
+   "old_variants": [
+    "凱沃斯衍體"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Speak with Beasts and Plants",
+   "pingstudio_name": "動植物交談",
+   "old_variants": [
+    "動植物交談術"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Specter",
+   "pingstudio_name": "幽靈",
+   "old_variants": [
+    "惡靈"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Spell Storing",
+   "pingstudio_name": "法術保存",
+   "old_variants": [
+    "法術儲存"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Spellcasting (Yuan-ti Form Only)",
+   "pingstudio_name": "施法 (限定蛇人型態)",
+   "old_variants": [
+    "施法 (僅蛇人型態)"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Spider Climb",
+   "pingstudio_name": "蛛行",
+   "old_variants": [
+    "蛛行術"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Spiked Chain",
+   "pingstudio_name": "釘鏈",
+   "old_variants": [
+    "刺鏈"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Spirit Naga",
+   "pingstudio_name": "精魂納迦",
+   "old_variants": [
+    "陰魂納迦"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Spit Poison",
+   "pingstudio_name": "噴漸毒液",
+   "old_variants": [
+    "噴毒"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Spores (1/Day)",
+   "pingstudio_name": "孢子 (1/日)",
+   "old_variants": [
+    "孢子（1/日）"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Sprite",
+   "pingstudio_name": "小妖精",
+   "old_variants": [
+    "小仙靈"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Spy",
+   "pingstudio_name": "密探",
+   "old_variants": [
+    "間諜"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Sseth's Blessing",
+   "pingstudio_name": "塞斯的祝福",
+   "old_variants": [
+    "賽斯的賜福"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Standing Leap",
+   "pingstudio_name": "立定跳躍",
+   "old_variants": [
+    "立定跳遠"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Steam Mephit",
+   "pingstudio_name": "蒸氣魔蝠",
+   "old_variants": [
+    "蒸汽魔蝠"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Sting",
+   "pingstudio_name": "螫刺",
+   "old_variants": [
+    "釘刺"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Stomp",
+   "pingstudio_name": "踩踏",
+   "old_variants": [
+    "踐踏"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Stomp (Costs 2 Actions)",
+   "pingstudio_name": "踩踏 (消耗 2動作)",
+   "old_variants": [
+    "踐踏 (消耗 2動作)"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Stone Camouflage",
+   "pingstudio_name": "岩地偽裝",
+   "old_variants": [
+    "巖地偽裝"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Stone Giant Dreamwalker",
+   "pingstudio_name": "石巨人·夢行者",
+   "old_variants": [
+    "石巨人夢行者"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Stone's Strength",
+   "pingstudio_name": "岩石之力",
+   "old_variants": [
+    "石之力量"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Stony Lethargy (Stone Only)",
+   "pingstudio_name": "石迷昏眠（僅限石）",
+   "old_variants": [
+    "石迷昏眠（僅岩石）"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Storm Giant Quintessent",
+   "pingstudio_name": "風暴巨人·昇華者",
+   "old_variants": [
+    "風暴巨人昇華者"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Stunning Shriek",
+   "pingstudio_name": "震懾尖叫",
+   "old_variants": [
+    "懾人尖嘯"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Stunning Strike {@recharge 5}",
+   "pingstudio_name": "震懾擊{@recharge 5}",
+   "old_variants": [
+    "震懾拳 {@recharge 5}"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Suave Defense",
+   "pingstudio_name": "倜儻防禦",
+   "old_variants": [
+    "瀟灑防禦"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Sudden Rush",
+   "pingstudio_name": "瞬間衝刺",
+   "old_variants": [
+    "急速衝刺"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Suffocate (Costs 3 Actions)",
+   "pingstudio_name": "窒息 (消耗 3動作)",
+   "old_variants": [
+    "扼殺 (消耗 3動作)"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Sun Sickness",
+   "pingstudio_name": "厭日",
+   "old_variants": [
+    "厭日症"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Sunlight Banishment",
+   "pingstudio_name": "日光放逐",
+   "old_variants": [
+    "陽光放逐"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Sunlight Hypersensitivity",
+   "pingstudio_name": "日光過敏",
+   "old_variants": [
+    "日照超敏"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Sunlight Sensitivity",
+   "pingstudio_name": "日光敏感",
+   "old_variants": [
+    "日照敏感"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Sunlight Weakness",
+   "pingstudio_name": "日光弱點",
+   "old_variants": [
+    "日照弱點"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Sure-Footed",
+   "pingstudio_name": "穩妥步伐",
+   "old_variants": [
+    "穩步"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Surprise Attack",
+   "pingstudio_name": "突襲攻擊",
+   "old_variants": [
+    "突襲打擊"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Swarm",
+   "pingstudio_name": "集群",
+   "old_variants": [
+    "叢集"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Swarm of Cranium Rats",
+   "pingstudio_name": "顱鼠群",
+   "old_variants": [
+    "顱鼠叢集"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Swarm of Insects",
+   "pingstudio_name": "昆蟲群",
+   "old_variants": [
+    "昆蟲叢集"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Swarm of Rats",
+   "pingstudio_name": "老鼠群",
+   "old_variants": [
+    "鼠群"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Swarm of Rot Grubs",
+   "pingstudio_name": "食腐蛆群",
+   "old_variants": [
+    "食腐蛆叢集"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Swashbuckler",
+   "pingstudio_name": "風流劍客",
+   "old_variants": [
+    "劍客"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Swift Animation (Recharges after a Long Rest)",
+   "pingstudio_name": "迅捷活化 (長休之後充能)",
+   "old_variants": [
+    "快速復活 (長休之後充能)"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Talons",
+   "pingstudio_name": "禽爪",
+   "old_variants": [
+    "利爪"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Tanarukk",
+   "pingstudio_name": "塔那羅克",
+   "old_variants": [
+    "塔那羅克魔"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Tarrasque",
+   "pingstudio_name": "泰拉斯奎巨獸",
+   "old_variants": [
+    "泰拉斯奎"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Telepathic Bond",
+   "pingstudio_name": "傳念聯結",
+   "old_variants": [
+    "心靈聯結"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Telepathic Hub",
+   "pingstudio_name": "心靈感應樞紐",
+   "old_variants": [
+    "心靈感應中樞"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Telepathic Shroud",
+   "pingstudio_name": "心靈帷幕",
+   "old_variants": [
+    "讀心屏障"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Teleport",
+   "pingstudio_name": "傳送",
+   "old_variants": [
+    "傳送術"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Teleport (Costs 2 Actions)",
+   "pingstudio_name": "傳送 (消耗 2動作)",
+   "old_variants": [
+    "傳送（消耗2個動作）"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Tendril",
+   "pingstudio_name": "觸手",
+   "old_variants": [
+    "卷鬚"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Tentacle",
+   "pingstudio_name": "觸手",
+   "old_variants": [
+    "觸鬚"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Tentacle Attack or Fling",
+   "pingstudio_name": "觸肢攻擊或拋擲",
+   "old_variants": [
+    "觸鬚攻擊或拋擲"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Tentacle Slam",
+   "pingstudio_name": "觸手猛擊",
+   "old_variants": [
+    "觸鬚猛擊"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Tentacles",
+   "pingstudio_name": "觸鬚",
+   "old_variants": [
+    "觸手"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Terror Frenzy (Fury Only)",
+   "pingstudio_name": "懼怖狂怒（僅限暴怒）",
+   "old_variants": [
+    "懼怖狂怒（僅暴怒）"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Thri-kreen",
+   "pingstudio_name": "斯里克林螳螂人",
+   "old_variants": [
+    "螳螂人"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Thunderbolt (2 Actions)",
+   "pingstudio_name": "雷霆霹靂 (消耗 2動作)",
+   "old_variants": [
+    "雷霆轟擊（消耗2動作）"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Thundercrack (Recharges after a Short or Long Rest)",
+   "pingstudio_name": "雷鳴霹靂 (短休或長休之後充能)",
+   "old_variants": [
+    "雷霆爆裂（在長休或短休之後充能）"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Thunderous Strike {@recharge}",
+   "pingstudio_name": "雷霆猛擊{@recharge}",
+   "old_variants": [
+    "震顫打擊{@recharge}"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Thunderous Touch",
+   "pingstudio_name": "雷霆之觸",
+   "old_variants": [
+    "雷鳴之觸"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Thurl Merosska",
+   "pingstudio_name": "圖爾·莫羅斯卡",
+   "old_variants": [
+    "瑟爾·梅洛斯卡"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Tlincalli",
+   "pingstudio_name": "特琳卡利蠍人",
+   "old_variants": [
+    "蠍人"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Touch of the White Hand",
+   "pingstudio_name": "白手之觸",
+   "old_variants": [
+    "白手接觸"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Trapper",
+   "pingstudio_name": "誘捕怪",
+   "old_variants": [
+    "誘陷者"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Tree Stride",
+   "pingstudio_name": "樹躍",
+   "old_variants": [
+    "樹躍術"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Tribal Warrior",
+   "pingstudio_name": "部落勇士",
+   "old_variants": [
+    "部族武者"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Troglodyte",
+   "pingstudio_name": "戰蜥人",
+   "old_variants": [
+    "穴蜥人",
+    "穴蜥人語"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Turn Immunity",
+   "pingstudio_name": "驅散免疫",
+   "old_variants": [
+    "免疫驅散"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Ulitharid",
+   "pingstudio_name": "噬魂魔",
+   "old_variants": [
+    "噬魂怪"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Ultroloth",
+   "pingstudio_name": "烏特羅斯魔",
+   "old_variants": [
+    "超等羅斯魔"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Umber Hulk",
+   "pingstudio_name": "土巨怪",
+   "old_variants": [
+    "掘土巨怪"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Unbridled Fury",
+   "pingstudio_name": "放縱狂怒",
+   "old_variants": [
+    "無羈之怒"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Uncanny Smell",
+   "pingstudio_name": "怪異嗅覺",
+   "old_variants": [
+    "不可思議的氣味"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Undead Spirit",
+   "pingstudio_name": "不死靈魄",
+   "old_variants": [
+    "亡靈靈魄"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Vampire Spawn",
+   "pingstudio_name": "吸血鬼眷族",
+   "old_variants": [
+    "初生吸血鬼"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Vampire Warrior",
+   "pingstudio_name": "吸血鬼戰士",
+   "old_variants": [
+    "吸血鬼武者"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Vanifer",
+   "pingstudio_name": "凡妮弗",
+   "old_variants": [
+    "凡尼弗"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Vargouille",
+   "pingstudio_name": "飛頭蠻",
+   "old_variants": [
+    "飛首"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Vegepygmy",
+   "pingstudio_name": "植孢侏儒",
+   "old_variants": [
+    "孢子人"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Vegepygmy Chief",
+   "pingstudio_name": "植孢侏儒酋長",
+   "old_variants": [
+    "孢子人領主"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Velociraptor",
+   "pingstudio_name": "迅猛龍",
+   "old_variants": [
+    "伶盜龍"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Vengeful Glare",
+   "pingstudio_name": "復仇瞪視",
+   "old_variants": [
+    "復仇怒視"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Vengeful Tracker",
+   "pingstudio_name": "復仇追獵者",
+   "old_variants": [
+    "復仇追蹤者"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Vigilant",
+   "pingstudio_name": "警惕",
+   "old_variants": [
+    "警戒",
+    "警覺"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Violet Fungus",
+   "pingstudio_name": "紫蕈",
+   "old_variants": [
+    "紫腐菌"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Voice of the Kraken (Recharges after a Short or Long Rest)",
+   "pingstudio_name": "克拉肯之聲 (短休或長休之後充能)",
+   "old_variants": [
+    "克拉肯之聲（在短休或長休後充能）"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Vrock",
+   "pingstudio_name": "弗洛魔",
+   "old_variants": [
+    "鷲魔"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Warlock of the Fiend",
+   "pingstudio_name": "邪魔宗主契術師",
+   "old_variants": [
+    "邪魔契術師"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Water Bound",
+   "pingstudio_name": "水體聯結",
+   "old_variants": [
+    "水體繫結"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Water Breathing (Water Only)",
+   "pingstudio_name": "水下呼吸（僅限水）",
+   "old_variants": [
+    "水下呼吸（僅海洋）"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Water Elemental Myrmidon",
+   "pingstudio_name": "水元素追隨者",
+   "old_variants": [
+    "水元素侍從"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Water Form",
+   "pingstudio_name": "流水形體",
+   "old_variants": [
+    "流水形態"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Water Jet",
+   "pingstudio_name": "水流噴射",
+   "old_variants": [
+    "水柱噴射"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Water Susceptibility",
+   "pingstudio_name": "水體敏感",
+   "old_variants": [
+    "水體易感"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Watery Stealth",
+   "pingstudio_name": "水體隱匿",
+   "old_variants": [
+    "隱於水中"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Weakening Gaze",
+   "pingstudio_name": "弱化凝視",
+   "old_variants": [
+    "虛弱凝視"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Weasel",
+   "pingstudio_name": "鼬鼠",
+   "old_variants": [
+    "鼬"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Web {@recharge 5}",
+   "pingstudio_name": "蛛網{@recharge 5}",
+   "old_variants": [
+    "蛛網 {@recharge 5}"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Weight of Sorrow (Despair Only)",
+   "pingstudio_name": "哀傷之重（僅限絕望）",
+   "old_variants": [
+    "哀傷之重（僅絕望）"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Werebear",
+   "pingstudio_name": "(獸化)熊人",
+   "old_variants": [
+    "{@creature 熊人}",
+    "熊人"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Wereboar",
+   "pingstudio_name": "(獸化)野豬人",
+   "old_variants": [
+    "{@creature 野豬人}",
+    "野豬人"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Wererat",
+   "pingstudio_name": "(獸化)鼠人",
+   "old_variants": [
+    "{@creature 鼠人}",
+    "鼠人"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Weretiger",
+   "pingstudio_name": "(獸化)虎人",
+   "old_variants": [
+    "{@creature 虎人}",
+    "虎人"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Werewolf",
+   "pingstudio_name": "(獸化)狼人",
+   "old_variants": [
+    "{@creature 狼人}",
+    "狼人"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Whirlwind of Sand",
+   "pingstudio_name": "沙塵旋風",
+   "old_variants": [
+    "沙旋風"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Whispering Aura",
+   "pingstudio_name": "暗語靈光",
+   "old_variants": [
+    "低語靈光"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Whispering Aura (Star Spawn Only)",
+   "pingstudio_name": "低語靈光（僅限星之子）",
+   "old_variants": [
+    "低語靈光（僅星之子）"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "White Dragon Wyrmling",
+   "pingstudio_name": "白龍幼龍",
+   "old_variants": [
+    "白龍雛龍"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Wiggan Nettlebee",
+   "pingstudio_name": "威甘·怒蜂",
+   "old_variants": [
+    "維根·蕁麻蜂"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Wildfire Spirit",
+   "pingstudio_name": "野火精魄",
+   "old_variants": [
+    "野火精魂"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Windharrow",
+   "pingstudio_name": "溫德哈羅",
+   "old_variants": [
+    "犁風者"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Windjavelin",
+   "pingstudio_name": "狂風標槍",
+   "old_variants": [
+    "疾風標槍"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Withering Gaze",
+   "pingstudio_name": "凋零凝視",
+   "old_variants": [
+    "枯萎凝視"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Withering Touch",
+   "pingstudio_name": "凋零之觸",
+   "old_variants": [
+    "枯萎之觸",
+    "枯萎觸擊"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Wooden Cane",
+   "pingstudio_name": "木柺杖",
+   "old_variants": [
+    "木杖"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Wraith",
+   "pingstudio_name": "縛靈",
+   "old_variants": [
+    "邪靈"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Xorn",
+   "pingstudio_name": "索爾石怪",
+   "old_variants": [
+    "石鼎獸"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Xvart Speaker",
+   "pingstudio_name": "法特怪發言者",
+   "old_variants": [
+    "法特怪 Speaker"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Yan-C-Bin",
+   "pingstudio_name": "延希賓",
+   "old_variants": [
+    "延西冰"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Yeti",
+   "pingstudio_name": "耶提",
+   "old_variants": [
+    "雪怪"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Young Black Dragon",
+   "pingstudio_name": "少年黑龍",
+   "old_variants": [
+    "青年黑龍"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Young Blue Dragon",
+   "pingstudio_name": "少年藍龍",
+   "old_variants": [
+    "青年藍龍"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Young Brass Dragon",
+   "pingstudio_name": "少年黃銅龍",
+   "old_variants": [
+    "青年黃銅龍"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Young Bronze Dragon",
+   "pingstudio_name": "少年青銅龍",
+   "old_variants": [
+    "青年青銅龍"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Young Copper Dragon",
+   "pingstudio_name": "少年赤銅龍",
+   "old_variants": [
+    "青年赤銅龍"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Young Gold Dragon",
+   "pingstudio_name": "少年金龍",
+   "old_variants": [
+    "青年金龍"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Young Green Dragon",
+   "pingstudio_name": "少年綠龍",
+   "old_variants": [
+    "青年綠龍"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Young Red Dragon",
+   "pingstudio_name": "少年紅龍",
+   "old_variants": [
+    "青年紅龍"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Young Red Shadow Dragon",
+   "pingstudio_name": "少年幽影紅龍",
+   "old_variants": [
+    "青年幽影紅龍"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Young Remorhaz",
+   "pingstudio_name": "幼年百足魔獸",
+   "old_variants": [
+    "青年百足魔獸"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Young Silver Dragon",
+   "pingstudio_name": "少年銀龍",
+   "old_variants": [
+    "青年銀龍"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Young White Dragon",
+   "pingstudio_name": "少年白龍",
+   "old_variants": [
+    "青年白龍"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Yuan-ti Anathema",
+   "pingstudio_name": "蛇人·咒恨者",
+   "old_variants": [
+    "咒恨蛇人"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Yuan-ti Broodguard",
+   "pingstudio_name": "蛇人·雛獸守衛",
+   "old_variants": [
+    "衛雛蛇人"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Yuan-ti Malison (Type 1)",
+   "pingstudio_name": "惡咒蛇人(類型1)",
+   "old_variants": [
+    "惡咒蛇人（1 型）"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Yuan-ti Malison (Type 2)",
+   "pingstudio_name": "惡咒蛇人(類型2)",
+   "old_variants": [
+    "惡咒蛇人（2 型）"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Yuan-ti Malison (Type 3)",
+   "pingstudio_name": "惡咒蛇人(類型3)",
+   "old_variants": [
+    "惡咒蛇人（3 型）"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Yuan-ti Malison (Type 4)",
+   "pingstudio_name": "惡咒蛇人(類型4)",
+   "old_variants": [
+    "惡咒蛇人(型別4)"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Yuan-ti Malison (Type 5)",
+   "pingstudio_name": "惡咒蛇人(類型5)",
+   "old_variants": [
+    "惡咒蛇人(型別5)"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Yuan-ti Mind Whisperer",
+   "pingstudio_name": "蛇人·心靈呢喃者",
+   "old_variants": [
+    "蛇人心靈呢喃者"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Yuan-ti Nightmare Speaker",
+   "pingstudio_name": "蛇人·夢魘語者",
+   "old_variants": [
+    "蛇人夢魘語者"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Yuan-ti Pit Master",
+   "pingstudio_name": "蛇人·深坑之主",
+   "old_variants": [
+    "蛇人深坑之主"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Yuan-ti Pureblood",
+   "pingstudio_name": "純血蛇人",
+   "old_variants": [
+    "純血原體蛇人"
+   ],
+   "kind": "override"
+  },
+  {
+   "ENG_name": "Zombie",
+   "pingstudio_name": "殭屍",
+   "old_variants": [
+    "喪屍"
+   ],
+   "kind": "override"
+  }
+ ]
+}
