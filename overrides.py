@@ -27,6 +27,18 @@
    整頁列表空白。套用後另有 repair_copy_refs 修復道：以實際資料
    本體條目為準校正參照名（歧義舊名以本體實際存在的子條目名為準）。
 
+7. statblock 嵌入參照（book/adventure 內的 {"type":"statblock",
+   "tag":..., "name":...}）：name 以 tag 對應分類的覆寫表為準，
+   不可用全域 ENG 唯一映射——同英文名在不同分類是不同實體
+   （background Guard 警衛 vs creature Guard 衛兵、spell Command
+   命令術 vs item Command 命令），全域映射會把參照名改成與本體
+   不一致的名字，書籍頁嵌入區塊 Failed to load。套用後另有
+   repair_embed_refs 修復道：以實際資料本體為準校正 statblock
+   參照（ENG_name+source 對照本體 name，含上游本來就寫錯的
+   Halfling 種族嵌入名半身人語）與 {@tag} 參照（原名解析不到
+   本體、且候選名恰一能解析時才換，如魔契師->契術師、
+   海軍->水手、鍊甲->鎖子甲）。
+
 保護：ENG_name/source/definedInSource/translator/href 的值不處理。
 """
 import collections
@@ -140,6 +152,19 @@ class Overrides:
                 if len(ps) == 1}
             for tag in doc.get("tags", []):
                 self.tag_category[tag] = cat
+        # subclass 嵌入/引用參照的本體在 class 檔案（子職條目）
+        self.tag_category.setdefault("subclass", "class")
+        # 術語表（魔契師->契術師等）：{@tag} 參照名在轉換階段被保護
+        # 不套術語，修復道以此產生候選名
+        self.terms_map = {}
+        terms_file = Path(overrides_dir).parent / "terms.json"
+        if terms_file.exists():
+            try:
+                doc = json.loads(terms_file.read_text(encoding="utf-8"))
+                self.terms_map = {t["from"]: t["to"]
+                                  for t in doc.get("terms", [])}
+            except Exception:
+                pass
         self.all_old_candidates = {v: set(ps) for v, ps in global_old.items()}
         self.reverse_candidates = collections.defaultdict(set)
         for v, ps in global_old.items():
@@ -189,7 +214,12 @@ class Overrides:
         cat = self.tag_category.get(tag)
         if not cat:
             return m.group(0)
-        vmap = self.variant_by_cat.get(cat, {})
+        vmap = dict(self.variant_by_cat.get(cat, {}))
+        if cat == "items":
+            # 基礎物品本體在 items-base.json、覆寫表分屬 items-base，
+            # {@item 鍊甲|phb} 等參照的舊名只在該表（items 表優先）
+            for v, p in self.variant_by_cat.get("items-base", {}).items():
+                vmap.setdefault(v, p)
         parts = inner.split("|")
         changed = False
         for i, part in enumerate(parts):
@@ -304,6 +334,31 @@ class Overrides:
                 if k == "name" and isinstance(eng, str) \
                         and isinstance(v, str):
                     ping = None
+                    # statblock 嵌入參照：以 tag 分類為準，不走全域
+                    # ENG 映射（background Guard 不可套 creature 的
+                    # 衛兵；無 tag 的 monsterFluff 嵌入屬 bestiary）
+                    ref_cat = None
+                    if obj.get("type") == "statblock":
+                        ref_cat = self.tag_category.get(obj.get("tag"))
+                        if ref_cat is None and obj.get("prop") in (
+                                "monsterFluff", "monster"):
+                            ref_cat = "bestiary"
+                    if ref_cat:
+                        ping = self.by_cat_eng.get(ref_cat, {}).get(eng)
+                        if ping is None:
+                            ping = self.by_cat_eng_lower.get(
+                                ref_cat, {}).get(eng.lower())
+                        if ping is None and ref_cat == "items":
+                            ping = self.by_cat_eng.get(
+                                "items-base", {}).get(eng)
+                        if ping is not None:
+                            if ping != v:
+                                self.stats["name_fields"] += 1
+                                self.name_counts[ref_cat] += 1
+                            new[nk] = ping
+                            continue
+                        new[nk] = v
+                        continue
                     if category:
                         # 有分類的檔案只用該分類覆寫表，不跨分類套用
                         # （如 languages 的地精語不可套 bestiary 的地精）
@@ -608,6 +663,197 @@ class Overrides:
                     str(f.relative_to(data_root)) for f in changed_files)}
 
 
+    def repair_embed_refs(self, site: Path):
+        """以實際資料本體為準校正嵌入參照：statblock 參照與
+        {@tag 名稱|來源} 參照。參照名與本體 name 不一致時書籍頁
+        嵌入區塊 Failed to load、引用 hover 也查不到。
+
+        statblock：name+source 解析不到本體時，以 ENG_name+source
+        （其次 ENG_name 全域唯一名）對照本體 name 校正。
+        {@tag}：原名解析不到、且候選名（舊名對照/反向候選/術語表）
+        恰一能以同分類+來源解析到本體時才換，避免誤傷上游本來
+        就斷或同名異實體的參照。"""
+        data_root = Path(site) / "data"
+        docs = {}
+        for f in sorted(data_root.rglob("*.json")):
+            try:
+                docs[f] = json.loads(f.read_text(encoding="utf-8"))
+            except Exception:
+                continue
+        # 本體索引（分類檔案內的 name+source 條目；items-base 併入 items）
+        body_src = collections.defaultdict(set)   # (cat,name)->{source lower}
+        body_eng_src = collections.defaultdict(set)  # (cat,eng,src)->{name}
+        body_eng = collections.defaultdict(set)   # (cat,eng)->{name}
+        base_item_names = set()
+        variant_templates = []  # (namePrefix, nameSuffix, source)
+        def index(o, cat):
+            if isinstance(o, dict):
+                n, s, e = o.get("name"), o.get("source"), o.get("ENG_name")
+                if cat == "items-base" and isinstance(n, str) \
+                        and isinstance(s, str):
+                    base_item_names.add(n)
+                inh = o.get("inherits")
+                if isinstance(inh, dict) and isinstance(n, str) \
+                        and isinstance(inh.get("source"), str):
+                    # magicvariant 生成型物品：JS 以 namePrefix+
+                    # 基礎物品名+nameSuffix 生成條目（如 +1 鎖子甲），
+                    # 本體不在資料檔中，索引須自行生成
+                    variant_templates.append(
+                        (inh.get("namePrefix", ""),
+                         inh.get("nameSuffix", ""), inh["source"]))
+                    body_src[("items", n)].add(inh["source"].lower())
+                if cat and isinstance(n, str) and isinstance(s, str) \
+                        and o.get("type") != "statblock":
+                    cats = [cat] + (["items"] if cat == "items-base"
+                                    else [])
+                    for c in cats:
+                        body_src[(c, n)].add(s.lower())
+                        if isinstance(e, str):
+                            body_eng_src[(c, e.lower(), s.lower())].add(n)
+                            body_eng[(c, e.lower())].add(n)
+                for v in o.values():
+                    index(v, cat)
+            elif isinstance(o, list):
+                for v in o:
+                    index(v, cat)
+        for f, d in docs.items():
+            rel = f.relative_to(data_root).as_posix()
+            index(d, self.file_category(rel))
+        for prefix, suffix, vsrc in variant_templates:
+            if not prefix and not suffix:
+                continue
+            for bn in base_item_names:
+                body_src[("items", prefix + bn + suffix)].add(
+                    vsrc.lower())
+
+        def resolves(cat, name, source):
+            srcs = body_src.get((cat, name))
+            if not srcs:
+                return False
+            return not source or source.lower() in srcs
+
+        changed_files = set()
+        unresolved_sb = []
+        unresolved_tag = 0
+        repaired_tag = 0
+
+        def fix_tag_str(s, rel):
+            nonlocal unresolved_tag, repaired_tag
+            def repl(m):
+                nonlocal unresolved_tag, repaired_tag
+                tag, inner = m.group(1), m.group(2)
+                cat = self.tag_category.get(tag)
+                if not cat:
+                    return m.group(0)
+                parts = inner.split("|")
+                name = parts[0].strip()
+                if not name or name.startswith("#"):
+                    return m.group(0)
+                # 來源段位置：deity 名稱|神系|來源；
+                # classFeature/subclassFeature/subclass 名稱|職業|來源|...
+                if tag in ("deity", "classFeature", "subclassFeature",
+                           "subclass"):
+                    source = parts[2].strip() if len(parts) > 2 else None
+                else:
+                    source = parts[1].strip() if len(parts) > 1 else None
+                if resolves(cat, name, source or None):
+                    return m.group(0)
+                cands = set(self._ref_candidates(name, cat))
+                if name in self.terms_map:
+                    cands.add(self.terms_map[name])
+                for src, dst in self.terms_map.items():
+                    if src in name:
+                        cands.add(name.replace(src, dst))
+                if cat == "items":
+                    nv = self.variant_by_cat.get(
+                        "items-base", {}).get(name)
+                    if nv:
+                        cands.add(nv)
+                # 複合名：舊名是參照名的子字串（+1 鍊甲、精金鍊甲衫），
+                # 逐一試分類內舊名替換，仍須恰一候選能解析才套用
+                vmaps = [self.variant_by_cat.get(cat, {})]
+                if cat == "items":
+                    vmaps.append(self.variant_by_cat.get(
+                        "items-base", {}))
+                for vmap in vmaps:
+                    for old, new in vmap.items():
+                        if len(old) >= 2 and old in name:
+                            cands.add(name.replace(old, new))
+                good = {c for c in cands if c != name
+                        and resolves(cat, c, source or None)}
+                if len(good) == 1:
+                    new_name = next(iter(good))
+                    parts[0] = parts[0].replace(name, new_name, 1)
+                    repaired_tag += 1
+                    self.stats["tag_ref_repaired"] += 1
+                    changed_files.add(rel)
+                    return "{@" + tag + " " + "|".join(parts) + "}"
+                unresolved_tag += 1
+                return m.group(0)
+            return TAG_RE.sub(repl, s)
+
+        def walk(o, rel):
+            if isinstance(o, dict):
+                if o.get("type") == "statblock":
+                    cat = self.tag_category.get(o.get("tag"))
+                    if cat is None and o.get("prop") in (
+                            "monsterFluff", "monster"):
+                        cat = "bestiary"
+                    name, source, eng = (o.get("name"), o.get("source"),
+                                         o.get("ENG_name"))
+                    if cat and isinstance(name, str) \
+                            and not resolves(cat, name, source):
+                        fixed = None
+                        if isinstance(eng, str):
+                            names = set()
+                            if source:
+                                names = body_eng_src.get(
+                                    (cat, eng.lower(), source.lower()),
+                                    set())
+                            if len(names) != 1:
+                                names = body_eng.get(
+                                    (cat, eng.lower()), set())
+                            if len(names) == 1:
+                                fixed = next(iter(names))
+                        if fixed and fixed != name:
+                            o["name"] = fixed
+                            self.stats["statblock_ref_repaired"] += 1
+                            changed_files.add(rel)
+                        else:
+                            unresolved_sb.append(
+                                [rel.as_posix(), o.get("tag"), eng,
+                                 name, source])
+                for k, v in list(o.items()):
+                    if isinstance(v, str) and "{@" in v:
+                        nv = fix_tag_str(v, rel)
+                        if nv != v:
+                            o[k] = nv
+                    else:
+                        walk(v, rel)
+            elif isinstance(o, list):
+                for i, v in enumerate(o):
+                    if isinstance(v, str) and "{@" in v:
+                        nv = fix_tag_str(v, rel)
+                        if nv != v:
+                            o[i] = nv
+                    else:
+                        walk(v, rel)
+
+        for f, d in docs.items():
+            walk(d, f)
+        for f in changed_files:
+            f.write_text(json.dumps(docs[f], ensure_ascii=False,
+                                    indent="\t") + "\n",
+                         encoding="utf-8")
+        self.stats["statblock_ref_unresolved"] = len(unresolved_sb)
+        self.stats["tag_ref_unresolved"] = unresolved_tag
+        return {"statblock_unresolved": unresolved_sb,
+                "tag_repaired": repaired_tag,
+                "tag_unresolved": unresolved_tag,
+                "changed_files": sorted(
+                    str(f.relative_to(data_root))
+                    for f in changed_files)}
+
     def apply_to_site(self, site: Path):
         site = Path(site)
         for root_name in ("data", "search"):
@@ -626,8 +872,10 @@ class Overrides:
                              encoding="utf-8")
                 self.stats["files"] += 1
         repair = self.repair_copy_refs(site)
+        embed_repair = self.repair_embed_refs(site)
         return {
             "copy_ref_repair": repair,
+            "embed_ref_repair": embed_repair,
             "stats": dict(self.stats),
             "name_fields_by_category": dict(self.name_counts),
             "body_top": self.body_counts.most_common(30),
